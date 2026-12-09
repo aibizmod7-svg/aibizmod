@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useMemo } from "react";
 import Link from "next/link";
 import {
   Brain,
@@ -25,6 +25,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import { ReportGate } from "@/components/aibizmod/ReportGate";
 import type { AuditResult } from "@/app/api/geo-audit/route";
+import { normalizeAuditResult } from "@/lib/audit-score";
 
 interface HostedReportData {
   reportId: string;
@@ -169,13 +170,14 @@ export default function AuditReportClient({ initialReportId }: { initialReportId
       >;
       const entry = cached[reportId];
       if (!entry?.domain || !entry?.result) return null;
+      const normalized = normalizeAuditResult(entry.result);
       return {
         reportId,
         domain: entry.domain,
-        score: entry.result.score,
-        band: entry.result.band,
-        generatedAt: entry.result.checkedAt,
-        result: entry.result,
+        score: normalized.score,
+        band: normalized.band,
+        generatedAt: normalized.checkedAt,
+        result: normalized,
       };
     } catch {
       return null;
@@ -210,6 +212,11 @@ export default function AuditReportClient({ initialReportId }: { initialReportId
         }
         const data = (await res.json()) as HostedReportData;
         if (!cancelled) {
+          if (data.result) {
+            data.result = normalizeAuditResult(data.result);
+            data.score = data.result.score;
+            data.band = data.result.band;
+          }
           setReport(data);
           setStatus("ready");
         }
@@ -236,11 +243,14 @@ export default function AuditReportClient({ initialReportId }: { initialReportId
     }
   };
 
-  const result = report?.result;
-  const band = BAND_META[report?.band ?? result?.band ?? ""] || BAND_META.poor;
+  const result = useMemo(
+    () => (report?.result ? normalizeAuditResult(report.result) : report?.result ?? null),
+    [report?.result],
+  );
+  const band = BAND_META[result?.band ?? report?.band ?? ""] || BAND_META.poor;
   const displayDomain = result ? formatDomain(report!.domain) : "";
   const favicon = result ? getFaviconUrl(report!.domain) : null;
-  const score = typeof report?.score === "number" ? report.score : typeof result?.score === "number" ? result.score : 0;
+  const score = typeof result?.score === "number" ? result.score : typeof report?.score === "number" ? report.score : 0;
   const criticalIssues = result?.issues ?? result?.criticalIssues ?? [];
   const quickWins = result?.quickWins ?? [];
   const categories = result?.categoryDetails ?? [];
@@ -329,8 +339,8 @@ export default function AuditReportClient({ initialReportId }: { initialReportId
                       <span className="text-slate-400">·</span>
                       <span className="inline-flex items-center gap-1 text-xs text-slate-400">
                         <CalendarDays className="h-3 w-3" />
-                        {report.generatedAt || result.checkedAt
-                          ? new Date(report.generatedAt || result.checkedAt).toLocaleDateString("en-US", {
+                        {report?.generatedAt || result.checkedAt
+                          ? new Date(report?.generatedAt || result.checkedAt).toLocaleDateString("en-US", {
                               year: "numeric",
                               month: "short",
                               day: "numeric",

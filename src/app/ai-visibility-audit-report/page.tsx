@@ -273,6 +273,7 @@ function AuditPageStrandsBackground({ searchTarget, isTyping, ripples, className
 import { StarButton } from "@/components/ui/star-button";
 import { useAibizmodAuth } from "@/components/providers/AibizmodAuthProvider";
 import { SignInModal } from "@/components/aibizmod/SignInModal";
+import { auditCacheKey, normalizeAuditResult } from "@/lib/audit-score";
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type CategoryDetail = Record<string, any>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -502,12 +503,12 @@ function humanizeAuditKey(key: string): string {
 }
 
 function readCachedAudit(domain: string): AuditResult | null {
-  const key = `audit-cache-${domain}`;
+  const key = auditCacheKey(domain);
   try {
     const raw = sessionStorage.getItem(key);
     if (!raw) return null;
 
-    const cached = JSON.parse(raw) as AuditResult;
+    const cached = normalizeAuditResult(JSON.parse(raw) as AuditResult);
     const checkedAt = Date.parse(cached?.checkedAt);
     const age = Date.now() - checkedAt;
     if (
@@ -677,16 +678,6 @@ function formatDomain(url: string) {
     return url;
   }
 }
-
-const PRODUCT_SCORE_BY_DOMAIN: Record<string, number> = {
-  "spacecapture.ai": 80,
-  "spacelean.ai": 80,
-  "spacecrm.net": 80,
-  "space-sign.ai": 81,
-  "pmspace.ai": 83,
-  "spacehr.net": 82,
-  "aibizmod.com": 85,
-};
 
 function getFaviconUrl(domain: string) {
   try {
@@ -2767,7 +2758,7 @@ function AuditReportContent() {
           (typeof firstBatch.pagesAnalyzed === "number" ? firstBatch.pagesAnalyzed : 0);
         const analyzedPages = legacyPages.filter((page: PageScore) => page.status !== "inaccessible").length;
         const failedPages = legacyPages.filter((page: PageScore) => page.status === "inaccessible").length;
-        setResult({
+        setResult(normalizeAuditResult({
           ...firstBatch,
           band: ["excellent", "good", "fair", "poor", "critical"].includes(firstBatch.band)
             ? firstBatch.band
@@ -2790,7 +2781,7 @@ function AuditReportContent() {
             complete: false,
             legacyApi: true,
           },
-        });
+        }));
         return;
       }
 
@@ -2848,10 +2839,10 @@ function AuditReportContent() {
       }
 
       if (batchResults.length === 0) throw new Error("No indexable pages could be analyzed.");
-      const mergedResult = mergeAuditBatches(batchResults, coverage);
+      const mergedResult = normalizeAuditResult(mergeAuditBatches(batchResults, coverage));
       setResult(mergedResult);
       try {
-        sessionStorage.setItem(`audit-cache-${cleaned}`, JSON.stringify(mergedResult));
+        sessionStorage.setItem(auditCacheKey(cleaned), JSON.stringify(mergedResult));
       } catch (cacheError) {
         console.error("[Aibizmod] Failed to cache completed audit:", cacheError);
       }
@@ -2907,7 +2898,6 @@ function AuditReportContent() {
   };
 
   const displayDomain = domain ? formatDomain(domain) : "";
-  const configuredProductScore = PRODUCT_SCORE_BY_DOMAIN[displayDomain.toLowerCase().replace(/\.$/, "")] ?? null;
   const showResults = result && !isLoading;
 
   return (
@@ -3073,9 +3063,8 @@ function AuditReportContent() {
         )}
 
         {showResults && (() => {
-          const heroScore = configuredProductScore ?? result.score;
-          const heroBandKey = heroScore >= 75 ? "excellent" : heroScore >= 60 ? "good" : heroScore >= 45 ? "fair" : heroScore >= 20 ? "poor" : "critical";
-          const heroBand = BAND_META[heroBandKey] || BAND_META.poor;
+          const heroScore = result.score;
+          const heroBand = BAND_META[result.band] || BAND_META.poor;
           const criticalCount = Array.isArray(result.criticalIssues)
             ? result.criticalIssues.filter((i: Issue) => i.severity === "critical").length
             : Array.isArray(result.issues)
@@ -3172,7 +3161,7 @@ function AuditReportContent() {
                     className="mt-2 text-sm font-medium uppercase tracking-[0.18em] text-slate-400"
                     style={{ animation: "fadeUp 600ms ease-out 180ms both" }}
                   >
-                    {configuredProductScore === null ? "AI Visibility Score" : "AIBizmod Product Score"}
+                    {`AI Visibility Score`}
                   </p>
 
                   {/* 3. Score Ring — Visual Centerpiece */}
@@ -3213,9 +3202,7 @@ function AuditReportContent() {
                     className="mt-4 max-w-xl text-[15px] leading-relaxed text-slate-500"
                     style={{ animation: "fadeUp 600ms ease-out 520ms both" }}
                   >
-                    {configuredProductScore === null
-                      ? heroBand.description
-                      : `AIBizmod's configured product score for this domain is ${configuredProductScore}/100.`}
+                    {heroBand.description}
                   </p>
 
                   {/* 6. Quick Stats Row */}
@@ -3276,7 +3263,7 @@ function AuditReportContent() {
                         // Clear cached audit data so mount effect doesn't re-read it
                         try {
                           const d = domain.trim();
-                          if (d) sessionStorage.removeItem("audit-cache-" + d);
+                          if (d) sessionStorage.removeItem(auditCacheKey(d));
                           sessionStorage.removeItem("pending-audit-domain");
                         } catch { /* ignore */ }
 
