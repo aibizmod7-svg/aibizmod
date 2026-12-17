@@ -42,7 +42,7 @@ export default function ComparisonDetailPage({ params }: ComparisonDetailPagePro
     '@type': 'Article',
     headline: c.title,
     description: c.excerpt,
-    datePublished: c.date,
+    datePublished: c.publishedDate ?? c.date,
     dateModified: c.date,
     author: {
       '@type': 'Organization',

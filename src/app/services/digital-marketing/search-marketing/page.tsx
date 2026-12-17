@@ -120,37 +120,37 @@ const data: SubservicePageData = {
 			industry: 'Professional Services',
 			title: 'Technical SEO Fix for a Law Firm Website',
 			description:
-				"A law firm's website had hundreds of duplicate pages being indexed due to a CMS configuration issue. Fixing the crawl errors and implementing canonical tags recovered organic traffic to target pages within eight weeks.",
+				'A law firm can audit CMS-generated URL variants, crawl behavior, and canonical signals, then monitor whether corrections improve discovery and organic traffic over time.',
 		},
 		{
 			industry: 'E-commerce',
 			title: 'Category Page SEO for an Online Retailer',
 			description:
-				'An online retailer had strong product pages but weak category pages that should have been ranking for high-volume commercial terms. Content improvements and structured data additions moved three key categories to page one.',
+				'An online retailer can strengthen category pages with useful product-selection content and accurate structured data, then monitor visibility for relevant commercial queries.',
 		},
 		{
 			industry: 'Hospitality',
 			title: 'Local SEO for a Restaurant Group',
 			description:
-				'A restaurant group with five locations had inconsistent NAP data across directories and an incomplete Google Business Profile. Fixing citations and optimising each location profile increased local pack appearances by 60 percent.',
+				'A restaurant group can review business details across directories and complete each location profile, then track local visibility and customer actions without assuming a specific ranking outcome.',
 		},
 		{
 			industry: 'SaaS',
 			title: 'GEO Optimisation for AI Discovery',
 			description:
-				'A SaaS company wanted their product to appear in AI-generated comparisons. We restructured their feature and comparison pages and improved entity coverage to increase citation frequency in AI answer surfaces.',
+				'A SaaS team can make product features and comparisons easier to verify by clarifying entities, evidence, and page structure, then monitor whether AI answer surfaces cite those pages.',
 		},
 		{
 			industry: 'Healthcare',
 			title: 'Medical Content SEO Programme',
 			description:
-				'A private healthcare provider ran a six-month content programme targeting informational queries around their treatment areas, driving a 40 percent increase in organic new patient enquiries.',
+				'A healthcare provider can plan useful content around treatment questions and monitor organic enquiries alongside search visibility, while accounting for seasonality and other acquisition channels.',
 		},
 		{
 			industry: 'Retail',
 			title: 'Page Speed and Core Web Vitals Improvement',
 			description:
-				"A retailer's mobile page speed scores were causing ranking suppression. Asset optimisation and script deferral improved Largest Contentful Paint from 8.2 seconds to 2.4 seconds.",
+				'A retailer can investigate mobile loading bottlenecks, optimize assets, and defer noncritical scripts, then measure Largest Contentful Paint before and after the changes.',
 		},
 	],
 

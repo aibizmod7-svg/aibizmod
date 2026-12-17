@@ -16,94 +16,94 @@ import {
 import { FaGithub } from 'react-icons/fa';
 
 export const metadata: Metadata = {
-	title: 'Technology & AI Architecture | VeritasGraph Grounding | aibizmod',
+	title: 'GraphRAG & Knowledge Graph Architecture | aibizmod',
 	description:
-		'Explore how aibizmod grounds AI search, answer generation, and enterprise workflows using VeritasGraph — an open-source GraphRAG knowledge-graph framework with verifiable source attribution.',
+		'An overview of VeritasGraph, an open-source GraphRAG framework, covering knowledge graphs, retrieval, source attribution, and deployment considerations.',
 	alternates: { canonical: 'https://aibizmod.com/technology' },
 	openGraph: {
-		title: 'Technology & AI Architecture | VeritasGraph Grounding | aibizmod',
+		title: 'GraphRAG & Knowledge Graph Architecture | aibizmod',
 		description:
-			'Explore how aibizmod grounds AI search, answer generation, and enterprise workflows using VeritasGraph — an open-source GraphRAG knowledge-graph framework with verifiable source attribution.',
+			'An overview of VeritasGraph, an open-source GraphRAG framework, covering knowledge graphs, retrieval, source attribution, and deployment considerations.',
 		url: 'https://aibizmod.com/technology',
 	},
 };
 
 const faqs = [
 	{
-		question: 'What is VeritasGraph and what role does it play in aibizmod?',
+		question: 'What is VeritasGraph?',
 		layer1:
-			'VeritasGraph is an open-source GraphRAG knowledge-graph framework engineered for deterministic AI reasoning and verifiable source attribution.',
+			'VeritasGraph is an open-source framework for knowledge-graph retrieval-augmented generation (GraphRAG).',
 		layer2:
-			'Created by Bibin Prathap, VeritasGraph structures enterprise documents into a rich semantic graph of entities and directional relationships. Search and AI answers on aibizmod are grounded by VeritasGraph, replacing probabilistic vector distance matching with deterministic multi-hop reasoning and audit-ready source provenance.',
+			'The project describes representing information as entities and relationships, then retrieving connected context for a query. This page summarizes the framework; it does not establish that aibizmod uses it in a production search or answer-generation system.',
 	},
 	{
-		question: 'How does VeritasGraph GraphRAG outperform traditional Vector RAG?',
+		question: 'How can graph-based retrieval differ from vector retrieval?',
 		layer1:
-			'VeritasGraph outperforms Vector RAG by traversing explicit relational entity graphs rather than matching isolated text chunks by similarity.',
+			'Vector retrieval ranks text passages by embedding similarity, while graph-based retrieval can use explicit entities and relationships to find connected context.',
 		layer2:
-			'According to comparative retrieval studies, naive vector RAG suffers up to a 42% accuracy drop on complex queries that require synthesizing facts across multiple documents. VeritasGraph traverses multi-hop connections to assemble complete evidence chains, reducing hallucination rates from 24.6% to under 1.2%.',
+			'The approaches can be combined, and neither is best for every corpus or question. Retrieval quality depends on source data, graph construction, models, and configuration; teams should evaluate representative queries against their own sources.',
 	},
 	{
-		question: 'Can VeritasGraph be deployed entirely on-premises with zero cloud data egress?',
+		question: 'Can VeritasGraph run locally?',
 		layer1:
-			'Yes, VeritasGraph is designed for 100% on-premise and sovereign private cloud execution with zero external data transmission.',
+			'The project describes local as well as cloud deployment options.',
 		layer2:
-			'All entity extraction, knowledge-graph construction, relational indexing, and graph traversal algorithms execute behind your enterprise firewall. This ensures strict compliance with HIPAA, GDPR, SOC 2, and defense-grade security protocols without transmitting proprietary data to third-party model providers.',
+			'Whether a deployment sends data externally depends on its model and embedding services, hosting, telemetry, and logging configuration. Review the actual network paths and applicable security requirements before using sensitive data.',
 	},
 	{
-		question: 'How does VeritasGraph guarantee verifiable source attribution for AI answers?',
+		question: 'How should teams assess source attribution?',
 		layer1:
-			'VeritasGraph grounds every generated output in an immutable graph reasoning path linked directly to source document nodes.',
+			'Check whether a retrieval system exposes source references that users can inspect for each answer.',
 		layer2:
-			'Instead of providing vague document-level links, VeritasGraph generates an explicit citation path detailing the exact entities, directional relationships, and source extracts that substantiate each claim. Enterprise operators and auditors can inspect and verify the reasoning trail at every inference step.',
+			'Attribution quality depends on what the system records and returns. Test whether citations point to relevant source passages and whether each answer claim is supported; a graph path alone does not prove that a generated statement is correct.',
 	},
 	{
-		question: 'How does GraphRAG eliminate hallucinations in enterprise AI workflows?',
+		question: 'Does GraphRAG prevent hallucinations?',
 		layer1:
-			'GraphRAG eliminates hallucinations by enforcing graph-grounded inference where every answer must be substantiated by traversed knowledge edges.',
+			'No retrieval method guarantees that a language model will never produce unsupported statements.',
 		layer2:
-			'When a query involves facts missing from the knowledge graph, traditional vector LLMs tend to generate plausible fabrications. VeritasGraph strictly evaluates subgraph connectivity; if an edge does not exist, the engine explicitly reports the absence of factual evidence rather than guessing.',
+			'Retrieved context can help a model answer from known sources, but the model may still misread or go beyond that context. Validate outputs against source material and define behavior for questions the available data cannot answer.',
 	},
 ];
 
 const comparisonData = {
-	headers: ['Architecture Dimension', 'Traditional Vector RAG', 'VeritasGraph GraphRAG', 'Enterprise Impact'],
+	headers: ['Architecture Dimension', 'Vector retrieval', 'Graph-based retrieval', 'Evaluation consideration'],
 	rows: [
 		[
 			'Data Representation',
-			'Unstructured chunk embeddings (flat vector space)',
-			'Directed Labeled Property Graph (entities, directional edges, attributes)',
-			'Preserves multi-document relational context without text fragmentation',
+			'Text passages represented by embeddings',
+			'Entities and relationships represented as a graph',
+			'Choose a representation that fits the source data and query types',
 		],
 		[
 			'Retrieval Mechanism',
-			'Probabilistic cosine similarity thresholding',
-			'Deterministic subgraph traversal and multi-hop pathfinding',
-			'Zero semantic drift; gathers connected evidence across disparate sources',
+			'Ranks passages by embedding similarity',
+			'Can traverse relationships between connected entities',
+			'Relevance depends on indexing, graph quality, and retrieval configuration',
 		],
 		[
 			'Multi-Hop Reasoning',
-			'High failure rate across separated documents (up to 42% accuracy loss)',
-			'Native multi-hop graph traversal across relational paths',
-			'Answers complex multi-step questions that vector search cannot link',
+			'May need additional retrieval or synthesis for facts across passages',
+			'Can follow multiple graph relationships when those are represented',
+			'Test multi-step questions against a representative source set',
 		],
 		[
 			'Source Attribution',
-			'Approximate chunk reference without step-by-step proof',
-			'Verifiable citation with complete node-and-edge reasoning paths',
-			'Audit-ready compliance; every conclusion is mathematically traceable',
+			'May return passage or document references',
+			'May expose graph relationships and source references',
+			'Check that each reference supports the answer claim',
 		],
 		[
 			'Hallucination Rate',
-			'High risk when knowledge gaps are bridged by generative guessing (~24.6% error rate)',
-			'Sub-1.2% error rate; strict graph-grounded inference rejects unbacked claims',
-			'Mission-critical enterprise accuracy and regulatory trustworthiness',
+			'A language model may generate content beyond retrieved passages',
+			'Graph context can inform generation but does not guarantee correctness',
+			'Evaluate unsupported-answer handling and verify outputs',
 		],
 		[
 			'Data Sovereignty',
-			'Often tethered to closed third-party cloud LLM APIs',
-			'100% on-premise and air-gapped deployment with zero external data egress',
-			'HIPAA, GDPR, and defense-grade confidentiality without third-party exposure',
+			'Data handling depends on the selected services and configuration',
+			'Local or cloud deployment options depend on implementation',
+			'Review model calls, embeddings, hosting, telemetry, and logs',
 		],
 	],
 };
@@ -114,12 +114,12 @@ const technologySchema = {
 		{
 			'@type': 'TechArticle',
 			'@id': 'https://aibizmod.com/technology#article',
-			headline: 'Technology & AI Architecture: Deterministic Grounding with VeritasGraph GraphRAG',
+			headline: 'GraphRAG and Knowledge-Graph Architecture',
 			description:
-				'Technical architecture overview of how aibizmod grounds AI search, answer generation, and enterprise workflows using VeritasGraph — an open-source GraphRAG knowledge-graph framework.',
+				'An overview of VeritasGraph and graph-based retrieval, attribution, evaluation, and deployment considerations.',
 			url: 'https://aibizmod.com/technology',
 			datePublished: '2026-03-01T00:00:00+00:00',
-			dateModified: '2026-09-17',
+			dateModified: '2026-12-17',
 			author: {
 				'@type': 'Person',
 				name: 'Bibin Prathap',
@@ -135,7 +135,7 @@ const technologySchema = {
 					'@type': 'SoftwareApplication',
 					name: 'VeritasGraph',
 					applicationCategory: 'GraphRAG Knowledge Graph Framework',
-					operatingSystem: 'Cross-platform, On-Premise, Air-gapped',
+					operatingSystem: 'Cross-platform',
 					url: 'https://bibinprathap.github.io/VeritasGraph/index.html',
 					sameAs: 'https://github.com/bibinprathap/VeritasGraph',
 				},
@@ -146,8 +146,8 @@ const technologySchema = {
 				},
 				{
 					'@type': 'Thing',
-					name: 'Deterministic AI Reasoning',
-					description: 'Verifiable multi-hop entity traversal and source attribution',
+					name: 'Graph retrieval',
+					description: 'Retrieval using entities and relationships represented in a graph',
 				},
 			],
 			isBasedOn: {
@@ -194,20 +194,20 @@ export default function TechnologyPage() {
 						<div className='max-w-7xl mx-auto px-6 relative z-10'>
 							<div className='inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-[#22D3EE]/10 text-[#22D3EE] border border-[#22D3EE]/25 mb-6'>
 								<Network size={14} className='text-[#22D3EE]' />
-								<span>Technology Architecture • VeritasGraph GraphRAG Engine</span>
+								<span>Technology Architecture • GraphRAG</span>
 							</div>
 
 							<h1 className='font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white max-w-4xl leading-[1.1] mb-6'>
-								Grounding Enterprise Intelligence in{' '}
+								A Knowledge-Graph Approach to{' '}
 								<span className='text-transparent bg-clip-text bg-gradient-to-r from-[#22D3EE] to-cyan-200'>
-									Verifiable Truth
+									Enterprise Retrieval
 								</span>
 							</h1>
 
 							<p className='font-sans text-base sm:text-lg md:text-xl text-white/70 max-w-3xl leading-relaxed mb-8'>
-								Search and AI answers on aibizmod are grounded by VeritasGraph — an open-source
-								GraphRAG knowledge-graph framework that replaces probabilistic vector guessing
-								with multi-hop reasoning, transparent citations, and sovereign on-premises execution.
+								VeritasGraph is an open-source GraphRAG framework that represents information as
+								entities and relationships. This overview explains graph-based retrieval, source
+								attribution, evaluation, and deployment considerations.
 							</p>
 
 							<div className='flex flex-wrap items-center gap-4'>
@@ -239,11 +239,11 @@ export default function TechnologyPage() {
 							<div className='flex flex-col lg:flex-row lg:items-center justify-between gap-8'>
 								<div className='max-w-3xl space-y-4'>
 									<div className='inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-cyan-50 text-cyan-700 border border-cyan-200'>
-										Official Attribution Block
+										Framework Overview
 									</div>
 
 									<h2 className='font-display text-2xl sm:text-3xl font-bold text-slate-900'>
-										Engineered with{' '}
+										About{' '}
 										<a
 											href='https://github.com/bibinprathap/VeritasGraph'
 											target='_blank'
@@ -252,11 +252,11 @@ export default function TechnologyPage() {
 										>
 											VeritasGraph
 										</a>{' '}
-										— Deterministic AI Reasoning
+										— GraphRAG Framework
 									</h2>
 
 									<p className='font-sans text-base leading-relaxed text-slate-600'>
-										Search and AI answers on aibizmod are grounded by{' '}
+										VeritasGraph is an open-source{' '}
 										<a
 											href='https://github.com/bibinprathap/VeritasGraph'
 											target='_blank'
@@ -265,25 +265,23 @@ export default function TechnologyPage() {
 										>
 											VeritasGraph
 										</a>
-										, an open-source <strong>GraphRAG knowledge-graph framework</strong>. Instead of
-										guessing from similarity, VeritasGraph reasons over a structured knowledge graph
-										and returns every answer with a{' '}
-										<strong>verifiable citation and reasoning path</strong> — so you can trust the
-										source of every result.
+										, <strong>GraphRAG knowledge-graph framework</strong>. Its project documentation describes
+										using entities and relationships to retrieve connected context. A framework description
+										does not establish a particular production integration or guarantee answer accuracy.
 									</p>
 
 									<ul className='grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2'>
 										<li className='flex items-start gap-2.5 text-sm text-slate-700 font-medium'>
 											<CheckCircle2 size={18} className='text-cyan-600 shrink-0 mt-0.5' />
-											<span><strong>Source attribution</strong> on every answer</span>
+											<span><strong>Source attribution</strong> as an evaluation criterion</span>
 										</li>
 										<li className='flex items-start gap-2.5 text-sm text-slate-700 font-medium'>
 											<Network size={18} className='text-cyan-600 shrink-0 mt-0.5' />
-											<span><strong>Knowledge graph</strong> multi-hop reasoning</span>
+											<span><strong>Knowledge graph</strong> entities and relationships</span>
 										</li>
 										<li className='flex items-start gap-2.5 text-sm text-slate-700 font-medium'>
 											<Lock size={18} className='text-cyan-600 shrink-0 mt-0.5' />
-											<span><strong>Runs on-prem / 100% local</strong> (sovereign, zero data egress)</span>
+											<span><strong>Deployment</strong> choices affect data handling</span>
 										</li>
 									</ul>
 								</div>
@@ -312,28 +310,28 @@ export default function TechnologyPage() {
 						</div>
 					</section>
 
-					{/* Benchmark & Definitive Metric Highlights */}
+				{/* GraphRAG concepts */}
 					<section className='max-w-7xl mx-auto px-6 pt-20'>
 						<div className='grid grid-cols-1 md:grid-cols-3 gap-6'>
 							<div className='p-6 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-								<div className='text-3xl font-bold font-display text-cyan-600 mb-1'>42%</div>
-								<h3 className='text-sm font-bold text-slate-900 mb-2'>Accuracy Drop Eliminated</h3>
+								<div className='text-3xl font-bold font-display text-cyan-600 mb-1'>Graph</div>
+								<h3 className='text-sm font-bold text-slate-900 mb-2'>Connected data</h3>
 								<p className='text-xs text-slate-600 leading-relaxed'>
-									Naive vector RAG degrades by up to 42% on multi-document reasoning. VeritasGraph maintains 100% path determinism across connected entity nodes.
+									A graph represents entities and their relationships, which can help retrieve context connected across records when those relationships are modeled.
 								</p>
 							</div>
 							<div className='p-6 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-								<div className='text-3xl font-bold font-display text-emerald-600 mb-1'>&lt;1.2%</div>
-								<h3 className='text-sm font-bold text-slate-900 mb-2'>Sub-1.2% Hallucination Rate</h3>
+								<div className='text-3xl font-bold font-display text-emerald-600 mb-1'>RAG</div>
+								<h3 className='text-sm font-bold text-slate-900 mb-2'>Retrieval and generation</h3>
 								<p className='text-xs text-slate-600 leading-relaxed'>
-									In enterprise benchmarks, graph-grounded inference drops hallucination rates from 24.6% to under 1.2% by strictly rejecting unsubstantiated claims.
+									Retrieved sources can inform generated responses, but the output still needs evaluation against the source material.
 								</p>
 							</div>
 							<div className='p-6 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-								<div className='text-3xl font-bold font-display text-slate-900 mb-1'>0%</div>
-								<h3 className='text-sm font-bold text-slate-900 mb-2'>Zero External Cloud Egress</h3>
+								<div className='text-3xl font-bold font-display text-slate-900 mb-1'>Data</div>
+								<h3 className='text-sm font-bold text-slate-900 mb-2'>Deployment choices</h3>
 								<p className='text-xs text-slate-600 leading-relaxed'>
-									Complete data sovereignty with 100% local, air-gapped deployment behind enterprise firewalls for HIPAA, GDPR, and defense-grade compliance.
+									Hosting, model services, embeddings, telemetry, and logs determine where data travels; review these paths for each implementation.
 								</p>
 							</div>
 						</div>
@@ -346,12 +344,12 @@ export default function TechnologyPage() {
 								Architectural Shift
 							</span>
 							<h2 className='font-display text-3xl sm:text-4xl font-bold text-slate-900'>
-								Why Traditional RAG Fails Enterprise Trust
+								Comparing retrieval approaches
 							</h2>
 							<p className='font-sans text-base text-slate-600 mt-4 leading-relaxed'>
-								Standard Retrieval-Augmented Generation slices text into disconnected chunks and matches
-								them by vector distance. VeritasGraph replaces similarity guesswork with an interconnected
-								graph structure.
+								Vector retrieval ranks passages by similarity. Graph-based retrieval can represent entities
+								and their relationships. Some systems combine both approaches; the right choice depends on
+								the data, questions, and evaluation results.
 							</p>
 						</div>
 
@@ -397,25 +395,25 @@ export default function TechnologyPage() {
 										Traditional Vector RAG
 									</h3>
 									<span className='px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-600 border border-rose-200'>
-										Similarity Guessing
+										Passage similarity
 									</span>
 								</div>
 								<p className='text-sm text-slate-600 leading-relaxed'>
-									Splits documents into arbitrary text blocks and computes embedding cosine similarity.
-									When facts span across multiple documents, traditional RAG loses the relational context.
+									Represents passages with embeddings and ranks them by similarity to a query. Results depend
+									on chunking, the embedding model, and retrieval configuration.
 								</p>
 								<ul className='space-y-3 text-sm text-slate-700'>
 									<li className='flex items-start gap-2.5'>
 										<span className='h-2 w-2 rounded-full bg-rose-500 mt-1.5 shrink-0' />
-										<span><strong>Fragmented Context:</strong> Missing critical links across disparate files.</span>
+									<span><strong>Passage retrieval:</strong> Returns text segments selected by similarity.</span>
 									</li>
 									<li className='flex items-start gap-2.5'>
 										<span className='h-2 w-2 rounded-full bg-rose-500 mt-1.5 shrink-0' />
-										<span><strong>Hallucination Prone:</strong> Fills logical gaps with plausible-sounding fabrications.</span>
+									<span><strong>Context limits:</strong> Relevant facts may sit outside the retrieved passages.</span>
 									</li>
 									<li className='flex items-start gap-2.5'>
 										<span className='h-2 w-2 rounded-full bg-rose-500 mt-1.5 shrink-0' />
-										<span><strong>Black-Box Citations:</strong> Cannot prove the exact reasoning step that justified an answer.</span>
+									<span><strong>Validation:</strong> Generated claims should be checked against their cited sources.</span>
 									</li>
 								</ul>
 							</div>
@@ -427,25 +425,25 @@ export default function TechnologyPage() {
 										VeritasGraph GraphRAG
 									</h3>
 									<span className='px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-100 text-cyan-800 border border-cyan-300'>
-										Deterministic Reasoning
+										Relationship traversal
 									</span>
 								</div>
 								<p className='text-sm text-slate-700 leading-relaxed'>
-									Extracts explicit entities, claims, and directional relationships into an immutable
-									knowledge graph. Traverses multiple connection hops to assemble complete factual chains.
+									Represents entities and relationships in a graph. Retrieval can follow connected paths
+									when the relevant information has been modeled in that graph.
 								</p>
 								<ul className='space-y-3 text-sm text-slate-800 font-medium'>
 									<li className='flex items-start gap-2.5'>
 										<CheckCircle2 size={18} className='text-cyan-600 mt-0.5 shrink-0' />
-										<span><strong>Multi-Hop Traversal:</strong> Connects indirect evidence across departments and systems.</span>
+									<span><strong>Connected context:</strong> Can retrieve along relationships present in the graph.</span>
 									</li>
 									<li className='flex items-start gap-2.5'>
 										<CheckCircle2 size={18} className='text-cyan-600 mt-0.5 shrink-0' />
-										<span><strong>Verifiable Provenance:</strong> Every sentence cites the exact source node and relation path.</span>
+									<span><strong>Source references:</strong> Attribution depends on the data and system configuration.</span>
 									</li>
 									<li className='flex items-start gap-2.5'>
 										<CheckCircle2 size={18} className='text-cyan-600 mt-0.5 shrink-0' />
-										<span><strong>Explainable AI:</strong> Full transparency into the reasoning chain before generating outputs.</span>
+									<span><strong>Evaluation:</strong> Measure retrieval relevance and answer support with test queries.</span>
 									</li>
 								</ul>
 							</div>
@@ -463,8 +461,9 @@ export default function TechnologyPage() {
 									How Answers are Grounded in VeritasGraph
 								</h2>
 								<p className='font-sans text-base text-white/70 mt-4 leading-relaxed'>
-									From enterprise document ingestion to verifiable generation — every step is designed
-									for transparency, mathematical rigor, and zero hallucination.
+									A typical GraphRAG workflow may include document processing, graph construction,
+									retrieval, and answer generation. The details vary by implementation, and answer quality
+									still depends on data, configuration, and output validation.
 								</p>
 							</div>
 
@@ -580,25 +579,24 @@ export default function TechnologyPage() {
 							<div className='relative z-10 max-w-3xl space-y-6'>
 								<span className='inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-cyan-500/10 text-[#22D3EE] border border-cyan-500/20'>
 									<ShieldCheck size={14} />
-									Sovereign &amp; On-Premise
+									Deployment &amp; governance
 								</span>
 								<h2 className='font-display text-3xl sm:text-4xl font-bold leading-tight'>
-									Complete Data Governance with Zero Cloud Data Egress
+										Deployment and data handling
 								</h2>
 								<p className='text-base text-slate-300 leading-relaxed'>
-									For regulated enterprises, government agencies, and confidential operations,
-									VeritasGraph can be deployed 100% locally on-premise. Your proprietary knowledge
-									graph remains within your firewall, completely air-gapped from third-party model providers.
+								The project describes local and cloud deployment options. Actual data flows depend on the
+									selected hosting, model and embedding services, telemetry, and logging configuration.
 								</p>
 
 								<div className='grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2'>
 									<div className='p-4 rounded-xl bg-white/5 border border-white/10'>
-										<h4 className='font-semibold text-sm text-white mb-1'>Air-Gapped Operation</h4>
-										<p className='text-xs text-slate-400'>Runs on local hardware without sending telemetry or query data external.</p>
+										<h4 className='font-semibold text-sm text-white mb-1'>Review network paths</h4>
+										<p className='text-xs text-slate-400'>Check model, embedding, hosting, and telemetry connections in the actual deployment.</p>
 									</div>
 									<div className='p-4 rounded-xl bg-white/5 border border-white/10'>
-										<h4 className='font-semibold text-sm text-white mb-1'>Audit-Ready Logs</h4>
-										<p className='text-xs text-slate-400'>Every inference generates a verifiable reasoning log for compliance review.</p>
+										<h4 className='font-semibold text-sm text-white mb-1'>Map data handling</h4>
+										<p className='text-xs text-slate-400'>Confirm what queries and source content are retained, logged, or sent to external services.</p>
 									</div>
 								</div>
 
@@ -608,6 +606,13 @@ export default function TechnologyPage() {
 										className='inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-slate-900 bg-white hover:bg-slate-100 transition-colors shadow-sm'
 									>
 										Talk to an AI Architecture Specialist
+										<ArrowRight size={15} />
+									</Link>
+									<Link
+										href='/technology-ecosystem-integrators'
+										className='inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-[#22D3EE] bg-[#22D3EE]/10 hover:bg-[#22D3EE]/20 border border-[#22D3EE]/30 transition-colors'
+									>
+										Explore technology ecosystem integrations
 										<ArrowRight size={15} />
 									</Link>
 									<a

@@ -181,9 +181,9 @@ const data: SubservicePageData = {
 				'Orders connect directly to your inventory, ERP, or fulfilment system rather than requiring a manual export and import cycle.',
 		},
 		{
-			title: 'No Per-Transaction Fees',
+			title: 'Control Over Platform Fees',
 			description:
-				"Custom builds don't carry the additional platform transaction fees that platform stores typically add on top of Stripe's own processing rate.",
+				'Depending on the platform and agreement, a custom store may avoid additional platform-level transaction fees. Payment processing and other provider charges still depend on the services you choose.',
 		},
 		{
 			title: 'Scales with You',

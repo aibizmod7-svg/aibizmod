@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { Inter, Manrope, Fraunces } from 'next/font/google';
 import localFont from 'next/font/local';
 import './globals.css';
 import SmoothScroll from '@/components/providers/SmoothScroll';
@@ -126,25 +125,11 @@ const entityGraph = {
 	],
 };
 
-const inter = Inter({
-	subsets: ['latin'],
+const inter = localFont({
+	src: './fonts/GeistVF.woff',
 	variable: '--font-inter',
 	display: 'swap',
-	weight: ['400', '500', '600', '700'],
-});
-
-const manrope = Manrope({
-	subsets: ['latin'],
-	variable: '--font-manrope',
-	display: 'swap',
-	weight: ['300', '400', '600', '700'],
-});
-
-const fraunces = Fraunces({
-	subsets: ['latin'],
-	variable: '--font-fraunces',
-	display: 'swap',
-	weight: ['400', '500', '600'],
+	weight: '100 900',
 });
 
 export const metadata: Metadata = {
@@ -194,7 +179,7 @@ export default function RootLayout({
 		<html
 			lang='en'
 			suppressHydrationWarning
-			className={`${inter.variable} ${generalSans.variable} ${manrope.variable} ${fraunces.variable}`}
+			className={`${inter.variable} ${generalSans.variable}`}
 		>
 			<head>
 				<link rel="preconnect" href="https://api.fontshare.com" />

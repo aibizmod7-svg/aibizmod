@@ -127,7 +127,7 @@ const data: SubservicePageData = {
 			industry: 'Financial Services',
 			title: 'Alerting Overhaul for a Trading Platform',
 			description:
-				'A trading platform had hundreds of alerts configured, most of which fired constantly. We rationalised alerting to cover meaningful thresholds with appropriate escalation paths, reducing alert noise by 80 percent.',
+				'A trading platform team can review noisy alerts, tune thresholds to operational signals, and define escalation paths, then monitor alert volume and missed incidents.',
 		},
 		{
 			industry: 'Healthcare',
@@ -145,7 +145,7 @@ const data: SubservicePageData = {
 			industry: 'Logistics',
 			title: 'Incident Runbook Development',
 			description:
-				'A logistics software company had no documented incident response procedures. We produced runbooks for their ten most common infrastructure incident types, enabling out-of-hours incidents to be handled by any team member.',
+				'A logistics software team can document response steps for recurring infrastructure incidents so on-call staff have a consistent reference during investigation and recovery.',
 		},
 	],
 

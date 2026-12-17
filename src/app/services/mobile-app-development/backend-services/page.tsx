@@ -42,9 +42,9 @@ const data: SubservicePageData = {
 
 	solves: {
 		challenge:
-			'Mobile apps are only as reliable and capable as their backend infrastructure. APIs without proper authentication expose data to anyone who can inspect network traffic. Push notification delivery rates below 50 percent undermine retention strategies. Payment integrations built on deprecated SDKs break in the middle of checkout flows. Backend systems designed for a hundred users fail under a thousand. These problems are preventable with correct architecture at the build stage.',
+			'Mobile apps depend on backend services for data access, notifications, payments, and scaling. APIs need appropriate authentication, authorization, transport security, and server-side validation to protect data. Notification delivery depends on device tokens, permissions, and provider behavior. Capacity should be tested against expected concurrency and workload rather than inferred from a user count. Assessing these constraints early helps teams choose a suitable design.',
 		challengePoints: [
-			'API security gaps exposing user data to anyone who can intercept or inspect network requests',
+			'API access controls that do not consistently authenticate users or authorize requests to protected data',
 			'Push notification infrastructure with low delivery rates undermining re-engagement efforts',
 			'Payment integration using outdated SDKs that break with operating system updates',
 			'Backend architecture that cannot scale beyond initial user volumes without significant rework',

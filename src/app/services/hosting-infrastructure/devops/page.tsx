@@ -165,7 +165,7 @@ const data: SubservicePageData = {
 
 	benefits: [
 		{
-			title: 'Deployments Go from Hours to Minutes',
+			title: 'Repeatable Deployments Through Automation',
 			description:
 				'Automated CI/CD pipelines remove the manual coordination overhead from releases, allowing teams to deploy frequently and confidently.',
 		},
@@ -187,7 +187,7 @@ const data: SubservicePageData = {
 		{
 			title: 'Safe Rollbacks',
 			description:
-				'Proper deployment strategies with health checks and automated rollback mean a bad deployment can be reversed in minutes rather than requiring emergency hotfixes under pressure.',
+				'Deployment strategies with health checks and tested rollback procedures give teams a defined response when a release fails.',
 		},
 		{
 			title: 'Reduced Deployment Risk',

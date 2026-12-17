@@ -115,7 +115,7 @@ const data: SubservicePageData = {
 			industry: 'SaaS',
 			title: 'Query Optimisation for a Slow Application',
 			description:
-				"A SaaS application's response times degraded as the customer database grew. Slow query log analysis identified five queries lacking appropriate indexes, adding them reduced average API response time from 800ms to 120ms.",
+				'A SaaS team can use slow-query logs and query plans to find missing indexes as a database grows, then benchmark API response times before and after any change.',
 		},
 		{
 			industry: 'E-commerce',
@@ -127,7 +127,7 @@ const data: SubservicePageData = {
 			industry: 'Finance',
 			title: 'High Availability Database Setup',
 			description:
-				'A financial services application required database failover capability within 30 seconds. We configured AWS RDS Multi-AZ with automated failover and documented the failover test procedure.',
+				'A financial services team can define a recovery-time objective, configure a suitable high-availability database architecture, and test failover against that objective.',
 		},
 		{
 			industry: 'Healthcare',
@@ -145,7 +145,7 @@ const data: SubservicePageData = {
 			industry: 'Media',
 			title: 'Read Replica for a Content Platform',
 			description:
-				"A content platform's reporting queries were competing with application traffic on the primary database. We configured a read replica, directing all analytics queries to it and reducing primary database load by 40 percent.",
+				'A content platform can route suitable reporting queries to a read replica to separate analytical workloads, then measure the effect on primary database load and replication lag.',
 		},
 	],
 

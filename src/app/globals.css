@@ -21,6 +21,8 @@
     --demo-bg:     #ffffff;
     --demo-text:   #1a1a1a;
     --font-satoshi: 'Satoshi', sans-serif;
+    --font-manrope: var(--font-inter);
+    --font-fraunces: Georgia;
   }
 
   * {

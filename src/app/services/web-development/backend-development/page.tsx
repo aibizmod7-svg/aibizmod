@@ -43,7 +43,7 @@ const data: SubservicePageData = {
 
 	solves: {
 		challenge:
-			"Frontend work gets the attention, but backend problems are what actually break products. An API that doesn't handle errors gracefully, a database schema designed around one use case that can't accommodate the next one, authentication that wasn't built with roles in mind from the start — these are the issues that cause rewrites six months after launch.",
+			"Frontend work gets the attention, but backend design also affects how reliably a product can change. An API without clear error handling, a database schema built for only one use case, or authentication without role requirements can lead to costly rework as the product evolves.",
 		challengePoints: [
 			'API endpoints with no error handling or inconsistent response formats',
 			"Database schema that doesn't scale as the product grows",

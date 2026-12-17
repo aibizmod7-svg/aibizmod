@@ -114,7 +114,7 @@ const data: SubservicePageData = {
 			industry: 'Finance',
 			title: 'Pre-Audit Security Remediation',
 			description:
-				'A financial services firm needed to pass a third-party security audit. Our pre-audit assessment identified 14 findings across server hardening, dependency vulnerabilities, and access controls, all resolved before the formal audit.',
+				'A financial services team preparing for an independent security review can assess server configuration, dependency risks, and access controls, then track remediation and retest findings before the review.',
 		},
 		{
 			industry: 'Healthcare',
