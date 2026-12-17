@@ -86,17 +86,17 @@ const socials = [
 	},
 	{
 		label: 'Instagram',
-		href: 'https://www.instagram.com/aibizmod2026/',
+		href: 'https://www.instagram.com/ai.bizmod',
 		icon: FaInstagram,
 	},
 	{
 		label: 'Pinterest',
-		href: 'https://pinterest.com/aibizmod',
+		href: 'https://pin.it/6CkVnAue0',
 		icon: FaPinterestP,
 	},
 	{
 		label: 'Facebook',
-		href: 'https://facebook.com/aibizmod',
+		href: 'https://www.facebook.com/profile.php?id=61597718217372',
 		icon: FaFacebookF,
 	},
 	{
