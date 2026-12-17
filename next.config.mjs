@@ -20,6 +20,15 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/brand-audit",
+        destination: "/tools/brand-audit",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

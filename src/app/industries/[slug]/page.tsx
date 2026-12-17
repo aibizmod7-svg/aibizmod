@@ -523,7 +523,7 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
             </div>
           </section>
 
-          {/* ── 5. PRODUCTION USE CASES (Modern Minimal Case Studies) ─── */}
+          {/* ── 5. EXAMPLE USE CASES ─────────────────────────────────── */}
           <section className="py-24 px-6 bg-[#F8FEFF] border-y border-cyan-100">
             <div className="max-w-7xl mx-auto">
               <AnimatedSection className="text-center mb-14">
@@ -539,10 +539,10 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
                     color: '#0E7490',
                   }}
                 >
-                  Key Implementations &amp; Case Studies
+                  Example Use Cases
                 </h2>
                 <p className="mt-3 text-slate-500 max-w-lg mx-auto text-sm sm:text-base leading-relaxed font-light">
-                  Real-world architectures deployed for enterprise performance, data privacy, and scale.
+                  Illustrative ways technology can support workflows in the {ind.name.toLowerCase()} sector. These examples describe possible implementations, not client case studies.
                 </p>
               </AnimatedSection>
 
@@ -552,9 +552,9 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
                     <div className="h-full flex flex-col relative overflow-hidden rounded-[28px] border border-cyan-100 bg-white p-7 sm:p-8 shadow-sm transition-all duration-300 hover:shadow-md hover:border-cyan-200 hover:-translate-y-1">
                       <div className="flex items-center justify-between gap-4 mb-5">
                         <span className="inline-flex items-center gap-1.5 rounded-full bg-cyan-50 px-3 py-1 text-[11px] font-mono font-bold tracking-wider text-cyan-800 border border-cyan-100">
-                          Case 0{i + 1}
+                          Example 0{i + 1}
                         </span>
-                        <span className="text-[11px] font-mono text-slate-400">Verified System</span>
+                        <span className="text-[11px] font-mono text-slate-400">Use case</span>
                       </div>
 
                       <h3 className="font-display font-bold text-[#0F172A] text-lg sm:text-xl leading-snug">

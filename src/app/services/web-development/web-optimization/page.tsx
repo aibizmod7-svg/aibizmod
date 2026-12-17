@@ -6,7 +6,7 @@ import SubservicePageLayout, {
 export const metadata: Metadata = {
 	title: 'Website Performance Optimisation | Core Web Vitals | aibizmod',
 	description:
-		'Core Web Vitals improvements, page speed optimisation, security hardening, and accessibility fixes that raise PageSpeed scores and reduce bounce rates.',
+		'Website performance audits, Core Web Vitals improvements, security hardening, and accessibility fixes guided by measured findings.',
 	keywords: [
 		'web optimization',
 		'website optimization',
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 	openGraph: {
 		title: 'Web Optimization & Performance | Core Web Vitals | aibizmod',
 		description:
-			'Systematic performance audits, Core Web Vitals improvements, security hardening, and accessibility fixes that make your website faster, safer, and more findable.',
+			'Systematic performance audits, Core Web Vitals improvements, security hardening, and accessibility fixes for a better site experience.',
 		url: '/services/web-development/web-optimization',
 	},
 };
@@ -36,16 +36,16 @@ const data: SubservicePageData = {
 	parentSlug: 'web-development',
 	slug: 'web-optimization',
 	tagline:
-		'Systematic performance audits, Core Web Vitals improvements, security hardening, and accessibility fixes that make your website faster, safer, and more findable — with measurable results at each stage.',
+		'Systematic performance audits, Core Web Vitals improvements, security hardening, and accessibility fixes, with changes measured against a baseline.',
 	heroImage:
 		'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80&auto=format&fit=crop',
 
 	solves: {
 		challenge:
-			'A slow website loses visitors before they convert. Pages that fail Core Web Vitals assessments are penalised in Google search rankings. Security gaps leave the site exposed to compromise. Accessibility failures exclude users and create legal exposure. These are all measurable, fixable problems — but they tend to accumulate quietly until they start affecting revenue or search visibility.',
+			'Slow pages can frustrate visitors before they reach important content or complete a task. Core Web Vitals are among the page-experience signals used by Google’s ranking systems, but they are considered alongside many other factors. Security gaps can expose a site to compromise, while accessibility barriers can prevent some users from completing tasks. These issues can accumulate quietly and are best assessed against the site’s actual performance, security and accessibility needs.',
 		challengePoints: [
-			'Page load times above three seconds driving measurable bounce rate increases',
-			'Core Web Vitals failures reducing organic search rankings across key landing pages',
+			'Slow page loads delaying access to important content and task flows',
+			'Core Web Vitals issues indicating loading, responsiveness or visual stability problems',
 			'Outdated dependencies and missing security headers leaving the site vulnerable',
 			'Accessibility failures that exclude users and risk compliance issues under WCAG guidelines',
 		],
@@ -170,9 +170,9 @@ const data: SubservicePageData = {
 				'Optimised assets, deferred scripts, and proper caching reduce page weight and improve time to interactive across all device types.',
 		},
 		{
-			title: 'Better Search Rankings',
+			title: 'Page Experience for Search',
 			description:
-				'Core Web Vitals are a Google ranking signal. Fixing failures in Largest Contentful Paint and Interaction to Next Paint improves organic search position for affected pages.',
+				'Core Web Vitals are one part of Google’s page-experience signals. Improving them can support a better user experience, but good scores alone do not guarantee higher rankings.',
 		},
 		{
 			title: 'Reduced Security Exposure',
@@ -192,7 +192,7 @@ const data: SubservicePageData = {
 		{
 			title: 'Monitoring Prevents Regression',
 			description:
-				'Automated performance monitoring catches new issues introduced by content changes or deployments before they affect user experience or search rankings.',
+				'Automated performance monitoring can catch regressions introduced by content changes or deployments before they undermine user experience or coincide with changes in search visibility.',
 		},
 	],
 

@@ -115,7 +115,7 @@ const data: SubservicePageData = {
 			industry: 'SaaS',
 			title: 'Migration from VPS to AWS for a Growing Product',
 			description:
-				'A SaaS company outgrew their fixed VPS hosting as user numbers grew. We migrated their application to AWS ECS with auto-scaling, reducing infrastructure cost and improving availability.',
+				'A SaaS team approaching the limits of fixed VPS capacity can assess a move to a service such as AWS ECS with autoscaling, comparing cost and availability against its workload requirements.',
 		},
 		{
 			industry: 'Retail',
@@ -145,7 +145,7 @@ const data: SubservicePageData = {
 			industry: 'Professional Services',
 			title: 'Cloud Cost Audit for an Established AWS Customer',
 			description:
-				"A professional services firm's AWS costs had grown without anyone reviewing utilisation. A cost audit identified 30 percent of spend going to unused or over-provisioned resources.",
+				'A professional services team can review cloud utilization and billing to identify idle or over-provisioned resources, then validate proposed savings against service requirements.',
 		},
 	],
 
@@ -206,7 +206,7 @@ const data: SubservicePageData = {
 		},
 		{
 			q: 'How do you manage cloud costs after migration?',
-			a: 'We configure billing alerts, implement tagging policies for cost attribution, and schedule a cost review at 30 and 90 days post-migration. We also review reserved instance purchasing once the usage pattern is stable, which typically reduces compute costs by 30 to 40 percent compared to on-demand pricing.',
+			a: 'We configure billing alerts, implement tagging policies for cost attribution, and schedule cost reviews after migration. Reserved capacity is considered once usage patterns are stable; any savings depend on workload, commitment terms, and utilization.',
 		},
 		{
 			q: 'What security standards do you configure by default?',

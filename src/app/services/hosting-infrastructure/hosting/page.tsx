@@ -120,7 +120,7 @@ const data: SubservicePageData = {
 			industry: 'E-commerce',
 			title: 'WooCommerce Hosting Optimisation',
 			description:
-				'A WooCommerce store was experiencing slow load times on shared hosting. We migrated to a configured VPS with a PHP-FPM and Nginx stack, reducing average page load time by 65 percent.',
+				'A WooCommerce store can assess whether a configured VPS with PHP-FPM and Nginx better fits its workload, then compare page performance before and after migration.',
 		},
 		{
 			industry: 'SaaS',
@@ -144,7 +144,7 @@ const data: SubservicePageData = {
 			industry: 'Non-profit',
 			title: 'Cost-Effective Managed Hosting Migration',
 			description:
-				'A non-profit organisation was overpaying for hosting that exceeded their requirements. We moved their WordPress site to a correctly sized Cloudways managed hosting environment, reducing monthly costs by 60 percent.',
+				'A non-profit can compare its WordPress hosting capacity and service needs with available managed plans, then validate any cost change after migration.',
 		},
 	],
 

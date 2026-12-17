@@ -31,13 +31,13 @@ export const industries: IndustryPage[] = [
       { name: 'Digital Marketing', href: '/services/digital-marketing', description: 'Drive traffic and revenue with paid campaigns, SEO, and email automation.' },
     ],
     useCases: [
-      { title: 'Automated inventory forecasting', description: 'ML models predict demand from historical sales, seasonality, and trends — reducing overstock by 30% and stockouts by 50%.' },
+      { title: 'Automated inventory forecasting', description: 'Models can use historical sales, seasonality, and trend data to estimate demand; the usefulness of a forecast depends on data quality, product mix, and operating conditions.' },
       { title: 'Personalised product recommendations', description: 'AI-driven recommendation engines that learn from browsing behaviour and purchase history to increase average order value.' },
       { title: 'Omnichannel customer data platform', description: 'Unify online and in-store customer data to deliver consistent personalised experiences across every touchpoint.' },
     ],
     faqs: [
       { q: 'Can you integrate with Shopify, WooCommerce, or Magento?', a: 'Yes. We build custom integrations with any e-commerce platform via API, or build headless commerce solutions from scratch for full control over performance and UX.' },
-      { q: 'How does AI help with inventory management?', a: 'AI models analyse historical sales data, seasonal trends, supplier lead times, and market signals to predict demand more accurately than manual forecasting, reducing both overstock and stockouts.' },
+      { q: 'How does AI help with inventory management?', a: 'Models can analyse historical sales, seasonal trends, supplier lead times, and relevant market signals to support demand planning. Teams should compare forecast performance with their existing process using their own data.' },
       { q: 'Do you work with small retailers or only large enterprises?', a: 'We work with businesses of all sizes. Small retailers benefit most from automation that eliminates manual tasks, while larger retailers use us for custom AI and data platform work.' },
     ],
   },
@@ -60,7 +60,7 @@ export const industries: IndustryPage[] = [
       { name: 'IT Consulting', href: '/services/it-consulting-it-services', description: 'Strategic technology planning for regulatory compliance and digital transformation.' },
     ],
     useCases: [
-      { title: 'Automated regulatory reporting', description: 'Extract, transform, and format data from multiple sources into compliance-ready reports — reducing preparation time from days to hours.' },
+      { title: 'Automated regulatory reporting', description: 'Extract, transform, and format data from multiple sources into reports that support review against the institution’s reporting requirements.' },
       { title: 'Risk scoring automation', description: 'ML models that analyse transaction patterns, customer data, and market signals to flag anomalies and assess risk in real time.' },
       { title: 'Digital customer onboarding', description: 'End-to-end digital workflows with identity verification, document processing, and automated compliance checks.' },
     ],
@@ -89,7 +89,7 @@ export const industries: IndustryPage[] = [
       { name: 'Mobile App Development', href: '/services/mobile-app-development', description: 'Build patient-facing and clinician-facing mobile applications for telehealth and monitoring.' },
     ],
     useCases: [
-      { title: 'AI-assisted clinical documentation', description: 'Speech-to-text and structured note generation that reduces clinician documentation time by 40% while improving record completeness.' },
+      { title: 'AI-assisted clinical documentation', description: 'Speech-to-text and structured note generation can support clinical documentation workflows; clinicians need to review drafts for accuracy and completeness before they enter the medical record.' },
       { title: 'Patient journey automation', description: 'Automated appointment reminders, follow-up communications, and care plan notifications that improve patient adherence and reduce no-shows.' },
       { title: 'Remote patient monitoring dashboard', description: 'Real-time dashboards that aggregate data from wearable devices and home monitoring equipment for clinician review.' },
     ],
@@ -118,7 +118,7 @@ export const industries: IndustryPage[] = [
       { name: 'IT Consulting', href: '/services/it-consulting-it-services', description: 'Digital transformation strategy for manufacturing and logistics operations.' },
     ],
     useCases: [
-      { title: 'Predictive maintenance scheduling', description: 'IoT sensor data analysed by ML models to predict equipment failure before it happens, reducing unplanned downtime by 35%.' },
+      { title: 'Predictive maintenance scheduling', description: 'IoT sensor data can be analysed for patterns that may indicate equipment issues, helping maintenance teams prioritize inspections and plan service.' },
       { title: 'Demand-driven production planning', description: 'AI models that adjust production schedules based on real-time demand signals, inventory levels, and supplier capacity.' },
       { title: 'Unified supply chain dashboard', description: 'Real-time visibility across warehouse, shipping, and production data from multiple facilities in a single operational view.' },
     ],
@@ -205,7 +205,7 @@ export const industries: IndustryPage[] = [
       { name: 'IT Consulting', href: '/services/it-consulting-it-services', description: 'Technology strategy for legal digitisation and practice management modernisation.' },
     ],
     useCases: [
-      { title: 'AI-assisted contract review', description: 'NLP models that extract key clauses, flag risks, and compare terms across contracts — reducing review time by 60% while improving consistency.' },
+      { title: 'AI-assisted contract review', description: 'NLP models can extract key clauses, flag terms for attention, and compare documents; qualified legal professionals remain responsible for interpretation and advice.' },
       { title: 'Automated compliance deadline tracking', description: 'System that monitors regulatory calendars, assigns tasks, and sends escalating alerts as deadlines approach.' },
       { title: 'Unified matter management dashboard', description: 'Single view across all active matters showing status, deadlines, billing, and client communications.' },
     ],
@@ -293,7 +293,7 @@ export const industries: IndustryPage[] = [
     ],
     useCases: [
       { title: 'Unified reservation management', description: 'Single platform aggregating bookings from website, phone, OTAs, and walk-ins with real-time availability and automatic synchronisation.' },
-      { title: 'AI demand forecasting for food inventory', description: 'Models that predict daily covers based on weather, events, seasonality, and historical patterns — reducing food waste by 25%.' },
+      { title: 'AI demand forecasting for food inventory', description: 'Models can estimate daily covers from weather, events, seasonality, and historical patterns to help teams plan purchasing and preparation.' },
       { title: 'Automated guest communication', description: 'Pre-arrival, during-stay, and post-checkout communication workflows triggered by booking events, improving guest satisfaction and review scores.' },
     ],
     faqs: [
@@ -357,7 +357,7 @@ export const industries: IndustryPage[] = [
     faqs: [
       { q: 'Do you build ATS systems or integrate with existing ones?', a: 'Both. We build custom applicant tracking systems for organisations with unique hiring workflows, and we integrate with Greenhouse, Lever, Workable, and Bullhorn for teams that want to extend their current ATS.' },
       { q: 'How does AI help with recruitment?', a: 'AI screens resumes faster, identifies top candidates based on actual hiring outcomes, automates interview scheduling, and reduces unconscious bias in initial screening — while keeping humans in the decision loop for final hiring.' },
-      { q: 'Can you build employee self-service portals?', a: 'Yes. We build portals where employees can submit HR requests, access payslips, manage leave, complete training, and find company policies — reducing HR admin volume by 40-60%.' },
+      { q: 'Can you build employee self-service portals?', a: 'Yes. We build portals where employees can submit HR requests, access payslips, manage leave, complete training, and find company policies. The effect on HR workload depends on the processes, adoption, and integrations involved.' },
     ],
   },
   {
@@ -451,7 +451,7 @@ export const industries: IndustryPage[] = [
     slug: 'telecom-iot',
     name: 'Telecom & IoT Networks',
     tagline: 'Edge telemetry, device provisioning, network observability, and high-throughput communication systems.',
-    description: 'Telecommunications providers and IoT hardware operators use aibizmod to build low-latency telemetry pipelines, automated device provisioning platforms, and predictive network maintenance systems. We architect for high concurrency and 99.999% uptime.',
+    description: 'Telecommunications providers and IoT hardware operators use aibizmod to build telemetry pipelines, automated device provisioning platforms, and predictive network maintenance systems. Architecture and availability targets are scoped to each deployment’s throughput, resilience, and operating requirements.',
     icon: '📡',
     heroImage: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800&q=80&auto=format&fit=crop',
     challenges: [
@@ -466,12 +466,12 @@ export const industries: IndustryPage[] = [
       { name: 'IT Consulting', href: '/services/it-consulting-it-services', description: 'Zero Trust architecture and cloud infrastructure optimization.' },
     ],
     useCases: [
-      { title: 'Real-time edge anomaly detection', description: 'ML models process device telemetry at the edge, flagging hardware failure or packet degradation in sub-10ms.' },
+      { title: 'Real-time edge anomaly detection', description: 'Models can process device telemetry near its source and flag patterns associated with hardware faults or packet degradation; latency depends on the devices, network, and processing design.' },
       { title: 'Automated FOTA update orchestrator', description: 'Staged fleet firmware deployment system with automated rollback and health verification.' },
       { title: 'Carrier-grade usage metering', description: 'Distributed event processing pipeline that rates and bills data usage in real-time.' },
     ],
     faqs: [
-      { q: 'Can you handle millions of concurrent IoT messages?', a: 'Yes. We engineer distributed streaming pipelines with Apache Kafka, MQTT brokers, and time-series databases designed for millions of events per second.' },
+      { q: 'Can you handle high volumes of concurrent IoT messages?', a: 'We design distributed streaming pipelines using technologies such as Kafka, MQTT brokers, and time-series databases. Capacity is sized and tested against the expected event rate, message sizes, retention needs, and failure requirements.' },
       { q: 'Do you support cellular, LoRaWAN, and satellite protocols?', a: 'Yes. We build protocol translation layers and unified APIs across cellular (4G/5G/NB-IoT), LoRaWAN, BLE, and satellite networks.' },
       { q: 'How do you secure IoT fleets against intrusion?', a: 'We implement zero-touch cryptographic device onboarding, mutual TLS (mTLS), tamper detection, and automated certificate renewal.' },
     ],
@@ -525,7 +525,7 @@ export const industries: IndustryPage[] = [
     ],
     useCases: [
       { title: 'One-stop citizen digital identity portal', description: 'Unified authentication platform allowing citizens to access municipal, tax, and social services with a single secure credential.' },
-      { title: 'Automated permit and license processing', description: 'Document OCR and rules engine that validates applicant eligibility instantly, reducing permit turnaround from 3 weeks to 2 hours.' },
+      { title: 'Automated permit and license processing', description: 'Document OCR and a rules engine can help check application information against eligibility requirements; decision times still depend on review steps, agency policy, and case complexity.' },
       { title: 'Open government data transparency portal', description: 'Publicly accessible dashboards and APIs providing transparent analytics on municipal budgets and public works.' },
     ],
     faqs: [
@@ -553,7 +553,7 @@ export const industries: IndustryPage[] = [
       { name: 'Web Development', href: '/services/web-development', description: 'Customer consumption portals with real-time smart meter analytics and dynamic tariffs.' },
     ],
     useCases: [
-      { title: 'AI renewable generation forecasting', description: 'Weather models combined with historical output data predict solar and wind generation 48 hours in advance with 96% accuracy.' },
+      { title: 'AI renewable generation forecasting', description: 'Weather forecasts and historical output data can inform solar and wind generation estimates; accuracy depends on the data, model, site, and forecast horizon.' },
       { title: 'Virtual Power Plant (VPP) dispatch engine', description: 'Automated system that aggregates and dispatches battery storage and distributed solar to stabilize frequency on the grid.' },
       { title: 'Customer energy efficiency dashboard', description: 'Real-time smart meter dashboard showing peak tariff hours and automated suggestions to reduce household energy costs.' },
     ],
@@ -583,7 +583,7 @@ export const industries: IndustryPage[] = [
     ],
     useCases: [
       { title: 'Automated LIMS data harmonization', description: 'Pipelines that extract raw data from sequencers, mass spectrometers, and plate readers into a structured queryable data lake.' },
-      { title: 'Clinical trial cohort matching', description: 'AI models that screen anonymized electronic health records to identify qualified clinical trial candidates 5x faster.' },
+      { title: 'Clinical trial cohort matching', description: 'AI-assisted screening of appropriately de-identified health records can help identify records that may match a study’s inclusion and exclusion criteria, subject to clinical and privacy review.' },
       { title: 'Validated 21 CFR Part 11 audit trail', description: 'Cryptographic electronic signature and audit log system ensuring complete data integrity for FDA regulatory submissions.' },
     ],
     faqs: [
@@ -596,7 +596,7 @@ export const industries: IndustryPage[] = [
     slug: 'automotive-mobility',
     name: 'Automotive & Fleet Mobility',
     tagline: 'Connected vehicle telemetry, EV charging infrastructure, and fleet routing optimization.',
-    description: 'Fleet operators and automotive mobility companies use aibizmod to build connected vehicle platforms, smart EV charging management systems, and AI route optimization software that reduces operational fuel and dispatch costs.',
+    description: 'Fleet operators and automotive mobility companies can use connected-vehicle data, EV charging workflows, and fleet-routing software to coordinate operations. Results depend on available data, operating constraints, and integration requirements.',
     icon: '🚗',
     heroImage: 'https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&q=80&auto=format&fit=crop',
     challenges: [
@@ -611,14 +611,14 @@ export const industries: IndustryPage[] = [
       { name: 'Mobile App Development', href: '/services/mobile-app-development', description: 'Driver workflow apps with turn-by-turn navigation and electronic proof of delivery.' },
     ],
     useCases: [
-      { title: 'Dynamic multi-stop route optimization', description: 'Graph routing algorithms calculate the most efficient delivery sequences considering real-time traffic and time windows, cutting fuel use by 18%.' },
-      { title: 'Smart EV depot charging scheduler', description: 'Load management system that schedules vehicle charging during off-peak power rates while ensuring 100% readiness for morning shifts.' },
-      { title: 'Predictive fleet component failure alerts', description: 'OBD-II and CAN bus telemetry analyzed to detect battery degradation and brake wear before roadside breakdown.' },
+      { title: 'Dynamic multi-stop route planning', description: 'Routing software can compare delivery sequences against traffic, vehicle capacity, and time-window constraints. Results depend on data quality, route conditions, and the planning horizon.' },
+      { title: 'EV depot charging schedules', description: 'Charging schedules can account for site capacity, tariffs, vehicle availability, and departure targets. Achievable readiness depends on charger, vehicle, and grid constraints.' },
+      { title: 'Fleet maintenance signals', description: 'OBD-II and CAN-bus telemetry can inform maintenance alerts for signals such as battery condition or brake-system status when the vehicle exposes suitable data. Alerts require validation and do not guarantee a fault will be detected before failure.' },
     ],
     faqs: [
-      { q: 'Can you integrate with existing telematics hardware (Geotab, Samsara, Webfleet)?', a: 'Yes. We build unified APIs that ingest data from any telematics hardware provider, OBD-II device, or OEM connected car API.' },
-      { q: 'Do you support OCPP standards for EV chargers?', a: 'Yes. Our EV charging management systems support OCPP 1.6J and 2.0.1 for open communication with any charging station.' },
-      { q: 'Can you build customer-facing delivery tracking portals?', a: 'Yes. We build real-time live map tracking portals with SMS notifications and electronic proof-of-delivery (ePOD).' },
+      { q: 'Can fleet software connect with existing telematics providers?', a: 'Integration may be possible through a provider API or device interface. Feasibility depends on the provider, available endpoints, permissions, data fields, and access to a test environment.' },
+      { q: 'Which charging protocol versions can an EV system use?', a: 'Protocol support depends on the chargers and charging-management software in scope. Confirm the required OCPP version, vendor implementation, and interoperability test process before finalizing an integration.' },
+      { q: 'Can you build customer-facing delivery tracking portals?', a: 'A portal can present location updates, delivery notifications, and electronic proof of delivery when the fleet platform exposes the required data and the selected notification channels are configured.' },
     ],
   },
   {

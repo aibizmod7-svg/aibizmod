@@ -54,8 +54,8 @@ const data: ServicePageData = {
 			highlight: 'Engineered for Conversion & Ownership.',
 		},
 		paragraphs: [
-			"A website that looks good but cannot connect to your CRM, accept bookings, or load under 2 seconds costs your business real revenue. Modern web applications require speed, clean code, and maintainable architecture.",
-			'We build custom Next.js web applications with lightning-fast Core Web Vitals, staging preview environments, headless API integrations, and structured handovers so you own and maintain your codebase without lock-in.',
+			'A website that looks polished but cannot connect to your CRM or accept bookings can create friction in important customer workflows. Modern web applications also need responsive performance, clear integrations, and maintainable architecture.',
+			'We build custom Next.js web applications around the required workflows, with performance checks, staging previews, API integrations, and a structured handover for the codebase.',
 		],
 		benefits: [
 			'Version-Controlled Next.js Codebase Ownership',

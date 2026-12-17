@@ -127,7 +127,7 @@ const data: SubservicePageData = {
 			industry: 'Food and Beverage',
 			title: 'Influencer Campaign for a New Product Launch',
 			description:
-				'A food brand partnered with micro-influencers in the health and wellness space to launch a new product line, generating trial reach at a fraction of the cost of equivalent paid advertising.',
+				'A food brand can assess micro-influencer partnerships for a product launch by comparing audience fit, reach, and total campaign cost with other available channels.',
 		},
 		{
 			industry: 'Hospitality',
@@ -139,7 +139,7 @@ const data: SubservicePageData = {
 			industry: 'SaaS',
 			title: 'LinkedIn Thought Leadership for a B2B Product',
 			description:
-				'A SaaS company used LinkedIn to build an audience of their target buyers through educational content about the problem their product solves, generating inbound enquiries over a 12-month programme.',
+				'A SaaS team can publish educational LinkedIn content for its target buyers and track audience growth and qualified enquiries over a defined reporting period.',
 		},
 		{
 			industry: 'Fitness',

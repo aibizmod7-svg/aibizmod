@@ -115,19 +115,19 @@ const data: SubservicePageData = {
 			industry: 'E-commerce',
 			title: 'Analytics Audit and Checkout Funnel Fix',
 			description:
-				'An online retailer had a 70 percent checkout abandonment rate but no data on where users were dropping. A funnel analysis combined with session recordings identified a confusing payment step, which was fixed and A/B tested against the control.',
+				'An online retailer can combine checkout funnel reporting with session recordings to locate where visitors leave the purchase flow, then test changes to confusing steps against a control.',
 		},
 		{
 			industry: 'SaaS',
 			title: 'Conversion Tracking for a Free Trial Funnel',
 			description:
-				'A SaaS company had no reliable data on trial-to-paid conversion by traffic source. We set up proper conversion events in GA4 and Google Ads, revealing that one campaign accounted for 60 percent of trials but 20 percent of paid conversions.',
+				'A SaaS team can configure trial and paid-conversion events in GA4 and Google Ads to compare traffic sources by downstream conversion quality.',
 		},
 		{
 			industry: 'Professional Services',
 			title: 'Lead Form Optimisation',
 			description:
-				'A professional services firm was generating significant traffic to a contact page with a low submission rate. Heatmap analysis revealed users were abandoning a 12-field form. A reduced three-field version A/B tested at double the conversion rate.',
+				'A professional services team can use funnel and interaction data to identify friction in a contact form, then test a shorter version and measure completion against the original.',
 		},
 		{
 			industry: 'Hospitality',
@@ -139,13 +139,13 @@ const data: SubservicePageData = {
 			industry: 'Finance',
 			title: 'Data Quality Audit for a Financial Services Site',
 			description:
-				'A financial services company found their GA4 data reporting 40 percent more sessions than their server logs. An audit identified double-counting from a misconfigured tag, correcting the data that budget decisions had been based on.',
+				'A financial services team can compare analytics reports with server logs to investigate session-count differences, including duplicate events, consent behavior, and tag configuration.',
 		},
 		{
 			industry: 'Education',
 			title: 'Application Funnel Analysis for a University',
 			description:
-				'A university wanted to improve the proportion of prospective students who completed their online application form. Funnel analysis identified a specific form stage with a 55 percent drop-off rate that had not been visible in aggregate data.',
+				'A university can use application-funnel reporting to locate stages where applicants leave and investigate form or process barriers that aggregate completion totals may hide.',
 		},
 	],
 

@@ -14,6 +14,7 @@ const subServiceSlugs: Record<string, string[]> = {
   'digital-marketing': ['brand-content', 'email-lifecycle-marketing', 'paid-advertising', 'performance-insights', 'search-marketing', 'social-media-marketing'],
   'hosting-infrastructure': ['cloud-solutions', 'database-services', 'devops', 'hosting', 'infrastructure-operations', 'security'],
   'it-consulting-it-services': ['architecture-design', 'cloud-infrastructure', 'devops-automation', 'managed-it-operations', 'security-compliance', 'strategy-transformation'],
+  'microsoft-stack': ['field-punchlist-safety-power-app', 'outlook-rfi-copilot', 'project-controls-power-bi', 'spec-compliance-power-app', 'teams-site-log-copilot'],
   'mobile-app-development': ['backend-services', 'consumer-apps', 'cross-platform-apps', 'enterprise-apps', 'maintenance-optimization', 'native-apps'],
   'software-development': ['business-applications', 'enterprise-software', 'industry-specific-software', 'product-development', 'software-modernization', 'tech-advisory-services'],
   'web-development': ['backend-development', 'cms-development', 'e-commerce-development', 'frontend-development', 'full-stack-development', 'web-optimization'],
@@ -28,13 +29,10 @@ const staticRoutes = [
   '/contact',
   '/faq',
   '/services',
-  '/ai-visibility-prompts',
-  '/how-we-audit-ai-visibility',
   '/comparisons',
   '/topics',
   '/tools',
   '/tools/brand-audit',
-  '/brand-audit',
   '/keywords',
   '/industries',
   '/technology-ecosystem-integrators',
@@ -65,7 +63,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/topics': 0.7,
     '/tools': 0.6,
     '/tools/brand-audit': 0.6,
-    '/brand-audit': 0.5,
     '/keywords': 0.6,
     '/industries': 0.7,
     '/technology-ecosystem-integrators': 0.7,
@@ -83,8 +80,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: priorityByRoute[route] ?? 0.8,
   }));
 
-  const extraPages: { url: string; changeFrequency: 'monthly'; priority: number }[] = [];
-
   const topicPages = topicHubs.map((t) => ({
     url: `${BASE}/topics/${t.slug}`,
     changeFrequency: 'monthly' as const,
@@ -95,7 +90,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE}/comparisons/${c.slug}`,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
-    lastModified: c.date ? new Date(c.date) : undefined,
   }));
 
   const industryPages = industries.map((i) => ({
@@ -114,8 +108,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE}/blog/${post.slug}`,
     changeFrequency: 'monthly' as const,
     priority: 0.6,
-    lastModified: post.date ? new Date(post.date) : undefined,
   }));
 
-  return [...statics, ...extraPages, ...topicPages, ...comparisonPages, ...industryPages, ...ecosystemPages, ...posts];
+  const entries = [...statics, ...topicPages, ...comparisonPages, ...industryPages, ...ecosystemPages, ...posts];
+  return [...new Map(entries.map((entry) => [entry.url, entry])).values()];
 }

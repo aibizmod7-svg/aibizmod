@@ -75,7 +75,7 @@ function KeywordReport({ result }: { result: KeywordResult }) {
     setExporting(true);
     try {
       const html2canvas = (await import("html2canvas")).default;
-      const { jsPDF } = await import("jspdf");
+      const jsPDF = (await import("jspdf")).default;
       const node = document.getElementById("keyword-report");
       if (!node) return;
       const canvas = await html2canvas(node, {
@@ -739,6 +739,7 @@ export default function KeywordResearchContent() {
                 <p className="mt-4 text-lg text-slate-500 max-w-2xl mx-auto leading-relaxed">
                   Expand a single seed keyword into dozens of long-tail variants via Google
                   Suggest, automatically grouped by search intent. Free, no signup, no API key.
+                  Suggestions show related searches, not search-volume or ranking-difficulty data.
                 </p>
 
                 <div className="mt-8 mx-auto w-full max-w-2xl">

@@ -134,7 +134,7 @@ const data: ServicePageData = {
 		},
 		{
 			q: 'What happens if a new code deployment crashes our live application?',
-			a: 'We build deployment pipelines with a rollback strategy. If the live app encounters errors after a release, our script immediately redirects traffic back to the previously built version. This recovery process takes less than 30 seconds.',
+			a: 'Deployment pipelines can include health checks and a rollback path to a previously built version. The recovery steps and timing depend on the application architecture and deployment setup, so they should be tested before production use.',
 		},
 		{
 			q: 'How do we verify that our database backups actually work?',

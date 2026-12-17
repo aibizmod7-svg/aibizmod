@@ -194,6 +194,18 @@ const serviceCards: ServiceCard[] = [
 		iconKey: 'barChart',
 	},
 	{
+		title: 'Agentic AI',
+		image:
+			'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=80&auto=format&fit=crop',
+		bullets: ['Goal-Oriented Agents', 'Multi-Step Workflows', 'Human Oversight'],
+		href: '/services/ai-automation/agentic-ai',
+		tag: '05 · Orchestration',
+		subtitle: 'Coordinate multi-step tasks.',
+		description: 'Plan agent workflows around defined goals, system permissions, and human review points.',
+		color: '#7c3aed',
+		iconKey: 'cpu',
+	},
+	{
 		title: 'Generative AI',
 		image:
 			'/services/ai-automation/generative-ai.webp',
