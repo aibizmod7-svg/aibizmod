@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy | aibizmod",
   description:
     "Privacy policy for aibizmod Ltd. — how we collect, use, and protect your personal data in compliance with UK GDPR and Indian data protection laws.",
-  alternates: { canonical: "https://aibizmod.com/privacy" },
+  alternates: { canonical: "https://www.aibizmod.com/privacy" },
   openGraph: {
     title: "Privacy Policy | aibizmod",
     description:

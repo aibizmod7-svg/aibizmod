@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/software-development/industry-specific-software',
+			'https://www.aibizmod.com/services/software-development/industry-specific-software',
 	},
 	openGraph: {
 		title: 'Industry-Specific Software | Vertical Solutions | aibizmod',

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 		'n8n automation',
 		'marketing automation',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/ai-automation' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/ai-automation' },
 	openGraph: {
 		title: 'Business Process Automation Services | aibizmod',
 		description:

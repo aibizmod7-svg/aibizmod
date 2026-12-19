@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'dialogue systems',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/conversational-ai',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/conversational-ai',
 	},
 	openGraph: {
 		title: 'Conversational AI & Chatbots | NLP | aibizmod',

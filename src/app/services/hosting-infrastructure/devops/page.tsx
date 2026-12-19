@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'pipeline management',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/hosting-infrastructure/devops',
+		canonical: 'https://www.aibizmod.com/services/hosting-infrastructure/devops',
 	},
 	openGraph: {
 		title: 'DevOps Services | CI/CD Pipelines | aibizmod',

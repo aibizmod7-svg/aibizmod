@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 		'business software solutions',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/software-development',
+		canonical: 'https://www.aibizmod.com/services/software-development',
 	},
 	openGraph: {
 		title: 'Custom Software Development | aibizmod',

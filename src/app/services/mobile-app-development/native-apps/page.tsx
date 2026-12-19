@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/mobile-app-development/native-apps',
+			'https://www.aibizmod.com/services/mobile-app-development/native-apps',
 	},
 	openGraph: {
 		title: 'Native Apps | iOS & Android | aibizmod',

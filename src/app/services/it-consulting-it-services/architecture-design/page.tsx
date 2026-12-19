@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/it-consulting-it-services/architecture-design',
+			'https://www.aibizmod.com/services/it-consulting-it-services/architecture-design',
 	},
 	openGraph: {
 		title: 'IT Architecture & Design | System Design | aibizmod',

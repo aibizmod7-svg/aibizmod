@@ -5,8 +5,10 @@ import { comparisons } from '@/data/comparisons';
 import { services } from '@/data/services';
 import { technologyPlatforms } from '@/data/technology-ecosystem';
 import { topicHubs } from '@/data/topics';
+import { BEST_AI_SEO_AGENCY_SLUGS } from '@/data/best-ai-seo-agency';
+import { SITE_URL } from '@/lib/site';
 
-const BASE = 'https://aibizmod.com';
+const BASE = SITE_URL;
 
 const subServiceSlugs: Record<string, string[]> = {
   'ai-automation': ['agentic-ai', 'ai-intelligence', 'ai-ml', 'ai-powered-apps', 'ai-visibility-audit', 'ai-vision', 'conversational-ai', 'deep-learning', 'generative-ai', 'llm', 'process-automation'],
@@ -33,6 +35,7 @@ const staticRoutes = [
   '/topics',
   '/tools',
   '/tools/brand-audit',
+  '/tools/llms-txt-generator',
   '/keywords',
   '/industries',
   '/technology-ecosystem-integrators',
@@ -63,6 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/topics': 0.7,
     '/tools': 0.6,
     '/tools/brand-audit': 0.6,
+    '/tools/llms-txt-generator': 0.6,
     '/keywords': 0.6,
     '/industries': 0.7,
     '/technology-ecosystem-integrators': 0.7,
@@ -110,6 +114,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const entries = [...statics, ...topicPages, ...comparisonPages, ...industryPages, ...ecosystemPages, ...posts];
+  const bestAiSeoAgencyPages = BEST_AI_SEO_AGENCY_SLUGS.map((slug) => ({
+    url: `${BASE}/best-ai-seo-agency/${slug}`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+
+  const entries = [...statics, ...topicPages, ...comparisonPages, ...industryPages, ...ecosystemPages, ...posts, ...bestAiSeoAgencyPages];
   return [...new Map(entries.map((entry) => [entry.url, entry])).values()];
 }

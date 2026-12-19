@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 		'Technology Services | Custom Software, Web Development, Mobile Apps | aibizmod',
 	description:
 		'aibizmod technology services include custom software development, web development, mobile app development, digital marketing, cloud infrastructure, IT consulting, automation, and customer experience management.',
-	alternates: { canonical: 'https://aibizmod.com/services' },
+	alternates: { canonical: 'https://www.aibizmod.com/services' },
 	openGraph: {
 		title: 'Technology Services | aibizmod',
 		description:

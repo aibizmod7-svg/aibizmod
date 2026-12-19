@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/customer-experience-management/cx-automation',
+			'https://www.aibizmod.com/services/customer-experience-management/cx-automation',
 	},
 	openGraph: {
 		title: 'CX Automation | AI Chatbots | aibizmod',

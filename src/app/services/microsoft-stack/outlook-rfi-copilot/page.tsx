@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'document intelligence RFI',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack/outlook-rfi-copilot',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack/outlook-rfi-copilot',
   },
   openGraph: {
     title: 'Outlook & Word RFI Copilot | aibizmod',

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'construction project controls',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack/project-controls-power-bi',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack/project-controls-power-bi',
   },
   openGraph: {
     title: 'Project Controls Power BI Template | aibizmod',

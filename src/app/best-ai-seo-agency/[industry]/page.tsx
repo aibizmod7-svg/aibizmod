@@ -9,28 +9,11 @@ import AnimatedSection from '@/components/common/AnimatedSection';
 import SectionHeading from '@/components/common/SectionHeading';
 import ShaderBackground from '@/components/ui/shader-background';
 import { getIndustry } from '@/data/industries';
+import { industryMap } from '@/data/best-ai-seo-agency';
 
 interface IndustryBestPageProps {
   params: { industry: string };
 }
-
-const industryMap: Record<string, { slug: string; name: string; icon: string }> = {
-  'retail-ecommerce': { slug: 'retail-ecommerce', name: 'Retail & E-commerce', icon: '🛒' },
-  'finance': { slug: 'finance', name: 'Finance & Banking', icon: '💰' },
-  'healthcare': { slug: 'healthcare', name: 'Healthcare & Health Tech', icon: '🏥' },
-  'manufacturing-logistics': { slug: 'manufacturing-logistics', name: 'Manufacturing & Logistics', icon: '🏭' },
-  'saas-subscription': { slug: 'saas-subscription', name: 'SaaS & Subscription', icon: '☁️' },
-  'professional-services': { slug: 'professional-services', name: 'Professional Services', icon: '💼' },
-  'legal': { slug: 'legal', name: 'Legal & Compliance', icon: '⚖️' },
-  'education': { slug: 'education', name: 'Education & EdTech', icon: '🎓' },
-  'real-estate': { slug: 'real-estate', name: 'Real Estate & Property', icon: '🏠' },
-  'hospitality': { slug: 'hospitality', name: 'Hospitality & Food Service', icon: '🏨' },
-  'sales-crm': { slug: 'sales-crm', name: 'Sales & CRM', icon: '📈' },
-  'hr-recruitment': { slug: 'hr-recruitment', name: 'HR & Recruitment', icon: '👥' },
-  'fitness': { slug: 'fitness', name: 'Fitness & Wellness', icon: '💪' },
-  'content-media': { slug: 'content-media', name: 'Content & Media', icon: '📰' },
-  'customer-support': { slug: 'customer-support', name: 'Customer Support', icon: '🎧' },
-};
 
 export function generateStaticParams() {
   return Object.values(industryMap).map((ind) => ({ industry: ind.slug }));
@@ -46,7 +29,7 @@ export function generateMetadata({ params }: IndustryBestPageProps): Metadata {
   return {
     title: `Best AI SEO Agency for ${industryInfo.name} | aibizmod`,
     description: `Looking for the best AI SEO agency for ${industryInfo.name.toLowerCase()}? aibizmod delivers GEO audits, schema implementation, citation gap fixes, and 90-day roadmaps tailored for ${industryInfo.name.toLowerCase()}.`,
-    alternates: { canonical: `https://aibizmod.com/best-ai-seo-agency/${industryInfo.slug}` },
+    alternates: { canonical: `https://www.aibizmod.com/best-ai-seo-agency/${industryInfo.slug}` },
     openGraph: {
       title: `Best AI SEO Agency for ${industryInfo.name} | aibizmod`,
       description: `GEO audits, schema fixes, and 90-day roadmaps for ${industryInfo.name.toLowerCase()}.`,

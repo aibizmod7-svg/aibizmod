@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Free AI Visibility Audit | Check Your GEO & AI Search Readiness | aibizmod",
   description:
     "Run a free AI visibility audit to see how ChatGPT, Google AI Overviews, Gemini, Claude, and Perplexity see your website. Get a scored report covering structured data, E-E-A-T, citability, and the fixes ranked by impact.",
-  alternates: { canonical: "https://aibizmod.com/ai-visibility-audit-report" },
+  alternates: { canonical: "https://www.aibizmod.com/ai-visibility-audit-report" },
   openGraph: {
     title: "Free AI Visibility Audit | AI Search Readiness Report | aibizmod",
     description:
@@ -22,15 +22,7 @@ const FAQ_SCHEMA = {
       name: "What is an AI visibility audit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "An AI visibility audit measures how easily AI search engines and answer engines — ChatGPT, Google AI Overviews, Gemini, Claude, and Perplexity — can discover, understand, verify, and cite your website. It scores your structured data, entity signals, E-E-A-T indicators, and overall citability, then lists the issues ranked by impact on your AI rankings.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How is the audit score calculated?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "The audit checks your site across several weighted categories including schema markup and structured data, content quality and E-E-A-T signals, entity recognition, AI platform citability, and technical crawlability. Each category contributes a weighted score, and failing sub-checks reduce your overall 0-100 visibility score.",
+        text: "It measures how easily AI search and answer engines — ChatGPT, Google AI Overviews, Gemini, Claude, and Perplexity — can discover, understand, verify, and cite your website, and scores the issues holding you back.",
       },
     },
     {
@@ -38,15 +30,15 @@ const FAQ_SCHEMA = {
       name: "Is the audit really free?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Enter any domain and you get a full scored report covering the major AI platforms, key issues found, recommended fixes, and a prioritised roadmap. No signup required for the free report.",
+        text: "Yes. Enter any domain and you get a full scored report with platform readiness, key issues, recommended fixes, and a roadmap — no signup required.",
       },
     },
     {
       "@type": "Question",
-      name: "Which AI platforms does the audit cover?",
+      name: "Which platforms does it cover?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The audit evaluates readiness for ChatGPT, Google AI Overviews, Gemini, Claude, and Perplexity, giving each a platform-specific score based on how its retrieval and citation behaviour works.",
+        text: "The audit scores your readiness for ChatGPT, Google AI Overviews, Gemini, Claude, and Perplexity, reflecting how each platform retrieves and cites information.",
       },
     },
   ],
@@ -191,6 +183,7 @@ export default function AIVisibilityAuditReportLayout({
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>

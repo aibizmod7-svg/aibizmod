@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'generative models',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/generative-ai',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/generative-ai',
 	},
 	openGraph: {
 		title: 'Generative AI Solutions | LLM Integration | aibizmod',

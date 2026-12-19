@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "knowledge retrieval",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/llm",
+    canonical: "https://www.aibizmod.com/services/ai-automation/llm",
   },
   openGraph: {
     title: "Large Language Models (LLMs) | Document Intelligence | aibizmod",

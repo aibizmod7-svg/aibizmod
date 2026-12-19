@@ -19,12 +19,12 @@ export const metadata: Metadata = {
 	title: 'GraphRAG & Knowledge Graph Architecture | aibizmod',
 	description:
 		'An overview of VeritasGraph, an open-source GraphRAG framework, covering knowledge graphs, retrieval, source attribution, and deployment considerations.',
-	alternates: { canonical: 'https://aibizmod.com/technology' },
+	alternates: { canonical: 'https://www.aibizmod.com/technology' },
 	openGraph: {
 		title: 'GraphRAG & Knowledge Graph Architecture | aibizmod',
 		description:
 			'An overview of VeritasGraph, an open-source GraphRAG framework, covering knowledge graphs, retrieval, source attribution, and deployment considerations.',
-		url: 'https://aibizmod.com/technology',
+		url: 'https://www.aibizmod.com/technology',
 	},
 };
 
@@ -113,11 +113,11 @@ const technologySchema = {
 	'@graph': [
 		{
 			'@type': 'TechArticle',
-			'@id': 'https://aibizmod.com/technology#article',
+			'@id': 'https://www.aibizmod.com/technology#article',
 			headline: 'GraphRAG and Knowledge-Graph Architecture',
 			description:
 				'An overview of VeritasGraph and graph-based retrieval, attribution, evaluation, and deployment considerations.',
-			url: 'https://aibizmod.com/technology',
+			url: 'https://www.aibizmod.com/technology',
 			datePublished: '2026-03-01T00:00:00+00:00',
 			dateModified: '2026-12-17',
 			author: {
@@ -128,7 +128,7 @@ const technologySchema = {
 			publisher: {
 				'@type': 'Organization',
 				name: 'aibizmod',
-				url: 'https://aibizmod.com',
+				url: 'https://www.aibizmod.com',
 			},
 			about: [
 				{
@@ -163,7 +163,7 @@ const technologySchema = {
 		},
 		{
 			'@type': 'FAQPage',
-			'@id': 'https://aibizmod.com/technology#faq',
+			'@id': 'https://www.aibizmod.com/technology#faq',
 			mainEntity: faqs.map((faq) => ({
 				'@type': 'Question',
 				name: faq.question,

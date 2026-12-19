@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'AI solutions',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/ai-intelligence',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/ai-intelligence',
 	},
 	openGraph: {
 		title: 'AI Intelligence & Analytics | Predictive Models | aibizmod',

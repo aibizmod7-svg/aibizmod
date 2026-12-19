@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/paid-advertising',
+			'https://www.aibizmod.com/services/digital-marketing/paid-advertising',
 	},
 	openGraph: {
 		title: 'Paid Advertising | Google & Social Ads | aibizmod',

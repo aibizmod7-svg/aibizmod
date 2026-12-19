@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/hosting-infrastructure/database-services',
+			'https://www.aibizmod.com/services/hosting-infrastructure/database-services',
 	},
 	openGraph: {
 		title: 'Database Services | SQL & NoSQL | aibizmod',

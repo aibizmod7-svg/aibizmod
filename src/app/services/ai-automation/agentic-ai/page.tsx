@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "cross-platform AI",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/agentic-ai",
+    canonical: "https://www.aibizmod.com/services/ai-automation/agentic-ai",
   },
   openGraph: {
     title: "Agentic AI & the Feedback Flow | aibizmod",

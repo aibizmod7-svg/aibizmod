@@ -13,12 +13,12 @@ export const metadata: Metadata = {
   title: 'Technology Ecosystem Integrators — Microsoft, AWS, Salesforce & More | aibizmod',
   description:
     'Technology ecosystem integrators connecting the platforms behind modern operations — Microsoft, Temenos, SAP, Salesforce, IBM, AWS, Oracle, and Red Hat. Explore what each technology does and how it fits your business.',
-  alternates: { canonical: 'https://aibizmod.com/technology-ecosystem-integrators' },
+  alternates: { canonical: 'https://www.aibizmod.com/technology-ecosystem-integrators' },
   openGraph: {
     title: 'Technology Ecosystem Integrators | aibizmod',
     description:
       'Explore the technology platforms behind business transformation — from Microsoft and AWS to Salesforce, SAP, Oracle, and Red Hat — and how we help integrate them.',
-    url: 'https://aibizmod.com/technology-ecosystem-integrators',
+    url: 'https://www.aibizmod.com/technology-ecosystem-integrators',
     type: 'website',
   },
 };
@@ -82,12 +82,12 @@ export default function TechnologyEcosystemPage() {
     name: 'Technology Ecosystem',
     description:
       'Technology platforms we explore and integrate as part of business transformation.',
-    url: 'https://aibizmod.com/technology-ecosystem-integrators',
+    url: 'https://www.aibizmod.com/technology-ecosystem-integrators',
     itemListElement: technologyPlatforms.map((p, i) => ({
       '@type': 'ListItem',
       position: i + 1,
       name: p.name,
-      url: `https://aibizmod.com/technology-ecosystem-integrators/${p.slug}`,
+      url: `https://www.aibizmod.com/technology-ecosystem-integrators/${p.slug}`,
     })),
   };
 

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/email-lifecycle-marketing',
+			'https://www.aibizmod.com/services/digital-marketing/email-lifecycle-marketing',
 	},
 	openGraph: {
 		title: 'Email & Lifecycle Marketing | Marketing Automation | aibizmod',

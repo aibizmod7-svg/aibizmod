@@ -7,6 +7,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
 import AnimatedSection from "@/components/common/AnimatedSection";
+import TopicHubLinks from "@/components/TopicHubLinks";
 import { blogAuthor, blogPosts, getBlogPost } from "@/data/blog";
 
 interface BlogDetailPageProps {
@@ -32,7 +33,7 @@ export function generateMetadata({ params }: BlogDetailPageProps): Metadata {
   return {
     title: `${post.title} | aibizmod`,
     description: post.excerpt,
-    alternates: { canonical: `https://aibizmod.com/blog/${post.slug}` },
+    alternates: { canonical: `https://www.aibizmod.com/blog/${post.slug}` },
     openGraph: {
       title: `${post.title} | aibizmod`,
       description: post.excerpt,
@@ -58,7 +59,7 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
-    image: `https://aibizmod.com${post.image}`,
+    image: `https://www.aibizmod.com${post.image}`,
     datePublished: new Date(post.date).toISOString(),
     dateModified: new Date(post.date).toISOString(),
     author: {
@@ -70,11 +71,11 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
     publisher: {
       "@type": "Organization",
       name: "aibizmod",
-      url: "https://aibizmod.com",
+      url: "https://www.aibizmod.com",
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://aibizmod.com/blog/${post.slug}`,
+      "@id": `https://www.aibizmod.com/blog/${post.slug}`,
     },
   };
 
@@ -348,6 +349,8 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
                   </ul>
                 </AnimatedSection>
               )}
+
+              <TopicHubLinks href={`/blog/${post.slug}`} />
 
               {/* Reviewer (rendered only when present) */}
               {post.reviewer && (

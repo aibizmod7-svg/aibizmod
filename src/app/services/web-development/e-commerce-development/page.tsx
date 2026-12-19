@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/web-development/e-commerce-development',
+			'https://www.aibizmod.com/services/web-development/e-commerce-development',
 	},
 	openGraph: {
 		title: 'E-Commerce Development | Custom Online Stores | aibizmod',

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/search-marketing',
+			'https://www.aibizmod.com/services/digital-marketing/search-marketing',
 	},
 	openGraph: {
 		title: 'SEO Services & AI Search Optimization | aibizmod',

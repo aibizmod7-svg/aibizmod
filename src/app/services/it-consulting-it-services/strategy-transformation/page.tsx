@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/it-consulting-it-services/strategy-transformation',
+			'https://www.aibizmod.com/services/it-consulting-it-services/strategy-transformation',
 	},
 	openGraph: {
 		title: 'IT Strategy & Transformation | Digital Transformation | aibizmod',

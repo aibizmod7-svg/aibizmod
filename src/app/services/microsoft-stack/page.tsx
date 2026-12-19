@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     'Microsoft 365 automation',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack',
   },
   openGraph: {
     title: 'Microsoft Stack & Copilot Services | aibizmod',

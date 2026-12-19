@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/web-development/backend-development',
+			'https://www.aibizmod.com/services/web-development/backend-development',
 	},
 	openGraph: {
 		title: 'Backend Development | APIs & Databases | aibizmod',

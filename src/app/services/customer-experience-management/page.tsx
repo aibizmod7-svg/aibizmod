@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 		'customer support systems',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/customer-experience-management',
+		canonical: 'https://www.aibizmod.com/services/customer-experience-management',
 	},
 	openGraph: {
 		title: 'Customer Experience Management | aibizmod',

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/social-media-marketing',
+			'https://www.aibizmod.com/services/digital-marketing/social-media-marketing',
 	},
 	openGraph: {
 		title: 'Social Media Marketing | Strategy & Management | aibizmod',

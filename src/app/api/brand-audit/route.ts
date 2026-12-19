@@ -48,7 +48,7 @@ async function safeFetch(url: string, timeoutMs = 8000): Promise<{ text: string 
     const response = await fetch(url, {
       signal: controller.signal,
       headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; AIBizMod-BrandAuditBot/1.0; +https://aibizmod.com/tools/brand-audit)",
+        "User-Agent": "Mozilla/5.0 (compatible; AIBizMod-BrandAuditBot/1.0; +https://www.aibizmod.com/tools/brand-audit)",
         Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.8",
       },
     });

@@ -8,6 +8,7 @@ interface SectionHeadingProps {
   description?: string;
   centered?: boolean;
   className?: string;
+  as?: "h1" | "h2" | "h3";
 }
 
 export default function SectionHeading({
@@ -16,6 +17,7 @@ export default function SectionHeading({
   description,
   centered = false,
   className,
+  as: Heading = "h2",
 }: SectionHeadingProps) {
   return (
     <div className={cn("flex flex-col", centered ? "items-center text-center" : "items-start text-left", className)}>
@@ -24,7 +26,7 @@ export default function SectionHeading({
       >
         {eyebrow}
       </span>
-      <h2
+      <Heading
         className="mt-6 font-display font-bold text-balance"
         style={{
           fontSize: "clamp(26px, 3.5vw, 38px)",
@@ -34,7 +36,7 @@ export default function SectionHeading({
         }}
       >
         {heading}
-      </h2>
+      </Heading>
       {description && (
         <p
           className={cn(

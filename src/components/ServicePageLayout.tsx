@@ -23,6 +23,7 @@ import { StarButton } from "@/components/ui/star-button";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
 import ServiceCardsSection, { type ServiceCard } from "@/components/ServiceCardsSection";
 import FeatureCarousel, { type CarouselFeature } from "@/components/ui/feature-carousel";
+import TopicHubLinks from "@/components/TopicHubLinks";
 
 // ─── Icon registry ────────────────────────────────────────────────────────────
 
@@ -99,7 +100,7 @@ export type { ServiceCard };
 // ─── Structured data ─────────────────────────────────────────────────────────
 
 function buildServiceSchema(data: ServicePageData) {
-  const pageUrl = `https://aibizmod.com/services/${data.slug}`;
+  const pageUrl = `https://www.aibizmod.com/services/${data.slug}`;
   const graph: Record<string, unknown>[] = [
     {
       '@type': 'Service',
@@ -111,10 +112,10 @@ function buildServiceSchema(data: ServicePageData) {
       url: pageUrl,
       provider: {
         '@type': 'Organization',
-        '@id': 'https://aibizmod.com/#organization',
+        '@id': 'https://www.aibizmod.com/#organization',
         name: 'aibizmod',
-        url: 'https://aibizmod.com',
-        logo: 'https://aibizmod.com/logo.png',
+        url: 'https://www.aibizmod.com',
+        logo: 'https://www.aibizmod.com/logo.svg',
       },
       areaServed: [
         { '@type': 'Country', name: 'United Kingdom' },
@@ -125,12 +126,12 @@ function buildServiceSchema(data: ServicePageData) {
         '@type': 'Audience',
         audienceType: 'Chief Technology Officers, Engineering Directors, Technical Product Leaders',
       },
-      termsOfService: 'https://aibizmod.com/terms',
+      termsOfService: 'https://www.aibizmod.com/terms',
       offers: {
         '@type': 'Offer',
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
-        url: 'https://aibizmod.com/contact',
+        url: 'https://www.aibizmod.com/contact',
       },
     },
     {
@@ -141,13 +142,13 @@ function buildServiceSchema(data: ServicePageData) {
           '@type': 'ListItem',
           position: 1,
           name: 'Home',
-          item: 'https://aibizmod.com',
+          item: 'https://www.aibizmod.com',
         },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'Services',
-          item: 'https://aibizmod.com/services',
+          item: 'https://www.aibizmod.com/services',
         },
         {
           '@type': 'ListItem',
@@ -683,6 +684,8 @@ export default function ServicePageLayout({
             </AnimatedSection>
           </div>
         </section>
+
+        <TopicHubLinks href={`/services/${data.slug}`} />
 
       </main>
       </StickyFooterLayout>
