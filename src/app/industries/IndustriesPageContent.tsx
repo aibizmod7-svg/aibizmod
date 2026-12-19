@@ -2,7 +2,7 @@
 
 import React, { useMemo } from "react";
 import Link from "next/link";
-import { ChevronRight, ArrowRight, Building2 } from "lucide-react";
+import { ChevronRight, ArrowRight, Building2, Sparkles } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
@@ -11,6 +11,7 @@ import ScrollMorphHero, { MorphHeroItem } from "@/components/ui/scroll-morph-her
 import IndustrySnappyExplorer from "@/components/industries/IndustrySnappyExplorer";
 import { StarButton } from "@/components/ui/star-button";
 import { industries } from "@/data/industries";
+import { industryMap as aiSeoAgencyIndustries } from "@/data/best-ai-seo-agency";
 
 export default function IndustriesPageContent() {
   // Convert industries into 3D Morph Hero items (20 total for the circular showcase)
@@ -60,6 +61,51 @@ export default function IndustriesPageContent() {
 
           {/* ── Full 3-Column Card Grid Directory ─────────────────────────── */}
           <IndustrySnappyExplorer />
+
+          {/* ── Best AI SEO Agency by Industry Listing ────────────────────── */}
+          <section className="px-6 py-16 bg-white border-t border-cyan-100/70">
+            <div className="mx-auto max-w-7xl">
+              <AnimatedSection className="text-center mb-10">
+                <div className="inline-flex items-center gap-2 rounded-full border border-cyan-100 bg-[#F8FEFF] px-3.5 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-cyan-800 shadow-sm mb-3">
+                  <Sparkles size={13} className="text-cyan-600" aria-hidden="true" />
+                  Industry AI Search Visibility
+                </div>
+                <h2
+                  className="font-display font-thin text-[#0F172A] text-balance"
+                  style={{ fontSize: "clamp(28px, 4vw, 46px)", lineHeight: 1.1 }}
+                >
+                  Best AI SEO Agency <span className="font-normal">by Industry</span>
+                </h2>
+                <p className="mt-3 mx-auto max-w-2xl text-sm leading-relaxed text-slate-600 md:text-base">
+                  Dedicated GEO audits, schema implementation, citation gap fixes, and 90-day roadmaps tailored to each sector we serve.
+                </p>
+              </AnimatedSection>
+
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {Object.values(aiSeoAgencyIndustries).map((ind) => (
+                  <Link
+                    key={ind.slug}
+                    href={`/best-ai-seo-agency/${ind.slug}`}
+                    className="group flex items-center justify-between gap-4 rounded-2xl border border-cyan-100/90 bg-white p-5 shadow-[0_4px_20px_rgba(15,23,42,0.03)] transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-[0_16px_40px_rgba(8,145,178,0.12)]"
+                  >
+                    <span className="min-w-0">
+                      <span className="block text-sm font-semibold text-[#0F172A] group-hover:text-cyan-700 sm:text-base">
+                        Best AI SEO Agency for {ind.name}
+                      </span>
+                      <span className="mt-1 block text-xs leading-relaxed text-slate-500">
+                        AI search visibility, GEO audits &amp; schema for {ind.name.toLowerCase()}
+                      </span>
+                    </span>
+                    <ArrowRight
+                      size={16}
+                      className="shrink-0 text-cyan-500 transition-transform group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
 
           {/* ── Credibility & Architecture Standards ───────────────────────── */}
           <section className="px-6 py-12 bg-slate-50/60 border-y border-cyan-100/80">

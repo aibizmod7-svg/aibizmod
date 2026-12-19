@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/customer-experience-management/customer-intelligence',
+			'https://www.aibizmod.com/services/customer-experience-management/customer-intelligence',
 	},
 	openGraph: {
 		title: 'Customer Intelligence | Analytics & Insights | aibizmod',

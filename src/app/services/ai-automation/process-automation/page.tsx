@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'workflow optimization',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/process-automation',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/process-automation',
 	},
 	openGraph: {
 		title: 'Business Process Automation | Workflow Automation | aibizmod',

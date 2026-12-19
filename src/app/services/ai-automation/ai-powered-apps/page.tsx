@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'deep learning applications',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/ai-powered-apps',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/ai-powered-apps',
 	},
 	openGraph: {
 		title: 'AI-Powered Applications | Machine Learning Development | aibizmod',

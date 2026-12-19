@@ -286,7 +286,7 @@ export const comparisons: ComparisonPage[] = [
     sources: [
       { label: 'LLMClicks.ai — current pricing and plans', url: 'https://llmclicks.ai/pricing' },
       { label: 'LLMClicks.ai reviews on G2', url: 'https://www.g2.com/products/llmclicks-ai/reviews' },
-      { label: 'aibizmod — AI Visibility Audit', url: 'https://aibizmod.com/services/ai-automation/ai-visibility-audit' },
+      { label: 'aibizmod — AI Visibility Audit', url: 'https://www.aibizmod.com/services/ai-automation/ai-visibility-audit' },
     ],
     relatedServices: [
       { name: 'AI Visibility Audit', href: '/services/ai-automation/ai-visibility-audit' },
@@ -338,7 +338,7 @@ export const comparisons: ComparisonPage[] = [
       { label: 'Otterly.ai — platform information', url: 'https://otterly.ai/' },
       { label: 'Otterly.ai — pricing and prompt allowances', url: 'https://otterly.ai/pricing' },
       { label: 'Otterly.ai reviews on G2', url: 'https://www.g2.com/products/otterly-ai/reviews' },
-      { label: 'aibizmod — AI Visibility Audit', url: 'https://aibizmod.com/services/ai-automation/ai-visibility-audit' },
+      { label: 'aibizmod — AI Visibility Audit', url: 'https://www.aibizmod.com/services/ai-automation/ai-visibility-audit' },
     ],
     relatedServices: [
       { name: 'AI Visibility Audit', href: '/services/ai-automation/ai-visibility-audit' },
@@ -389,7 +389,7 @@ export const comparisons: ComparisonPage[] = [
       { label: 'Peec AI — AI search analytics platform', url: 'https://peec.ai/' },
       { label: 'Peec AI — brand and agency pricing', url: 'https://peec.ai/pricing' },
       { label: 'Peec AI — agency pricing', url: 'https://peec.ai/pricing-agencies' },
-      { label: 'aibizmod — AI Visibility Audit', url: 'https://aibizmod.com/services/ai-automation/ai-visibility-audit' },
+      { label: 'aibizmod — AI Visibility Audit', url: 'https://www.aibizmod.com/services/ai-automation/ai-visibility-audit' },
     ],
     relatedServices: [
       { name: 'AI Visibility Audit', href: '/services/ai-automation/ai-visibility-audit' },
@@ -440,7 +440,7 @@ export const comparisons: ComparisonPage[] = [
       { label: 'Profound — answer engine insights and agents', url: 'https://www.tryprofound.com/' },
       { label: 'Profound — current pricing and plans', url: 'https://www.tryprofound.com/pricing' },
       { label: 'Profound — AEO Report', url: 'https://www.tryprofound.com/aeo-report' },
-      { label: 'aibizmod — AI Visibility Audit', url: 'https://aibizmod.com/services/ai-automation/ai-visibility-audit' },
+      { label: 'aibizmod — AI Visibility Audit', url: 'https://www.aibizmod.com/services/ai-automation/ai-visibility-audit' },
     ],
     relatedServices: [
       { name: 'AI Visibility Audit', href: '/services/ai-automation/ai-visibility-audit' },
@@ -491,7 +491,7 @@ export const comparisons: ComparisonPage[] = [
     sources: [
       { label: 'AIclicks — features documentation', url: 'https://docs.aiclicks.io/features' },
       { label: 'AIclicks — metrics overview', url: 'https://docs.aiclicks.io/metrics-overview' },
-      { label: 'aibizmod — AI Visibility Audit', url: 'https://aibizmod.com/services/ai-automation/ai-visibility-audit' },
+      { label: 'aibizmod — AI Visibility Audit', url: 'https://www.aibizmod.com/services/ai-automation/ai-visibility-audit' },
     ],
     relatedServices: [
       { name: 'AI Visibility Audit', href: '/services/ai-automation/ai-visibility-audit' },

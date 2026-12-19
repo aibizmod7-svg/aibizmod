@@ -17,6 +17,7 @@ import ShaderBackground from "@/components/ui/shader-background";
 import { StarButton } from "@/components/ui/star-button";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
 import { type IconKey } from "@/components/ServicePageLayout";
+import TopicHubLinks from "@/components/TopicHubLinks";
 import ProblemSolutionCard from "@/components/ui/ProblemSolutionCard";
 import CapabilitiesRollingSection from "@/components/ui/capabilities-rolling-section";
 // import { UseCaseCard3D } from "@/components/ui/use-case-card-3d"; // ← card-grid style (kept for reference)
@@ -300,6 +301,12 @@ export interface SubservicePageData {
   parentSlug: string;
   slug: string;
   tagline: string;
+  directAnswer?: {
+    question: string;
+    text: string;
+  };
+  solvesHeading?: string;
+  faqHeading?: string;
   heroBullets?: string[];
   heroImage: string;
 
@@ -323,7 +330,7 @@ export interface SubservicePageData {
 // ─── Structured data ─────────────────────────────────────────────────────────
 
 function buildSchema(data: SubservicePageData) {
-  const pageUrl = `https://aibizmod.com/services/${data.parentSlug}/${data.slug}`;
+  const pageUrl = `https://www.aibizmod.com/services/${data.parentSlug}/${data.slug}`;
   const graph: Record<string, unknown>[] = [
     {
       "@type": "Service",
@@ -335,10 +342,10 @@ function buildSchema(data: SubservicePageData) {
       url: pageUrl,
       provider: {
         "@type": "Organization",
-        "@id": "https://aibizmod.com/#organization",
+        "@id": "https://www.aibizmod.com/#organization",
         name: "aibizmod",
-        url: "https://aibizmod.com",
-        logo: "https://aibizmod.com/logo.png",
+        url: "https://www.aibizmod.com",
+        logo: "https://www.aibizmod.com/logo.svg",
       },
       areaServed: [
         { "@type": "Country", name: "United Kingdom" },
@@ -349,25 +356,25 @@ function buildSchema(data: SubservicePageData) {
         "@type": "Audience",
         audienceType: "Chief Technology Officers, Engineering Directors, Technical Product Leaders",
       },
-      termsOfService: "https://aibizmod.com/terms",
+      termsOfService: "https://www.aibizmod.com/terms",
       offers: {
         "@type": "Offer",
         priceCurrency: "USD",
         availability: "https://schema.org/InStock",
-        url: "https://aibizmod.com/contact",
+        url: "https://www.aibizmod.com/contact",
       },
     },
     {
       "@type": "BreadcrumbList",
       "@id": `${pageUrl}/#breadcrumb`,
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://aibizmod.com" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://aibizmod.com/services" },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.aibizmod.com" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://www.aibizmod.com/services" },
         {
           "@type": "ListItem",
           position: 3,
           name: data.parentName,
-          item: `https://aibizmod.com/services/${data.parentSlug}`,
+          item: `https://www.aibizmod.com/services/${data.parentSlug}`,
         },
         { "@type": "ListItem", position: 4, name: data.name, item: pageUrl },
       ],
@@ -608,6 +615,22 @@ export default function SubservicePageLayout({ data }: { data: SubservicePageDat
             </div>
           </section>
 
+          {data.directAnswer && (
+            <section className="border-b border-cyan-100 bg-white px-6 py-12 md:py-16">
+              <div className="mx-auto max-w-4xl">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-700">
+                  Direct Answer
+                </p>
+                <h2 className="mt-3 font-display text-2xl font-semibold leading-tight text-[#0F172A] md:text-3xl">
+                  {data.directAnswer.question}
+                </h2>
+                <p className="mt-4 text-base leading-8 text-slate-600 md:text-lg">
+                  {data.directAnswer.text}
+                </p>
+              </div>
+            </section>
+          )}
+
           {/* ── 2. What This Service Solves ─────────────────────────────────── */}
           <section
             className="relative overflow-hidden px-6 py-24 bg-[#F8FEFF]"
@@ -619,7 +642,7 @@ export default function SubservicePageLayout({ data }: { data: SubservicePageDat
             />
             <div className="relative mx-auto max-w-7xl">
               <AnimatedSection className="text-center mb-14">
-                <SectionHeading eyebrow="The Problem" heading="What This Service Solves" centered />
+                <SectionHeading eyebrow="The Problem" heading={data.solvesHeading ?? "What This Service Solves"} centered />
               </AnimatedSection>
 
               <ProblemSolutionCard
@@ -880,7 +903,7 @@ export default function SubservicePageLayout({ data }: { data: SubservicePageDat
                       lineHeight: 1.1,
                     }}
                   >
-                    A Few Things Clients Usually Ask
+                    {data.faqHeading ?? "A Few Things Clients Usually Ask"}
                   </h2>
                   <p className="text-[15px] text-slate-500 leading-relaxed">
                     Find answers to common questions about {data.name} solutions, setup procedures, scoping timelines, and deliverables.
@@ -937,6 +960,7 @@ export default function SubservicePageLayout({ data }: { data: SubservicePageDat
               </div>
             </section>
           )}
+          <TopicHubLinks href={`/services/${data.parentSlug}/${data.slug}`} />
         </main>
       </StickyFooterLayout>
     </>

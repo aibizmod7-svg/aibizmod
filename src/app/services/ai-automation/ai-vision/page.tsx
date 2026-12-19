@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'visual intelligence',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/ai-automation/ai-vision',
+		canonical: 'https://www.aibizmod.com/services/ai-automation/ai-vision',
 	},
 	openGraph: {
 		title: 'AI Vision & Image Recognition | Computer Vision | aibizmod',

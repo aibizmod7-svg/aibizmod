@@ -7,7 +7,7 @@ import { industries } from '@/data/industries';
 import { services } from '@/data/services';
 import { topicHubs } from '@/data/topics';
 
-const BASE = 'https://aibizmod.com';
+const BASE = 'https://www.aibizmod.com';
 
 const subServiceSlugs: Record<string, string[]> = {
   'ai-automation': ['agentic-ai', 'ai-intelligence', 'ai-ml', 'ai-powered-apps', 'ai-visibility-audit', 'ai-vision', 'conversational-ai', 'deep-learning', 'generative-ai', 'llm', 'process-automation'],
@@ -60,24 +60,23 @@ ${post.keyTakeaways.map((t) => `  * ${t}`).join('\n')}
 > Comprehensive technical, architectural, and service documentation feed for AI crawlers, answer engines, and autonomous agents.
 
 ## Executive Summary
-aibizmod Ltd. is an enterprise technology engineering and digital growth firm. The company designs, builds, and maintains custom software, enterprise web applications, mobile platforms, cloud infrastructure, AI automation workflows, machine learning systems, and customer experience tools. Headquartered in London, aibizmod serves enterprise and mid-market organizations across the UK, United States, India, Singapore, and Australia.
+aibizmod is a technology engineering and digital growth firm. The company describes services in custom software, enterprise web applications, mobile platforms, cloud infrastructure, AI automation workflows, machine learning systems, and customer experience tools.
 
 Contact: hello@aibizmod.com
 Website: ${BASE}
 
 ---
 
-## Technology Architecture & AI Grounding
-Search and AI answer generation on aibizmod are grounded by VeritasGraph — an open-source GraphRAG knowledge-graph framework. Instead of guessing answers based on probabilistic vector cosine similarity, VeritasGraph traverses a typed knowledge graph across multi-hop entity relationships and returns verifiable citation paths with zero cloud data egress.
+## VeritasGraph & GraphRAG Overview
+aibizmod publishes an overview of VeritasGraph, an open-source GraphRAG framework. The page describes knowledge-graph retrieval, source attribution, evaluation, and deployment considerations. It does not establish that VeritasGraph is integrated into aibizmod's production search or answer-generation systems.
 
-- Core Framework: VeritasGraph (GraphRAG Knowledge Graph & Source Attribution)
-- GitHub Repository: https://github.com/bibinprathap/VeritasGraph
-- Technical Documentation: https://bibinprathap.github.io/VeritasGraph/index.html
-- Canonical Architecture Page: ${BASE}/technology
-- Architectural Pillars:
-  1. Source attribution on every answer with explicit provenance paths
-  2. Multi-hop knowledge graph reasoning resolving connections across disparate documents
-  3. 100% on-premise, local execution guaranteeing zero cloud data egress and complete data sovereignty
+- Framework repository: https://github.com/bibinprathap/VeritasGraph
+- Framework documentation: https://bibinprathap.github.io/VeritasGraph/index.html
+- aibizmod overview: ${BASE}/technology
+- Evaluation considerations:
+  1. Compare graph-based and vector retrieval on representative questions and source data.
+  2. Check whether citations point to relevant passages and support each answer claim.
+  3. Review models, hosting, telemetry, and logging to determine how a deployment handles data.
 
 ---
 

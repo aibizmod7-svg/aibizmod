@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'field reporting Copilot',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack/teams-site-log-copilot',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack/teams-site-log-copilot',
   },
   openGraph: {
     title: 'Teams Daily Site Log Copilot | aibizmod',

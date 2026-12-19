@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/mobile-app-development/cross-platform-apps',
+			'https://www.aibizmod.com/services/mobile-app-development/cross-platform-apps',
 	},
 	openGraph: {
 		title: 'Cross-Platform Apps | React Native & Flutter | aibizmod',

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "deep learning solutions",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/deep-learning",
+    canonical: "https://www.aibizmod.com/services/ai-automation/deep-learning",
   },
   openGraph: {
     title: "Deep Learning Solutions | Neural Networks | aibizmod",

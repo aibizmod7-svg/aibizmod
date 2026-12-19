@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/mobile-app-development/consumer-apps',
+			'https://www.aibizmod.com/services/mobile-app-development/consumer-apps',
 	},
 	openGraph: {
 		title: 'Consumer Apps | User-Focused Mobile Development | aibizmod',

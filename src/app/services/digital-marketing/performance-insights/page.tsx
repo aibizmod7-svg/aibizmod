@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/performance-insights',
+			'https://www.aibizmod.com/services/digital-marketing/performance-insights',
 	},
 	openGraph: {
 		title: 'Analytics & Performance | GA4 & Dashboards | aibizmod',

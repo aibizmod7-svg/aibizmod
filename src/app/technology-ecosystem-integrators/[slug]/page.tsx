@@ -34,7 +34,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: TechnologyPageProps): Metadata {
   const platform = getTechnologyPlatform(params.slug);
   if (!platform) return { title: 'Technology not found', robots: { index: false } };
-  const canonical = `https://aibizmod.com/technology-ecosystem-integrators/${platform.slug}`;
+  const canonical = `https://www.aibizmod.com/technology-ecosystem-integrators/${platform.slug}`;
   return {
     title: `${platform.name} — ${platform.badge} | aibizmod`,
     description: platform.description,
@@ -64,18 +64,18 @@ export default function TechnologyPage({ params }: TechnologyPageProps) {
   if (!platform) notFound();
 
   const Icon = icons[platform.slug] || Bot;
-  const canonical = `https://aibizmod.com/technology-ecosystem-integrators/${platform.slug}`;
+  const canonical = `https://www.aibizmod.com/technology-ecosystem-integrators/${platform.slug}`;
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://aibizmod.com/' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.aibizmod.com/' },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Technology Ecosystem',
-        item: 'https://aibizmod.com/technology-ecosystem-integrators',
+        item: 'https://www.aibizmod.com/technology-ecosystem-integrators',
       },
       { '@type': 'ListItem', position: 3, name: platform.name, item: canonical },
     ],
@@ -87,10 +87,17 @@ export default function TechnologyPage({ params }: TechnologyPageProps) {
     headline: `${platform.name} Technology Capabilities`,
     description: platform.description,
     url: canonical,
+    author: {
+      '@type': 'Organization',
+      '@id': 'https://www.aibizmod.com/#organization',
+      name: 'aibizmod',
+      url: 'https://www.aibizmod.com',
+    },
     publisher: {
       '@type': 'Organization',
+      '@id': 'https://www.aibizmod.com/#organization',
       name: 'aibizmod',
-      url: 'https://aibizmod.com',
+      url: 'https://www.aibizmod.com',
     },
   };
 

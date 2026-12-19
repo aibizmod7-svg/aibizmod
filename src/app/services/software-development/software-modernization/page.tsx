@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/software-development/software-modernization',
+			'https://www.aibizmod.com/services/software-development/software-modernization',
 	},
 	openGraph: {
 		title: 'Software Modernization | Legacy System Upgrades | aibizmod',

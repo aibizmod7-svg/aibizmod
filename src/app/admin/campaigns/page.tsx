@@ -72,7 +72,7 @@ const PRESET_TEMPLATES = [
   <h1 style="color:#0f172a;">Welcome to Aibizmod!</h1>
   <p style="color:#334155;">We are excited to have you on board. Aibizmod helps you audit, analyze, and optimize your AI visibility.</p>
   <p style="color:#334155;">Get started by running your first AI Visibility Audit today.</p>
-  <p><a href="https://aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Run Your First Audit</a></p>
+  <p><a href="https://www.aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Run Your First Audit</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -86,7 +86,7 @@ const PRESET_TEMPLATES = [
   <h1 style="color:#0f172a;">Your Audit Results Are In</h1>
   <p style="color:#334155;">We have analyzed your domain and compiled a comprehensive AI Visibility report.</p>
   <p style="color:#334155;"><strong>Your Score:</strong> {{score}}/100</p>
-  <p><a href="https://aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">View Full Report</a></p>
+  <p><a href="https://www.aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">View Full Report</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -105,7 +105,7 @@ const PRESET_TEMPLATES = [
     <li>New dashboard with engagement analytics</li>
     <li>Improved campaign email tracking</li>
   </ul>
-  <p><a href="https://aibizmod.com/blog" style="color:#0070f3;">Read the full update →</a></p>
+  <p><a href="https://www.aibizmod.com/blog" style="color:#0070f3;">Read the full update →</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -118,7 +118,7 @@ const PRESET_TEMPLATES = [
     body: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:32px;background:#f8fafc;border-radius:12px;">
   <h1 style="color:#0f172a;">Is Your Business AI-Ready?</h1>
   <p style="color:#334155;">We noticed you haven't tried our AI Visibility Audit yet. Discover how AI models like ChatGPT, Claude, and Gemini perceive your brand.</p>
-  <p><a href="https://aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Run Free Audit</a></p>
+  <p><a href="https://www.aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Run Free Audit</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -131,7 +131,7 @@ const PRESET_TEMPLATES = [
     body: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:32px;background:#f8fafc;border-radius:12px;">
   <h1 style="color:#0f172a;">The AI Visibility Gap</h1>
   <p style="color:#334155;">Did you know that most businesses score below 50/100 on AI visibility? Find out where your brand stands with a free audit.</p>
-  <p><a href="https://aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Check Your Score</a></p>
+  <p><a href="https://www.aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Check Your Score</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -144,7 +144,7 @@ const PRESET_TEMPLATES = [
     body: `<div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:32px;background:#f8fafc;border-radius:12px;">
   <h1 style="color:#0f172a;">Don't Miss Out</h1>
   <p style="color:#334155;">This is your last opportunity to claim a free AI Visibility Audit. Understand how AI sees your business and get actionable recommendations.</p>
-  <p><a href="https://aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Claim Now</a></p>
+  <p><a href="https://www.aibizmod.com/ai-visibility-audit-report" style="background:#0f172a;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;display:inline-block;">Claim Now</a></p>
   <p style="color:#64748b;">Best,<br/>The Aibizmod Team</p>
 </div>`,
   },
@@ -519,7 +519,7 @@ export default function CampaignsPage() {
               <textarea
                 value={message}
                 onChange={e => setMessage(e.target.value)}
-                placeholder={"<h2>Hello!</h2>\n<p>Your message here...</p>\n<p><a href=\"https://aibizmod.com\">Visit Aibizmod</a></p>"}
+                placeholder={"<h2>Hello!</h2>\n<p>Your message here...</p>\n<p><a href=\"https://www.aibizmod.com\">Visit Aibizmod</a></p>"}
                 rows={10}
                 className="admin-input resize-y px-4 py-2.5 font-mono"
               />

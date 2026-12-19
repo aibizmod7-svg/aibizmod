@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 		'web development India',
 		'web developers',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/web-development' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/web-development' },
 	openGraph: {
 		title: 'Web Development Services | aibizmod',
 		description:

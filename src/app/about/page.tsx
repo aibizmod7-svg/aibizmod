@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 	title: 'About aibizmod | Technology Consulting Company',
 	description:
 		'About aibizmod — a team of builders and technologists delivering custom software, web development, mobile apps, and technology consulting for businesses worldwide.',
-	alternates: { canonical: 'https://aibizmod.com/about' },
+	alternates: { canonical: 'https://www.aibizmod.com/about' },
 	openGraph: {
 		title: 'About aibizmod | Technology Company',
 		description:

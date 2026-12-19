@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/web-development/full-stack-development',
+			'https://www.aibizmod.com/services/web-development/full-stack-development',
 	},
 	openGraph: {
 		title: 'Full Stack Development | React, Node.js & Database | aibizmod',

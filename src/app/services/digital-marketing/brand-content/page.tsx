@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'thought leadership',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/digital-marketing/brand-content',
+		canonical: 'https://www.aibizmod.com/services/digital-marketing/brand-content',
 	},
 	openGraph: {
 		title: 'Brand & Content Marketing | Content Strategy | aibizmod',

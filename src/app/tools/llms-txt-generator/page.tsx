@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "Perplexity SEO",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/tools/llms-txt-generator",
+    canonical: "https://www.aibizmod.com/tools/llms-txt-generator",
   },
   openGraph: {
     title: "Free llms.txt Generator & Auditor | AI SEO Tool | aibizmod",
@@ -48,11 +48,11 @@ export default function LLMsTxtGeneratorPage() {
     },
     description:
       "Generate and audit llms.txt files according to the official Answer.AI and llmstxt.org specification.",
-    url: "https://aibizmod.com/tools/llms-txt-generator",
+    url: "https://www.aibizmod.com/tools/llms-txt-generator",
     provider: {
       "@type": "Organization",
       name: "aibizmod",
-      url: "https://aibizmod.com",
+      url: "https://www.aibizmod.com",
     },
   };
 

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/customer-experience-management/customer-engagement',
+			'https://www.aibizmod.com/services/customer-experience-management/customer-engagement',
 	},
 	openGraph: {
 		title: 'Customer Engagement | Loyalty Programs | aibizmod',

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'keyword clustering',
     'long-tail keyword research',
   ],
-  alternates: { canonical: 'https://aibizmod.com/keywords' },
+  alternates: { canonical: 'https://www.aibizmod.com/keywords' },
   openGraph: {
     title: 'Keyword Research Tool | aibizmod',
     description:

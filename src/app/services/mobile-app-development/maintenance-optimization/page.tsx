@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/mobile-app-development/maintenance-optimization',
+			'https://www.aibizmod.com/services/mobile-app-development/maintenance-optimization',
 	},
 	openGraph: {
 		title: 'App Maintenance & Optimization | App Support | aibizmod',

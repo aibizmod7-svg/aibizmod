@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 		'IT consulting company',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/it-consulting-it-services',
+		canonical: 'https://www.aibizmod.com/services/it-consulting-it-services',
 	},
 	openGraph: {
 		title: 'IT Consulting Services | aibizmod',

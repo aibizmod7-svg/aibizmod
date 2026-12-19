@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "Terms of Service | aibizmod",
   description:
     "Terms of service for aibizmod Ltd. — terms governing the use of our website and the provision of technology services to clients.",
-  alternates: { canonical: "https://aibizmod.com/terms" },
+  alternates: { canonical: "https://www.aibizmod.com/terms" },
   openGraph: {
     title: "Terms of Service | aibizmod",
     description:

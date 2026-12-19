@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 		'ppc management',
 		'google ads agency',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/digital-marketing' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/digital-marketing' },
 	openGraph: {
 		title: 'Digital Marketing Services | aibizmod',
 		description:

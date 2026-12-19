@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/it-consulting-it-services/security-compliance',
+			'https://www.aibizmod.com/services/it-consulting-it-services/security-compliance',
 	},
 	openGraph: {
 		title: 'IT Security & Compliance | Security Assessment | aibizmod',

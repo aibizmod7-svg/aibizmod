@@ -24,7 +24,7 @@ export function generateMetadata({ params }: TopicDetailPageProps): Metadata {
   return {
     title: `${hub.title} | aibizmod`,
     description: hub.excerpt,
-    alternates: { canonical: `https://aibizmod.com/topics/${hub.slug}` },
+    alternates: { canonical: `https://www.aibizmod.com/topics/${hub.slug}` },
     openGraph: {
       title: `${hub.title} | aibizmod`,
       description: hub.excerpt,
@@ -57,9 +57,10 @@ export default function TopicDetailPage({ params }: TopicDetailPageProps) {
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
+    name: hub.title,
     headline: hub.title,
     description: hub.excerpt,
-    url: `https://aibizmod.com/topics/${hub.slug}`,
+    url: `https://www.aibizmod.com/topics/${hub.slug}`,
   };
 
   return (

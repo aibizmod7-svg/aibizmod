@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/it-consulting-it-services/devops-automation',
+			'https://www.aibizmod.com/services/it-consulting-it-services/devops-automation',
 	},
 	openGraph: {
 		title: 'DevOps & Automation | CI/CD Pipelines | aibizmod',

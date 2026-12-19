@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/software-development/business-applications',
+			'https://www.aibizmod.com/services/software-development/business-applications',
 	},
 	openGraph: {
 		title: 'Business Applications | Custom Software | aibizmod',

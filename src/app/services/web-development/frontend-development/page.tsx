@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/web-development/frontend-development',
+			'https://www.aibizmod.com/services/web-development/frontend-development',
 	},
 	openGraph: {
 		title: 'Frontend Development | React & Next.js | aibizmod',

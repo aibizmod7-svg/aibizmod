@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/customer-experience-management/cx-it-consulting',
+			'https://www.aibizmod.com/services/customer-experience-management/cx-it-consulting',
 	},
 	openGraph: {
 		title: 'CX IT Consulting | Customer Technology Strategy | aibizmod',
