@@ -36,6 +36,10 @@ const data: SubservicePageData = {
 	slug: 'generative-ai',
 	tagline:
 		'Integrate large language models into your product or internal operations to handle content generation, document processing, and decision support at the scale your team cannot match manually.',
+	directAnswer: {
+		question: 'How should you compare providers for connecting generative AI to existing business systems?',
+		text: 'Start by documenting the business workflow, systems, data, and people involved, then compare providers on compatibility, API and webhook needs, data privacy and access controls, output testing, human review, implementation and ongoing costs, monitoring, maintenance, ownership, and support. Ask each provider to explain its approach against the same workflow and acceptance criteria.',
+	},
 	heroImage:
 		'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1000&q=80&auto=format&fit=crop',
 
@@ -211,6 +215,26 @@ const data: SubservicePageData = {
 		{
 			q: 'Can the AI output feed directly into our existing software?',
 			a: 'Yes. We build structured output pipelines where the LLM produces JSON or formatted data rather than free text, which then feeds directly into your application logic, CRM, document management system, or workflow automation.',
+		},
+		{
+			q: 'What should we compare when evaluating generative AI integration providers?',
+			a: 'Compare providers against the same business workflow and ask how they will: (1) work with your existing applications and systems; (2) handle required APIs, webhooks, and data flows; (3) protect data and limit access; (4) test output quality against representative examples; (5) route sensitive outputs for human review or approval; (6) explain implementation effort and ongoing model, API, hosting, and support costs; and (7) monitor and maintain the integration while documenting ownership and handover. Also check whether they first understand the process, exceptions, and users involved before proposing a model or architecture.',
+		},
+		{
+			q: 'How can we compare ongoing costs for a generative AI integration?',
+			a: 'Ask each provider to separate implementation work from recurring model or API usage, hosting, monitoring, maintenance, and support. Compare estimates using the same expected workload, usage assumptions, and service scope, and clarify what your team will own or operate after handover. The actual costs depend on the selected model, deployment, usage, integrations, and support arrangement.',
+		},
+	],
+	relatedResources: [
+		{
+			title: 'Process Automation',
+			description: 'Review API and webhook integrations that connect automated workflows with existing tools and data.',
+			href: '/services/ai-automation/process-automation',
+		},
+		{
+			title: 'AI-Powered Apps',
+			description: 'Explore application development that integrates AI features into web or mobile products.',
+			href: '/services/ai-automation/ai-powered-apps',
 		},
 	],
 };

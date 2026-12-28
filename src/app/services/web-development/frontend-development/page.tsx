@@ -38,6 +38,10 @@ const data: SubservicePageData = {
 	slug: 'frontend-development',
 	tagline:
 		'Responsive websites, landing pages, SPAs, and progressive web apps built to a spec — not a template. Every component is written for your data model and tested across devices before it ships.',
+	directAnswer: {
+		question: 'Which developers can create a custom React application for my company?',
+		text: 'AIBizmod builds custom React and Next.js frontends for web applications, single-page applications, and progressive web apps. Project work can be scoped around your requirements and user flows, component-based interfaces, responsive testing, performance review, API readiness, accessibility, and a versioned code handover.',
+	},
 	heroImage:
 		'/services/web-development/frontend-development-hero.webp',
 
@@ -212,6 +216,24 @@ const data: SubservicePageData = {
 		{
 			q: 'What happens after the site launches?',
 			a: 'You receive the repository, deployment configuration, and handover documentation. We offer a post-launch support period to catch anything that needs fixing. Ongoing maintenance retainers are available if you want us to handle updates on a regular basis.',
+		},
+		{
+			q: 'What should we prepare before starting a custom React application?',
+			a: 'Prepare the business goal, user types and main tasks, key screens and workflows, available designs or brand guidance, and any existing APIs or data the interface must use. Also clarify responsive and accessibility needs, performance expectations, required browsers and devices, how the application will be tested, and who will own content, deployment, and maintenance. If the project needs backend architecture, authentication, or database work as well as a React frontend, include those requirements in scope from the start.',
+		},
+	],
+	relatedResources: [
+		{
+			title: 'Full Stack Development',
+			description:
+				'Explore end-to-end web application work when a React frontend also needs backend APIs, databases, or deployment.',
+			href: '/services/web-development/full-stack-development',
+		},
+		{
+			title: 'Web Optimization',
+			description:
+				'Explore performance, Core Web Vitals, security, and accessibility improvement services.',
+			href: '/services/web-development/web-optimization',
 		},
 	],
 };

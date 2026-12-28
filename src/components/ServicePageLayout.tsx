@@ -84,6 +84,13 @@ export interface ServicePageData {
   heroBullets: string[];
   slug: string;
   iconColor: string; // kept for backwards compat; layout uses text-royal throughout
+  directAnswer?: { question: string; text: string };
+  comparison?: {
+    heading: string;
+    intro: string;
+    columns: { label: string; href: string }[];
+    rows: { factor: string; values: string[] }[];
+  };
   overview: {
     headline?: { main: string; highlight: string };
     paragraphs: string[];
@@ -423,6 +430,52 @@ export default function ServicePageLayout({
             </motion.div>
           </div>
         </section>
+
+        {data.directAnswer && (
+          <section className="border-b border-cyan-100 bg-white px-6 py-12 md:py-16">
+            <div className="mx-auto max-w-4xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-700">Direct Answer</p>
+              <h2 className="mt-3 font-display text-2xl font-semibold leading-tight text-[#0F172A] md:text-3xl">{data.directAnswer.question}</h2>
+              <p className="mt-4 text-base leading-8 text-slate-600 md:text-lg">{data.directAnswer.text}</p>
+            </div>
+          </section>
+        )}
+
+        {data.comparison && (
+          <section className="border-b border-cyan-100 bg-[#F8FEFF] px-6 py-16 md:py-20">
+            <div className="mx-auto max-w-7xl">
+              <div className="mx-auto mb-10 max-w-3xl text-center">
+                <h2 className="font-display text-3xl font-semibold leading-tight text-[#0F172A] md:text-4xl">{data.comparison.heading}</h2>
+                <p className="mt-4 text-base leading-7 text-slate-600">{data.comparison.intro}</p>
+              </div>
+              <div className="overflow-x-auto rounded-2xl border border-cyan-100 bg-white shadow-sm">
+                <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                  <caption className="sr-only">Comparison of SEO, paid search, and AI visibility services</caption>
+                  <thead className="bg-slate-50 text-[#0F172A]">
+                    <tr>
+                      <th scope="col" className="border-b border-slate-200 px-5 py-4 font-semibold">Decision factor</th>
+                      {data.comparison.columns.map((column) => (
+                        <th key={column.href} scope="col" className="border-b border-slate-200 px-5 py-4 font-semibold">
+                          <Link href={column.href} className="text-cyan-800 underline decoration-cyan-300 underline-offset-4 hover:text-cyan-600">{column.label}</Link>
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {data.comparison.rows.map((row) => (
+                      <tr key={row.factor} className="align-top even:bg-slate-50/60">
+                        <th scope="row" className="border-b border-slate-100 px-5 py-4 font-semibold text-slate-800">{row.factor}</th>
+                        {row.values.map((value, index) => (
+                          <td key={`${row.factor}-${index}`} className="border-b border-slate-100 px-5 py-4 leading-6 text-slate-600">{value}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* ── 2. Overview / What We Deliver ───────────────────────────────── */}
         <section className="relative overflow-hidden px-6 py-20 md:py-24 bg-slate-50/50 border-t border-slate-200/70">
