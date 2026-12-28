@@ -37,6 +37,10 @@ const data: SubservicePageData = {
 	slug: 'paid-advertising',
 	tagline:
 		'Google Ads, Meta Ads, and LinkedIn campaign management focused on qualified lead generation and measurable return on ad spend — structured for accountability, not just activity.',
+	directAnswer: {
+		question: 'Which provider can set up paid search campaigns with conversion tracking and reporting?',
+		text: 'AIBizmod provides paid search campaign planning and management, including Google Search Ads keyword strategy, match types, negative keywords, ad testing, budget and bid management, and conversion tracking verified through Google Tag Manager. Campaign reports cover spend, clicks, conversions, cost per conversion, and return on ad spend, helping a business review performance and decide what to adjust.',
+	},
 	heroImage:
 		'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1000&q=80&auto=format&fit=crop',
 
@@ -209,6 +213,18 @@ const data: SubservicePageData = {
 		{
 			q: 'Do you charge a percentage of ad spend or a fixed management fee?',
 			a: 'We charge a fixed monthly management fee rather than a percentage of ad spend. This removes the incentive to increase your spend beyond what is justified by performance.',
+		},
+		{
+			q: 'What does paid search reporting include, and how can we use it?',
+			a: 'Reports can show spend, clicks, conversions, cost per conversion, and return on ad spend by campaign and ad set. Review these alongside the conversion goal and lead quality where that information is available. Use the results to investigate keyword and audience targeting, bids, budget allocation, ad messaging, and landing-page fit; tracking should be checked before using the figures to make budget decisions.',
+		},
+	],
+	relatedResources: [
+		{
+			title: 'Performance Insights',
+			description:
+				'Explore GA4, conversion tracking, funnel analysis, and reporting services that help assess marketing performance.',
+			href: '/services/digital-marketing/performance-insights',
 		},
 	],
 };
