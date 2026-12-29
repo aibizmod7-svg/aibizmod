@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Careers | aibizmod",
   description:
     "Join aibizmod — explore career opportunities in technology consulting, software development, AI & automation, and digital growth.",
-  alternates: { canonical: "https://aibizmod.com/careers" },
+  alternates: { canonical: "https://www.aibizmod.com/careers" },
   openGraph: {
     title: "Careers | aibizmod",
     description:

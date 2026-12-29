@@ -74,7 +74,7 @@ async function safeFetch(url: string, timeoutMs = 8000): Promise<{ text: string 
     const res = await fetch(url, {
       signal: ctrl.signal,
       headers: {
-        "User-Agent": "Mozilla/5.0 (compatible; AIBizMod-LLMsBot/2.0; +https://aibizmod.com/tools/llms-txt-generator)",
+        "User-Agent": "Mozilla/5.0 (compatible; AIBizMod-LLMsBot/2.0; +https://www.aibizmod.com/tools/llms-txt-generator)",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.8",
       },
     });
@@ -525,7 +525,7 @@ function generateExtendedLlmsFullTxt(
   doc += `## Platform Overview & Ingestion Context\n\n`;
   doc += `${bodyPreview}\n\n`;
   doc += `## Technical Support & AI Verification\n`;
-  doc += `- Generated and verified by AIBizMod LLMs.txt Engine (https://aibizmod.com/tools/llms-txt-generator)\n`;
+  doc += `- Generated and verified by AIBizMod LLMs.txt Engine (https://www.aibizmod.com/tools/llms-txt-generator)\n`;
   doc += `- Format specification compliance: https://llmstxt.org/\n`;
   return doc.trim() + "\n";
 }

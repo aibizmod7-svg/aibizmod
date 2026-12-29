@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/web-development/e-commerce-development',
+			'https://www.aibizmod.com/services/web-development/e-commerce-development',
 	},
 	openGraph: {
 		title: 'E-Commerce Development | Custom Online Stores | aibizmod',
@@ -38,6 +38,10 @@ const data: SubservicePageData = {
 	slug: 'e-commerce-development',
 	tagline:
 		'Online stores, marketplaces, and subscription platforms built around your actual product catalogue, pricing rules, and fulfilment process. Cart, checkout, and payment integration without the constraints of a theme.',
+	directAnswer: {
+		question: 'Who can build an e-commerce site tailored to our products and workflows?',
+		text: 'AIBizmod builds custom e-commerce stores around a business’s catalogue, pricing rules, checkout journey, and fulfilment process. Scope can cover product categories and variants, cart and checkout, payment processing, and the way orders connect to inventory or fulfilment systems.',
+	},
 	heroImage:
 		'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1000&q=80&auto=format&fit=crop',
 
@@ -213,6 +217,24 @@ const data: SubservicePageData = {
 		{
 			q: 'What happens to orders after checkout?',
 			a: 'That depends on your fulfilment process. We build whatever happens next: an email to the warehouse, a record created in an ERP, a webhook to a logistics API, or a status visible in an internal dashboard. The order event from Stripe triggers whatever the business needs.',
+		},
+		{
+			q: 'What product and workflow details should we share before scoping a custom store?',
+			a: 'Share your catalogue structure, categories, product options or variants, pricing and discount rules, and the customer journey from product discovery through checkout. Also describe payment requirements, stock tracking, and what should happen to an order after purchase, including any existing inventory, ERP, or fulfilment system. These details help define the product schema, cart and checkout, and order workflow before implementation.',
+		},
+	],
+	relatedResources: [
+		{
+			title: 'Frontend Development',
+			description:
+				'Explore responsive interface development and cross-device testing for customer-facing web experiences.',
+			href: '/services/web-development/frontend-development',
+		},
+		{
+			title: 'Web Optimization',
+			description:
+				'Explore website performance audits, Core Web Vitals improvements, and security hardening.',
+			href: '/services/web-development/web-optimization',
 		},
 	],
 };

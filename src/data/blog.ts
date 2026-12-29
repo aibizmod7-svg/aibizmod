@@ -60,7 +60,7 @@ export const blogAuthor: Author = {
 	initials: '',
 	role: 'Editorial team',
 	bio: 'The aibizmod editorial team writes about AI, automation, and technology decisions.',
-	url: 'https://aibizmod.com/about',
+	url: 'https://www.aibizmod.com/about',
 };
 
 export const categories = [
@@ -166,7 +166,7 @@ export const blogPosts: BlogPost[] = [
 					},
 					{
 						label: 'aibizmod Technology Architecture Overview',
-						url: 'https://aibizmod.com/technology',
+						url: 'https://www.aibizmod.com/technology',
 					},
 				],
 			},

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "cross-platform AI",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/agentic-ai",
+    canonical: "https://www.aibizmod.com/services/ai-automation/agentic-ai",
   },
   openGraph: {
     title: "Agentic AI & the Feedback Flow | aibizmod",
@@ -35,6 +35,10 @@ const data: SubservicePageData = {
   slug: "agentic-ai",
   tagline:
     "From Passive Insights to Autonomous Execution\n• Move beyond passive data analysis to active project execution\n• We design Agentic AI systems — autonomous software entities capable of understanding high-level objectives, formulating multi-step plans, and interacting directly with your software ecosystem\n• These agents are governed by a continuous feedback loop that ensures resilience and accuracy",
+  directAnswer: {
+    question: "How can a business scope an agentic workflow project and estimate the effort?",
+    text: "Scope it by setting a business outcome, mapping the current process and connected systems, and agreeing the agent's responsibilities and human review points. Discovery then informs a pilot, exception tests, rollout plan, and effort estimate based on complexity, integrations, data readiness, security, and oversight.",
+  },
   heroImage:
     "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1000&q=80&auto=format&fit=crop",
 
@@ -209,6 +213,28 @@ const data: SubservicePageData = {
     {
       q: "How is Agentic AI different from traditional workflow automation?",
       a: "Traditional automation follows rigid, predefined scripts and breaks as soon as a file format changes or a field is missing. Agentic AI uses language model reasoning to understand the goal of a task, adapt to unexpected changes, and resolve simple errors autonomously, making it far more flexible than simple rule-based automation.",
+    },
+    {
+      q: "What information is needed to scope an agentic workflow and estimate implementation effort?",
+      a: "Bring the business problem and desired outcome, a walkthrough of the current process and its exceptions, the systems and data involved, and the actions an agent may take. Agree which steps need human approval or escalation. Effort then depends on workflow complexity, number and condition of integrations, data readiness, security requirements, and the oversight needed; an estimate should follow discovery of those details.",
+    },
+    {
+      q: "What stages and deliverables should an agentic workflow plan cover?",
+      a: "A practical scope has six steps: (1) define the business problem and desired outcome; (2) document the current workflow and exceptions; (3) map required data, software, and integrations; (4) define agent responsibilities, access boundaries, and human approval or escalation points; (5) set a bounded pilot and test normal paths, edge cases, and integration failures; and (6) plan production deployment, monitoring, and handover. Deliverables can include process documentation, an integration and agent plan, exception tests, and deployment and handover documentation. Confirm the effort estimate after discovery; no fixed timeline is assumed.",
+    },
+  ],
+  relatedResources: [
+    {
+      title: "Process Automation",
+      description:
+        "Review workflow discovery, API and webhook integration, exception testing, monitoring, and handover for operational processes.",
+      href: "/services/ai-automation/process-automation",
+    },
+    {
+      title: "AI Intelligence",
+      description:
+        "Explore predictive models and recommendations that can provide signals for workflows and decisions.",
+      href: "/services/ai-automation/ai-intelligence",
     },
   ],
 };

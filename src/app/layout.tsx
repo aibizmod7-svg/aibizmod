@@ -5,6 +5,7 @@ import SmoothScroll from '@/components/providers/SmoothScroll';
 import { AibizmodAuthProvider } from '@/components/providers/AibizmodAuthProvider';
 import { AibizmodTrackingInit } from '@/components/providers/AibizmodTrackingInit';
 import { services } from '@/data/services';
+import { SITE_URL } from '@/lib/site';
 
 const serviceAreas = [
 	{ '@type': 'City', name: 'London' },
@@ -28,14 +29,14 @@ const entityGraph = {
 	'@graph': [
 		{
 			'@type': 'Organization',
-			'@id': 'https://aibizmod.com/#organization',
+			'@id': 'https://www.aibizmod.com/#organization',
 			name: 'aibizmod Ltd.',
-			url: 'https://aibizmod.com',
+			url: 'https://www.aibizmod.com',
 			logo: {
 				'@type': 'ImageObject',
-				'@id': 'https://aibizmod.com/#logo',
-				url: 'https://aibizmod.com/logo.svg',
-				contentUrl: 'https://aibizmod.com/logo.svg',
+				'@id': 'https://www.aibizmod.com/#logo',
+				url: 'https://www.aibizmod.com/logo.svg',
+				contentUrl: 'https://www.aibizmod.com/logo.svg',
 			},
 			description:
 				'End-to-end technology services for modern businesses — web development, mobile apps, digital marketing, cloud infrastructure, and automation.',
@@ -70,24 +71,24 @@ const entityGraph = {
 		},
 		{
 			'@type': 'WebSite',
-			'@id': 'https://aibizmod.com/#website',
-			url: 'https://aibizmod.com',
+			'@id': 'https://www.aibizmod.com/#website',
+			url: 'https://www.aibizmod.com',
 			name: 'aibizmod',
 			description:
 				'End-to-end technology services for modern businesses — web development, mobile apps, digital marketing, cloud infrastructure, and automation.',
-			publisher: { '@id': 'https://aibizmod.com/#organization' },
+			publisher: { '@id': 'https://www.aibizmod.com/#organization' },
 			inLanguage: 'en',
 		},
 		{
 			'@type': 'SoftwareApplication',
-			'@id': 'https://aibizmod.com/#software',
+			'@id': 'https://www.aibizmod.com/#software',
 			name: 'aibizmod',
 			applicationCategory: 'BusinessApplication',
 			operatingSystem: 'All',
-			url: 'https://aibizmod.com',
+			url: 'https://www.aibizmod.com',
 			description:
 				'Enterprise AI search, automation, and tech services platform grounded in deterministic knowledge graph reasoning.',
-			publisher: { '@id': 'https://aibizmod.com/#organization' },
+			publisher: { '@id': 'https://www.aibizmod.com/#organization' },
 			featureList: [
 				'AI search with source attribution',
 				'Knowledge graph reasoning',
@@ -105,21 +106,21 @@ const entityGraph = {
 					'https://bibinprathap.github.io/VeritasGraph/index.html',
 				],
 			},
-			author: { '@id': 'https://aibizmod.com/#bibin-prathap' },
+			author: { '@id': 'https://www.aibizmod.com/#bibin-prathap' },
 		},
 		{
 			'@type': 'Person',
-			'@id': 'https://aibizmod.com/#bibin-prathap',
+			'@id': 'https://www.aibizmod.com/#bibin-prathap',
 			name: 'Bibin Prathap',
 			url: 'https://bibinprathap.com',
 		},
 		...services.map((service) => ({
 			'@type': 'Service',
-			'@id': `https://aibizmod.com${service.href}#service`,
+			'@id': `https://www.aibizmod.com${service.href}#service`,
 			name: service.name,
 			description: service.description,
-			url: `https://aibizmod.com${service.href}`,
-			provider: { '@id': 'https://aibizmod.com/#organization' },
+			url: `https://www.aibizmod.com${service.href}`,
+			provider: { '@id': 'https://www.aibizmod.com/#organization' },
 			areaServed: serviceAreas,
 		})),
 	],
@@ -150,7 +151,7 @@ export const metadata: Metadata = {
 		'generative ai services',
 		'managed it services',
 	],
-	metadataBase: new URL('https://aibizmod.com'),
+	metadataBase: new URL(SITE_URL),
 	verification: {
 		google: 'ifsj7MlKrmbeOn9NkKOI8ydf8fOXFqIpXFXks1XDUkk',
 	},

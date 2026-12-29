@@ -6,6 +6,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import StickyFooterLayout from '@/components/layout/StickyFooterLayout';
 import AnimatedSection from '@/components/common/AnimatedSection';
+import TopicHubLinks from '@/components/TopicHubLinks';
 import SectionHeading from '@/components/common/SectionHeading';
 import ShaderBackground from '@/components/ui/shader-background';
 import { comparisons, getComparison } from '@/data/comparisons';
@@ -24,7 +25,7 @@ export function generateMetadata({ params }: ComparisonDetailPageProps): Metadat
   return {
     title: `${c.title} | aibizmod`,
     description: c.excerpt,
-    alternates: { canonical: `https://aibizmod.com/comparisons/${c.slug}` },
+    alternates: { canonical: `https://www.aibizmod.com/comparisons/${c.slug}` },
     openGraph: {
       title: `${c.title} | aibizmod`,
       description: c.excerpt,
@@ -47,7 +48,7 @@ export default function ComparisonDetailPage({ params }: ComparisonDetailPagePro
     author: {
       '@type': 'Organization',
       name: 'aibizmod',
-      url: 'https://aibizmod.com',
+      url: 'https://www.aibizmod.com',
     },
   };
 
@@ -264,6 +265,7 @@ export default function ComparisonDetailPage({ params }: ComparisonDetailPagePro
               </Link>
             </AnimatedSection>
           </section>
+          <TopicHubLinks href={`/comparisons/${c.slug}`} />
         </main>
       </StickyFooterLayout>
     </>

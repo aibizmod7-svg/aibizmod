@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 		'mobile app development UK',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/mobile-app-development',
+		canonical: 'https://www.aibizmod.com/services/mobile-app-development',
 	},
 	openGraph: {
 		title: 'Mobile App Development Services | aibizmod',

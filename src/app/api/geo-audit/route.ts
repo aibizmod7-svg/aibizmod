@@ -288,7 +288,7 @@ async function safeFetch(
         };
         const req = request(url, {
           headers: {
-            "User-Agent": `${CRAWL_USER_AGENT}/3.0 (+https://aibizmod.com)`,
+            "User-Agent": `${CRAWL_USER_AGENT}/3.0 (+https://www.aibizmod.com)`,
             "Accept": "text/html,application/xhtml+xml,application/xml,text/plain;q=0.9,*/*;q=0.8",
             "Accept-Encoding": "identity",
           },

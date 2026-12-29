@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 	title: { absolute: 'aibizmod | AI Automation, Software & Digital Services' },
 	description:
 		'aibizmod delivers AI automation, custom software development, web development, mobile apps, cloud hosting, IT consulting, and digital marketing for businesses worldwide.',
-	alternates: { canonical: 'https://aibizmod.com' },
+	alternates: { canonical: 'https://www.aibizmod.com' },
 	openGraph: {
 		title: 'aibizmod | AI Automation, Software & Digital Services',
 		description:

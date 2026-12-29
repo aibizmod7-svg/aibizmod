@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/hosting-infrastructure/infrastructure-operations',
+			'https://www.aibizmod.com/services/hosting-infrastructure/infrastructure-operations',
 	},
 	openGraph: {
 		title: 'Infrastructure Operations | Monitoring & Management | aibizmod',

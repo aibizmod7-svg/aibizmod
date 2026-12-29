@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 	title: 'Blog | Technology Articles & SEO Insights | aibizmod',
 	description:
 		'aibizmod blog — technology articles on custom software development, web development, digital marketing, cloud infrastructure, and IT consulting strategies.',
-	alternates: { canonical: 'https://aibizmod.com/blog' },
+	alternates: { canonical: 'https://www.aibizmod.com/blog' },
 	openGraph: {
 		title: 'Blog | aibizmod Technology Insights',
 		description:

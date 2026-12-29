@@ -40,7 +40,7 @@ export function generateMetadata({ params }: IndustryPageProps): Metadata {
   return {
     title: `${ind.name} — Enterprise Technology & Custom Systems | aibizmod`,
     description: ind.description,
-    alternates: { canonical: `https://aibizmod.com/industries/${ind.slug}` },
+    alternates: { canonical: `https://www.aibizmod.com/industries/${ind.slug}` },
     openGraph: {
       title: `${ind.name} — Enterprise Technology & Custom Systems | aibizmod`,
       description: ind.description,
@@ -55,7 +55,7 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
 
   const domainConfig = getIndustryMaskConfig(ind.slug, ind.name);
 
-  const pageUrl = `https://aibizmod.com/industries/${ind.slug}`;
+  const pageUrl = `https://www.aibizmod.com/industries/${ind.slug}`;
   const graph: Record<string, unknown>[] = [
     {
       '@type': 'Service',
@@ -67,10 +67,10 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
       url: pageUrl,
       provider: {
         '@type': 'Organization',
-        '@id': 'https://aibizmod.com/#organization',
+        '@id': 'https://www.aibizmod.com/#organization',
         name: 'aibizmod',
-        url: 'https://aibizmod.com',
-        logo: 'https://aibizmod.com/logo.png',
+        url: 'https://www.aibizmod.com',
+        logo: 'https://www.aibizmod.com/logo.svg',
       },
       areaServed: [
         { '@type': 'Country', name: 'United Kingdom' },
@@ -81,20 +81,20 @@ export default function IndustryDetailPage({ params }: IndustryPageProps) {
         '@type': 'Audience',
         audienceType: `${ind.name} Technical Leaders, CTOs, and Product Directors`,
       },
-      termsOfService: 'https://aibizmod.com/terms',
+      termsOfService: 'https://www.aibizmod.com/terms',
       offers: {
         '@type': 'Offer',
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
-        url: 'https://aibizmod.com/contact',
+        url: 'https://www.aibizmod.com/contact',
       },
     },
     {
       '@type': 'BreadcrumbList',
       '@id': `${pageUrl}/#breadcrumb`,
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://aibizmod.com' },
-        { '@type': 'ListItem', position: 2, name: 'Industries', item: 'https://aibizmod.com/industries' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.aibizmod.com' },
+        { '@type': 'ListItem', position: 2, name: 'Industries', item: 'https://www.aibizmod.com/industries' },
         { '@type': 'ListItem', position: 3, name: ind.name, item: pageUrl },
       ],
     },

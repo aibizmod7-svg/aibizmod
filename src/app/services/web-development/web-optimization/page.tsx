@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 		'performance improvement',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/web-development/web-optimization',
+		canonical: 'https://www.aibizmod.com/services/web-development/web-optimization',
 	},
 	openGraph: {
 		title: 'Web Optimization & Performance | Core Web Vitals | aibizmod',

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/mobile-app-development/backend-services',
+			'https://www.aibizmod.com/services/mobile-app-development/backend-services',
 	},
 	openGraph: {
 		title: 'Mobile Backend Services | APIs & Infrastructure | aibizmod',

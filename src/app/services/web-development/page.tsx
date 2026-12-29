@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 		'web development India',
 		'web developers',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/web-development' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/web-development' },
 	openGraph: {
 		title: 'Web Development Services | aibizmod',
 		description:
@@ -40,6 +40,7 @@ const data: ServicePageData = {
 	tagline:
 		'For businesses across the UK, USA, and internationally that need a web product built without templates or lock-in, we design and develop corporate websites, e-commerce stores, SaaS dashboards, customer portals, and CRM-connected web applications. You receive a version-controlled codebase, a staging environment, and a structured handover — ready to own and maintain.',
 	heroBullets: [
+		'AIBizmod builds custom Next.js websites and web apps with responsive QA, performance checks, integration planning, staging, and code handover.',
 		'For businesses that need a custom web product built without templates or platform lock-in',
 		'Corporate websites, e-commerce stores, SaaS dashboards, customer portals, and CRM-connected web apps',
 		'Version-controlled codebase, staging environment, and structured handover — ready to own and maintain',
@@ -47,6 +48,10 @@ const data: ServicePageData = {
 	],
 	slug: 'web-development',
 	iconColor: 'text-electric-blue',
+	directAnswer: {
+		question: 'How do I choose an agency for a responsive business website that can scale?',
+		text: 'Choose an agency that can scope your business workflows, test responsive pages across devices, plan integrations, review performance and accessibility needs, and hand over maintainable code. AIBizmod’s web development service includes custom Next.js builds, staging and QA, CMS and API integrations, SEO setup, and a structured codebase handover.',
+	},
 
 	overview: {
 		headline: {
@@ -141,6 +146,14 @@ const data: ServicePageData = {
 		{
 			q: 'Do we have to pay monthly software licensing fees to you?',
 			a: 'No. We build custom applications without proprietary software lock-in. You own the code and host it on your own cloud accounts (like Vercel, AWS, or Netlify). You only pay direct utility costs to the cloud hosting provider.',
+		},
+		{
+			q: 'What should we check when choosing an agency for a responsive, scalable website?',
+			a: 'Ask the agency to explain how it will: 1) test layouts on mobile, tablet, and desktop; 2) measure performance, including relevant Core Web Vitals; 3) structure the code and integrations so the site can be maintained and extended; 4) address security and accessibility requirements; 5) handle technical SEO; 6) connect any required CMS, CRM, or APIs; and 7) provide staging, QA, launch handover, and a clear ongoing maintenance and support scope. Confirm who owns the code and what the project handover includes. AIBizmod describes responsive QA, performance checks, CMS/API integrations, SEO setup, staging, and code handover as part of its web development services; ongoing support arrangements should be agreed for each project.',
+		},
+		{
+			q: 'What should we clarify before starting a custom web app project?',
+			a: 'Define the user roles and permissions, main workflows, required pages and routes, data and database needs, and the APIs or CMS the app must connect to. Agree on performance, security, accessibility, and SEO requirements, how the app will be tested in staging, and what counts as acceptance. Also clarify code ownership, documentation, deployment responsibilities, and the expected handover. AIBizmod’s discovery and scope process documents routes, database requirements, authentication paths, and API integrations in a functional specification.',
 		},
 	],
 };

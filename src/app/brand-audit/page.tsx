@@ -5,7 +5,7 @@ export { metadata };
 export default function BrandAuditPageWrapper() {
   return (
     <>
-      <link rel="canonical" href="https://aibizmod.com/tools/brand-audit" />
+      <link rel="canonical" href="https://www.aibizmod.com/tools/brand-audit" />
       <BrandAuditPage />
     </>
   );

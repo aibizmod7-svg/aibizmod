@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/software-development/enterprise-software',
+			'https://www.aibizmod.com/services/software-development/enterprise-software',
 	},
 	openGraph: {
 		title: 'Enterprise Software | ERP & CRM | aibizmod',

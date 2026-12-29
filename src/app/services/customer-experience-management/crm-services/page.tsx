@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/customer-experience-management/crm-services',
+			'https://www.aibizmod.com/services/customer-experience-management/crm-services',
 	},
 	openGraph: {
 		title: 'CRM Implementation | Salesforce, HubSpot | aibizmod',

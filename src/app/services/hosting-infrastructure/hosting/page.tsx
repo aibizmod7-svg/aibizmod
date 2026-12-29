@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'dedicated hosting',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/hosting-infrastructure/hosting',
+		canonical: 'https://www.aibizmod.com/services/hosting-infrastructure/hosting',
 	},
 	openGraph: {
 		title: 'Cloud Hosting | Managed Web Hosting | aibizmod',

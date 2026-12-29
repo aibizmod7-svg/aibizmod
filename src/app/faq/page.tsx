@@ -113,7 +113,7 @@ export const metadata: Metadata = {
 	title: 'FAQ | Frequently Asked Questions | aibizmod',
 	description:
 		"Frequently asked questions about aibizmod's technology services — custom software development, web development, mobile apps, IT consulting, and more.",
-	alternates: { canonical: 'https://aibizmod.com/faq' },
+	alternates: { canonical: 'https://www.aibizmod.com/faq' },
 	openGraph: {
 		title: 'FAQ | aibizmod',
 		description:

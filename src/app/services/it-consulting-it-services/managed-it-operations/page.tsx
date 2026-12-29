@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/it-consulting-it-services/managed-it-operations',
+			'https://www.aibizmod.com/services/it-consulting-it-services/managed-it-operations',
 	},
 	openGraph: {
 		title: 'Managed IT Operations | IT Support & Management | aibizmod',

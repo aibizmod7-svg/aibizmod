@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "brand visibility checker",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/tools/brand-audit",
+    canonical: "https://www.aibizmod.com/tools/brand-audit",
   },
   openGraph: {
     title: "Free Brand Audit Tool for AI Search | aibizmod",
@@ -47,11 +47,11 @@ export default function BrandAuditPage() {
     },
     description:
       "Audit brand entity clarity, AI citability signals, trust proof, and platform readiness for AI search engines.",
-    url: "https://aibizmod.com/tools/brand-audit",
+    url: "https://www.aibizmod.com/tools/brand-audit",
     provider: {
       "@type": "Organization",
       name: "aibizmod",
-      url: "https://aibizmod.com",
+      url: "https://www.aibizmod.com",
     },
   };
 

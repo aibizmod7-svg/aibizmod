@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/hosting-infrastructure/cloud-solutions',
+			'https://www.aibizmod.com/services/hosting-infrastructure/cloud-solutions',
 	},
 	openGraph: {
 		title: 'Cloud Solutions | Cloud Migration | aibizmod',

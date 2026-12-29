@@ -2538,7 +2538,7 @@ function AuditReport({ result, domain }: { result: AuditResult; domain: string }
       <div className="text-center pb-8">
         <p className="text-xs text-slate-400">
           Powered by{" "}
-          <a href="https://aibizmod.com/services/ai-automation/ai-visibility-audit" className="text-cyan-600 hover:text-cyan-700 font-medium transition">
+          <a href="https://www.aibizmod.com/services/ai-automation/ai-visibility-audit" className="text-cyan-600 hover:text-cyan-700 font-medium transition">
             AIBizMod GEO Audit Engine
           </a>
           {" · "}

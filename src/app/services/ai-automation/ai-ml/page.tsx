@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "resource optimization",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/ai-ml",
+    canonical: "https://www.aibizmod.com/services/ai-automation/ai-ml",
   },
   openGraph: {
     title: "AI & Machine Learning Solutions | aibizmod",

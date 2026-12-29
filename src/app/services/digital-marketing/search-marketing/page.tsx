@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 	],
 	alternates: {
 		canonical:
-			'https://aibizmod.com/services/digital-marketing/search-marketing',
+			'https://www.aibizmod.com/services/digital-marketing/search-marketing',
 	},
 	openGraph: {
 		title: 'SEO Services & AI Search Optimization | aibizmod',
@@ -40,6 +40,10 @@ const data: SubservicePageData = {
 	slug: 'search-marketing',
 	tagline:
 		'SEO services for businesses that need to be found in Google and understood by AI answer engines. We combine technical SEO, content strategy, local search, AI SEO, AEO, and GEO so your pages can rank, earn citations, and turn search demand into qualified leads.',
+	directAnswer: {
+		question: 'What should a business include in an SEO audit and keyword mapping project?',
+		text: 'Include checks for crawlability, indexability, site structure, page speed, and structured data; review titles, meta descriptions, headings, internal links, and content quality; then research keywords by search intent and map them to the best existing or planned page. Compare competitors and search results, flag overlapping targets and content gaps, and deliver prioritised findings, a keyword-to-page map, and an actionable improvement plan.',
+	},
 	heroImage:
 		'https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=1000&q=80&auto=format&fit=crop',
 
@@ -281,6 +285,14 @@ const data: SubservicePageData = {
 		{
 			q: 'Can you work with our existing website CMS?',
 			a: 'Yes. Technical SEO work is largely independent of the CMS. We provide the fixes as specifications for your development team or implement them directly, depending on access. For structured data, meta tags, and content, we work within your CMS workflow.',
+		},
+		{
+			q: 'What should a keyword-to-page map show?',
+			a: 'For each priority query or related keyword group, show the intended search intent, the best existing or planned page, the page action, and its priority. Review the map for several pages targeting the same intent, pages without a clear target, and important search-result topics the current content does not address. Those checks help identify keyword overlap and content gaps before new pages or edits are planned.',
+		},
+		{
+			q: 'How should SEO audit findings and keyword research be delivered?',
+			a: 'A useful handover combines the technical and on-page findings, competitor and search-results observations, the keyword-to-page map, and a prioritised action plan. For each recommendation, state the affected page or issue, the proposed action, and why it matters so the business and its development or content team can decide what to implement first.',
 		},
 	],
 

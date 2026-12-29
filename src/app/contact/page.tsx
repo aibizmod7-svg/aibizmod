@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 	title: 'Contact aibizmod | Get a Technology Consultation',
 	description:
 		"Contact aibizmod for a free technology consultation. Tell us about your project — web development, custom software, mobile apps, or IT consulting. We'll respond within 24 hours.",
-	alternates: { canonical: 'https://aibizmod.com/contact' },
+	alternates: { canonical: 'https://www.aibizmod.com/contact' },
 	openGraph: {
 		title: 'Contact aibizmod | Technology Services',
 		description:

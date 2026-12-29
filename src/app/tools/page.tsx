@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     'AI audit tool',
     'digital presence checker',
   ],
-  alternates: { canonical: 'https://aibizmod.com/tools' },
+  alternates: { canonical: 'https://www.aibizmod.com/tools' },
   openGraph: {
     title: 'Free AI & Business Tools | aibizmod',
     description:

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 		'ppc management',
 		'google ads agency',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/digital-marketing' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/digital-marketing' },
 	openGraph: {
 		title: 'Digital Marketing Services | aibizmod',
 		description:
@@ -44,6 +44,8 @@ const data: ServicePageData = {
 	tagline:
 		'For businesses in the UK, USA, and internationally that need accurate measurement before spending on campaigns, we set up tracking plans, perform technical search audits, build Looker Studio dashboards, and map keywords for paid and organic campaigns. You receive clear attribution data so every marketing decision is based on what is actually working.',
 	heroBullets: [
+		'Measure marketing spend by connecting campaign and GA4 conversion data with qualified-lead and sales outcomes, then compare cost and revenue at each funnel stage.',
+		'AIBizmod combines SEO services with GA4 and Google Tag Manager conversion tracking so businesses can review organic traffic, enquiries, and lead outcomes where CRM data is available.',
 		'For businesses that need accurate measurement before spending on campaigns',
 		'Tracking plans, technical search audits, Looker Studio dashboards, and keyword maps for paid and organic campaigns',
 		'Clear attribution data so every marketing decision is based on what is actually working',
@@ -51,6 +53,61 @@ const data: ServicePageData = {
 	],
 	slug: 'digital-marketing',
 	iconColor: 'text-emerald-600',
+	directAnswer: {
+		question: 'How should a business compare SEO, paid search, and AI visibility services?',
+		text: 'Compare them by the discovery goal, measurement method, time horizon, and cost model. SEO builds organic search visibility through technical and content work; paid search runs budgeted campaigns with targeting and conversion tracking; AI visibility work assesses whether your business is found, understood, or cited in AI-generated answers and identifies gaps. Choose based on where your customers search, then measure each channel with outcomes suited to it.',
+	},
+	comparison: {
+		heading: 'SEO, Paid Search, or AI Visibility?',
+		intro: 'These services address different discovery paths. Compare what each is designed to do, how it is measured, and what ongoing work or spend it involves.',
+		columns: [
+			{ label: 'SEO', href: '/services/digital-marketing/search-marketing' },
+			{ label: 'Paid Search', href: '/services/digital-marketing/paid-advertising' },
+			{ label: 'AI Visibility', href: '/services/ai-automation/ai-visibility-audit' },
+		],
+		rows: [
+			{
+				factor: 'Purpose',
+				values: [
+					'Improve discoverability in organic search through technical SEO, on-page work, and useful content.',
+					'Promote offers in paid search campaigns using targeting, budget, and conversion tracking.',
+					'Assess whether a business is retrieved, cited, mentioned, or recommended in selected AI answer experiences, then identify visibility gaps.',
+				],
+			},
+			{
+				factor: 'Time horizon',
+				values: [
+					'An ongoing programme; technical and content improvements are intended to build organic visibility over time.',
+					'Campaign activity is tied to active ads and budget; reports can be reviewed during a campaign.',
+					'Visibility can be benchmarked periodically across a defined prompt set and AI platforms; results can vary as systems and sources change.',
+				],
+			},
+			{
+				factor: 'Measurement',
+				values: [
+					'Organic rankings, Search Console impressions and clicks, traffic, and tracked enquiries or sales.',
+					'Spend, clicks, conversions, cost per lead or acquisition, and return on ad spend where revenue is tracked.',
+				'Retrieval, citations, mentions, and recommendations across the selected prompts and answer platforms.',
+				],
+			},
+			{
+				factor: 'Cost model',
+				values: [
+					'Scoped technical, content, and reporting work; ongoing effort depends on the site and programme.',
+					'Advertising spend plus campaign setup or management work; platform spend is separate from service fees.',
+				'An audit or optimisation scope, with any ongoing monitoring defined separately.',
+				],
+			},
+			{
+				factor: 'Consider it when',
+				values: [
+					'Customers use traditional search and the site needs stronger technical foundations or relevant organic content.',
+					'You want to run targeted campaigns with a defined budget and trackable conversion actions.',
+				'Customers may use AI answer engines and you want to understand whether your business appears in those answers.',
+				],
+			},
+		],
+	},
 
 	overview: {
 		headline: {
@@ -60,6 +117,8 @@ const data: ServicePageData = {
 		paragraphs: [
 			"A lot of marketing spend goes out before anyone has checked whether tracking works. Tags fire on the wrong pages, conversions get missed, and dashboards show vanity traffic instead of real leads.",
 			'We fix tracking foundations with GA4 and GTM audits, repair search indexing errors, build real-time Looker Studio dashboards, and optimize presence across traditional search and emerging AI answer engines.',
+			'Measure the funnel from spend and visits to enquiries, qualified leads, customers, and revenue. Cost per lead is spend divided by leads; qualified lead rate is qualified leads divided by all leads; conversion rate compares completed actions with the relevant preceding funnel stage. Customer acquisition cost compares acquisition costs with new customers, while return on ad spend compares revenue attributed to paid ads with ad spend. Keep the time period, channels, and attribution rules consistent when comparing results.',
+			'Lead volume alone does not show lead quality. Where CRM lead stages and sales outcomes are available, use consistent qualification and customer statuses to distinguish raw enquiries from qualified opportunities and closed sales. GA4 and GTM conversion tracking can record campaign sources and key actions; when downstream outcomes are available to the reporting setup, campaign reports and Looker Studio dashboards can place them alongside spend. Treat attribution as an estimate: multiple touchpoints, consent choices, missing identifiers, and incomplete CRM updates can affect which channel receives credit.',
 		],
 		benefits: [
 			'Accurate GA4 & Conversion Attribution',
@@ -145,6 +204,22 @@ const data: ServicePageData = {
 		{
 			q: 'How do you verify that conversion tracking is functioning correctly?',
 			a: 'We use Tag Assistant and browser development consoles to run real-time transaction simulations on your staging website. We verify that specific tag headers fire and that the correct transaction values are received in GA4 and ad dashboards.',
+		},
+		{
+			q: 'How can we tell whether a campaign is generating qualified leads rather than just more enquiries?',
+			a: 'Agree what makes a lead qualified and apply the same status definition to each campaign. Compare total enquiries with qualified leads and later sales outcomes using CRM stages where available, then report cost per lead alongside qualified lead rate and cost per qualified lead. This separates lead volume from lead quality; the result depends on consistent tracking and CRM updates.',
+		},
+		{
+			q: 'Which metrics should we use to connect marketing spend with sales?',
+			a: 'Use cost per lead for enquiry efficiency, qualified lead rate to show the share of enquiries that meet your criteria, conversion rates between funnel stages, and customer acquisition cost to compare acquisition costs with new customers. For paid campaigns, return on ad spend compares attributed revenue with ad spend. Review these with campaign and GA4 conversion reporting, and use CRM lead stages or sales records where available to check downstream quality and revenue.',
+		},
+		{
+			q: 'Should a business choose SEO, paid search, or AI visibility, or combine them?',
+			a: 'Choose based on where customers look for solutions and what you need to learn or improve. SEO supports organic discovery, paid search supports budgeted campaigns with conversion tracking, and AI visibility work measures presence in selected AI answers. Businesses can use more than one when their audiences use multiple discovery paths; define separate measures for each and connect them to the same qualified-lead or sales outcomes where tracking allows.',
+		},
+		{
+			q: 'Can an agency improve SEO and track leads through GA4?',
+			a: 'Yes. AIBizmod provides SEO work alongside GA4 and Google Tag Manager audits, conversion tracking, and Looker Studio reporting. Review organic sessions and landing-page performance alongside configured enquiry events in GA4. GA4 events show tracked actions; where CRM qualification stages or sales outcomes are available, review them alongside analytics to assess lead quality and downstream results. Attribution can be incomplete, so use consistent event definitions and reporting periods.',
 		},
 	],
 };

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 		'n8n automation',
 		'marketing automation',
 	],
-	alternates: { canonical: 'https://aibizmod.com/services/ai-automation' },
+	alternates: { canonical: 'https://www.aibizmod.com/services/ai-automation' },
 	openGraph: {
 		title: 'Business Process Automation Services | aibizmod',
 		description:
@@ -39,6 +39,7 @@ const data: ServicePageData = {
 	tagline:
 		'For operations teams and growing businesses in the UK, USA, and internationally that lose hours to manual data entry, we build custom automation pipelines — invoice routing, CRM synchronization, weekly reporting, and approval workflows. You receive documented runbooks, error-handling logic, and working integrations, so repetitive tasks run automatically and your team focuses on higher-value work.',
 	heroBullets: [
+		'AIBizmod provides AI automation consulting for growing businesses, from workflow discovery and planning to building agents, automations, and integrations.',
 		'For operations teams that lose hours to manual data entry and repetitive processes',
 		'Custom automation pipelines — invoice routing, CRM sync, weekly reporting, and approval workflows',
 		'Documented runbooks and working integrations so repetitive tasks run automatically',
@@ -54,7 +55,8 @@ const data: ServicePageData = {
 		},
 		paragraphs: [
 			'Most businesses reach a point where someone is downloading a spreadsheet, copying it into another tool, and sending it somewhere else every day. That kind of manual work is slow, error-prone, and quietly expensive.',
-			'The work here is figuring out exactly where those friction points are, then connecting your existing tools so data moves on its own — routing invoice emails, syncing CRM leads, and generating management reports with zero human intervention.',
+			'AI automation consulting starts by identifying those friction points and checking which are suitable for automation. Repeated, rules-based work with clear inputs and outputs—such as invoice routing, CRM lead assignment, approval steps, or weekly reporting—is a practical place to investigate. The aim is to understand the process and its exceptions before choosing what to automate.',
+			'We document the current steps and estimate potential hours saved, then plan the workflow and its integrations. Implementation can connect existing tools so data moves between them—for example, routing invoice emails, syncing CRM leads, and generating management reports—with error handling and a documented handover.',
 		],
 		benefits: [
 			'No More Manual Copy-Pasting',
@@ -103,12 +105,12 @@ const data: ServicePageData = {
 		{
 			icon: 'compass',
 			title: 'Workflow Discovery',
-			desc: 'We shadow your manual steps, write a step-by-step logic document, and estimate hours saved before development.',
+			desc: 'We review the manual steps, inputs, handoffs, and exceptions, document the process step by step, and estimate hours saved before development.',
 		},
 		{
 			icon: 'code2',
 			title: 'API Integration',
-			desc: 'We write API connectors, mapping webhooks, parameters, data types, and credentials inside n8n or Python scripts.',
+			desc: 'We plan how the workflow will connect to your existing tools, then build API connectors and map webhooks, parameters, data types, and credentials inside n8n or Python scripts.',
 		},
 		{
 			icon: 'testTube',
@@ -140,6 +142,14 @@ const data: ServicePageData = {
 		{
 			q: 'Can you automate legacy systems that do not have an API?',
 			a: 'Yes. In cases where legacy software lacks API access, we construct browser automation scripts (using Puppeteer or Selenium) that log in, navigate pages, and submit forms exactly like a human user would.',
+		},
+		{
+			q: 'How do we identify which workflows are suitable for automation?',
+			a: 'Start with recurring work that has clear inputs, repeatable steps, and a measurable manual effort, such as invoice routing, CRM lead assignment, approvals, or reporting. During workflow discovery, we review the steps and exceptions, document the process, and estimate hours saved before deciding what to build.',
+		},
+		{
+			q: 'What does an AI automation consulting engagement include?',
+			a: 'The engagement can cover workflow discovery and process documentation, implementation planning, integrations with your existing tools, exception testing, and a documented handover. The exact workflow and integration plan are shaped around the process reviewed during discovery.',
 		},
 	],
 };

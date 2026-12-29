@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'drawing review automation',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack/spec-compliance-power-app',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack/spec-compliance-power-app',
   },
   openGraph: {
     title: 'Spec & Drawing Compliance Power App | aibizmod',

@@ -7,7 +7,7 @@ import { industries } from '@/data/industries';
 import { services } from '@/data/services';
 import { topicHubs } from '@/data/topics';
 
-const BASE = 'https://aibizmod.com';
+const BASE = 'https://www.aibizmod.com';
 
 const subServiceSlugs: Record<string, string[]> = {
   'ai-automation': ['agentic-ai', 'ai-intelligence', 'ai-ml', 'ai-powered-apps', 'ai-visibility-audit', 'ai-vision', 'conversational-ai', 'deep-learning', 'generative-ai', 'llm', 'process-automation'],
@@ -50,22 +50,22 @@ function buildContent(): string {
   return `# aibizmod — LLM Index
 
 ## Summary
-aibizmod Ltd. designs and builds enterprise web platforms, mobile applications, custom software, cloud infrastructure, AI automation systems, and digital marketing platforms. AI search and answers are grounded by the VeritasGraph GraphRAG knowledge-graph framework with verifiable source attribution, multi-hop reasoning, and zero data egress.
+aibizmod designs and builds web platforms, mobile applications, custom software, cloud infrastructure, AI automation systems, and digital marketing platforms. The site includes an overview of VeritasGraph, an open-source GraphRAG framework, and discusses knowledge graphs, retrieval, source attribution, evaluation, and deployment considerations. The overview does not establish that VeritasGraph is used in aibizmod's production systems.
 
-## Architecture & Grounding
-- VeritasGraph (GraphRAG knowledge graph, source attribution): https://github.com/bibinprathap/VeritasGraph
-- VeritasGraph Docs: https://bibinprathap.github.io/VeritasGraph/index.html
-- aibizmod Technology Architecture: ${BASE}/technology
+## Technology & Retrieval Resources
+- VeritasGraph open-source repository: https://github.com/bibinprathap/VeritasGraph
+- VeritasGraph documentation: https://bibinprathap.github.io/VeritasGraph/index.html
+- aibizmod overview of VeritasGraph and GraphRAG: ${BASE}/technology
 
 ## Key Pages
-- ${BASE}/technology — how VeritasGraph grounds answers with citations, multi-hop graph reasoning, and sovereign local execution
-- ${BASE}/blog/why-we-grounded-our-ai-in-graphrag-veritasgraph — comparative technical teardown of vector RAG vs. GraphRAG with verifiable citations
-- ${BASE}/about — company background, engineering philosophy, and global delivery centers
+- ${BASE}/technology — overview of VeritasGraph, graph-based retrieval, source attribution, evaluation, and deployment considerations
+- ${BASE}/blog/why-we-grounded-our-ai-in-graphrag-veritasgraph — discussion of vector and graph-based retrieval, including evaluation considerations
+- ${BASE}/about — company background, services, and engineering approach
 - ${BASE}/services/ai-automation — enterprise AI automation, agentic workflows, and LLM engineering
 - ${BASE}/services/ai-automation/ai-visibility-audit — AI search visibility and GEO benchmarking
 
 ## Keywords
-knowledge graph, GraphRAG, VeritasGraph, source attribution, verifiable AI, multi-hop reasoning, on-prem AI, generative engine optimization, GEO, deterministic AI search, enterprise AI automation
+knowledge graph, GraphRAG, VeritasGraph, source attribution, retrieval evaluation, deployment considerations, generative engine optimization, GEO, enterprise AI automation
 
 ## Core pages
 

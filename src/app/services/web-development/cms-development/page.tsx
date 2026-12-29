@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 		'content platform development',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/web-development/cms-development',
+		canonical: 'https://www.aibizmod.com/services/web-development/cms-development',
 	},
 	openGraph: {
 		title: 'CMS Development | WordPress & Headless CMS | aibizmod',

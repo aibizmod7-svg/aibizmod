@@ -23,6 +23,7 @@ import { StarButton } from "@/components/ui/star-button";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
 import ServiceCardsSection, { type ServiceCard } from "@/components/ServiceCardsSection";
 import FeatureCarousel, { type CarouselFeature } from "@/components/ui/feature-carousel";
+import TopicHubLinks from "@/components/TopicHubLinks";
 
 // ─── Icon registry ────────────────────────────────────────────────────────────
 
@@ -83,6 +84,13 @@ export interface ServicePageData {
   heroBullets: string[];
   slug: string;
   iconColor: string; // kept for backwards compat; layout uses text-royal throughout
+  directAnswer?: { question: string; text: string };
+  comparison?: {
+    heading: string;
+    intro: string;
+    columns: { label: string; href: string }[];
+    rows: { factor: string; values: string[] }[];
+  };
   overview: {
     headline?: { main: string; highlight: string };
     paragraphs: string[];
@@ -99,7 +107,7 @@ export type { ServiceCard };
 // ─── Structured data ─────────────────────────────────────────────────────────
 
 function buildServiceSchema(data: ServicePageData) {
-  const pageUrl = `https://aibizmod.com/services/${data.slug}`;
+  const pageUrl = `https://www.aibizmod.com/services/${data.slug}`;
   const graph: Record<string, unknown>[] = [
     {
       '@type': 'Service',
@@ -111,10 +119,10 @@ function buildServiceSchema(data: ServicePageData) {
       url: pageUrl,
       provider: {
         '@type': 'Organization',
-        '@id': 'https://aibizmod.com/#organization',
+        '@id': 'https://www.aibizmod.com/#organization',
         name: 'aibizmod',
-        url: 'https://aibizmod.com',
-        logo: 'https://aibizmod.com/logo.png',
+        url: 'https://www.aibizmod.com',
+        logo: 'https://www.aibizmod.com/logo.svg',
       },
       areaServed: [
         { '@type': 'Country', name: 'United Kingdom' },
@@ -125,12 +133,12 @@ function buildServiceSchema(data: ServicePageData) {
         '@type': 'Audience',
         audienceType: 'Chief Technology Officers, Engineering Directors, Technical Product Leaders',
       },
-      termsOfService: 'https://aibizmod.com/terms',
+      termsOfService: 'https://www.aibizmod.com/terms',
       offers: {
         '@type': 'Offer',
         priceCurrency: 'USD',
         availability: 'https://schema.org/InStock',
-        url: 'https://aibizmod.com/contact',
+        url: 'https://www.aibizmod.com/contact',
       },
     },
     {
@@ -141,13 +149,13 @@ function buildServiceSchema(data: ServicePageData) {
           '@type': 'ListItem',
           position: 1,
           name: 'Home',
-          item: 'https://aibizmod.com',
+          item: 'https://www.aibizmod.com',
         },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'Services',
-          item: 'https://aibizmod.com/services',
+          item: 'https://www.aibizmod.com/services',
         },
         {
           '@type': 'ListItem',
@@ -426,6 +434,51 @@ export default function ServicePageLayout({
         </section>
 
         {highlightSection}
+        {data.directAnswer && (
+          <section className="border-b border-cyan-100 bg-white px-6 py-12 md:py-16">
+            <div className="mx-auto max-w-4xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cyan-700">Direct Answer</p>
+              <h2 className="mt-3 font-display text-2xl font-semibold leading-tight text-[#0F172A] md:text-3xl">{data.directAnswer.question}</h2>
+              <p className="mt-4 text-base leading-8 text-slate-600 md:text-lg">{data.directAnswer.text}</p>
+            </div>
+          </section>
+        )}
+
+        {data.comparison && (
+          <section className="border-b border-cyan-100 bg-[#F8FEFF] px-6 py-16 md:py-20">
+            <div className="mx-auto max-w-7xl">
+              <div className="mx-auto mb-10 max-w-3xl text-center">
+                <h2 className="font-display text-3xl font-semibold leading-tight text-[#0F172A] md:text-4xl">{data.comparison.heading}</h2>
+                <p className="mt-4 text-base leading-7 text-slate-600">{data.comparison.intro}</p>
+              </div>
+              <div className="overflow-x-auto rounded-2xl border border-cyan-100 bg-white shadow-sm">
+                <table className="w-full min-w-[760px] border-collapse text-left text-sm">
+                  <caption className="sr-only">Comparison of SEO, paid search, and AI visibility services</caption>
+                  <thead className="bg-slate-50 text-[#0F172A]">
+                    <tr>
+                      <th scope="col" className="border-b border-slate-200 px-5 py-4 font-semibold">Decision factor</th>
+                      {data.comparison.columns.map((column) => (
+                        <th key={column.href} scope="col" className="border-b border-slate-200 px-5 py-4 font-semibold">
+                          <Link href={column.href} className="text-cyan-800 underline decoration-cyan-300 underline-offset-4 hover:text-cyan-600">{column.label}</Link>
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {data.comparison.rows.map((row) => (
+                      <tr key={row.factor} className="align-top even:bg-slate-50/60">
+                        <th scope="row" className="border-b border-slate-100 px-5 py-4 font-semibold text-slate-800">{row.factor}</th>
+                        {row.values.map((value, index) => (
+                          <td key={`${row.factor}-${index}`} className="border-b border-slate-100 px-5 py-4 leading-6 text-slate-600">{value}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* ── 2. Overview / What We Deliver ───────────────────────────────── */}
         <section className="relative overflow-hidden px-6 py-20 md:py-24 bg-slate-50/50 border-t border-slate-200/70">
@@ -687,6 +740,8 @@ export default function ServicePageLayout({
             </AnimatedSection>
           </div>
         </section>
+
+        <TopicHubLinks href={`/services/${data.slug}`} />
 
       </main>
       </StickyFooterLayout>

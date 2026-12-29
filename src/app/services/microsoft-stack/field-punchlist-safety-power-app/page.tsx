@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     'offline-first Power App',
   ],
   alternates: {
-    canonical: 'https://aibizmod.com/services/microsoft-stack/field-punchlist-safety-power-app',
+    canonical: 'https://www.aibizmod.com/services/microsoft-stack/field-punchlist-safety-power-app',
   },
   openGraph: {
     title: 'Field Punch-List & Safety Power App | aibizmod',

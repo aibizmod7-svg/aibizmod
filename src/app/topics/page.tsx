@@ -11,7 +11,7 @@ import { topicHubs } from '@/data/topics';
 export const metadata: Metadata = {
   title: 'Topic Hubs | aibizmod',
   description: 'Explore in-depth topic hubs covering generative engine optimisation, business automation, and web and software buying decisions.',
-  alternates: { canonical: 'https://aibizmod.com/topics' },
+  alternates: { canonical: 'https://www.aibizmod.com/topics' },
   openGraph: {
     title: 'Topic Hubs | aibizmod',
     description: 'Curated resources and guides organised by topic to help you make better technology decisions.',
@@ -35,8 +35,7 @@ export default function TopicsPage() {
             <div className="pointer-events-none absolute left-1/2 top-24 z-0 h-80 w-80 -translate-x-1/2 rounded-full bg-cyan-200/30 blur-3xl" aria-hidden="true" />
             <div className="relative z-10 mx-auto max-w-7xl">
               <AnimatedSection className="text-center">
-                <h1 className="sr-only">Explore by Topic</h1>
-                <SectionHeading eyebrow="Topic Hubs" heading="Explore by Topic" centered />
+                <SectionHeading as="h1" eyebrow="Topic Hubs" heading="Explore by Topic" centered />
                 <p className="mt-6 text-lg leading-relaxed text-slate-500 max-w-2xl mx-auto">
                   Curated collections of guides, comparisons, and services organised around the technology decisions that matter most to your business.
                 </p>

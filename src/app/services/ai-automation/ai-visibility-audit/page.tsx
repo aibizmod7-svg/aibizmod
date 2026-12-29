@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "LLM search optimization",
   ],
   alternates: {
-    canonical: "https://aibizmod.com/services/ai-automation/ai-visibility-audit",
+    canonical: "https://www.aibizmod.com/services/ai-automation/ai-visibility-audit",
   },
   openGraph: {
     title: "AI Visibility Audit, AI Ranking & GEO Roadmap | aibizmod",
@@ -47,6 +47,12 @@ const data: SubservicePageData = {
   parentName: "AI & Automation",
   parentSlug: "ai-automation",
   slug: "ai-visibility-audit",
+  directAnswer: {
+    question: "What does an AI visibility audit measure?",
+    text: "An AI visibility audit checks how a business appears in selected AI search and answer experiences for a defined set of prompts. It records whether the business is retrieved, cited, mentioned, or recommended, then reviews relevant website and source signals to explain the results. Findings are a snapshot: responses can vary by platform, prompt, and time, and the audit does not guarantee rankings or recommendations.",
+  },
+  solvesHeading: "What problems does an AI visibility audit address?",
+  faqHeading: "What do businesses ask about an AI visibility audit?",
   tagline:
     "• Buyers now ask ChatGPT, Gemini, Claude, Perplexity, and Google AI Search for recommendations before they visit supplier websites.\n• AI ranking means more than one position. It covers whether your brand is retrieved, cited, mentioned, recommended, or ignored.\n• Our AI Visibility Audit benchmarks your current AI search visibility, identifies citation gaps, compares competitor presence, and turns the findings into a practical GEO roadmap.",
   heroImage:
@@ -394,6 +400,14 @@ const data: SubservicePageData = {
     {
       q: "What is the difference between AI optimization and GEO?",
       a: "AI optimization is the broader work of making a business easier for AI systems to understand, retrieve, and recommend. GEO, or generative engine optimization, is the search-specific part of that work: improving crawlable content, entity clarity, structured data, citations, and answer-ready page sections.",
+    },
+    {
+      q: "Why is my business not showing up in ChatGPT answers?",
+      a: "There can be several reasons: the relevant pages may be difficult to find or interpret, the business may have limited supporting sources or citations, or the prompts and context may not match its offering. An AI visibility audit checks selected prompts and sources to identify possible gaps; results vary, and no single factor guarantees inclusion.",
+    },
+    {
+      q: "How often should I repeat an AI visibility audit?",
+      a: "There is no universal interval. AI answers can vary by platform and prompt, so ongoing tracking is most useful when you compare the same priority prompts on a consistent schedule. Review citations and competitor mentions, and rerun a full audit after substantial changes to your site or content.",
     },
   ],
 

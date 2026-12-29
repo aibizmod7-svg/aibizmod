@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 		'security assessment',
 	],
 	alternates: {
-		canonical: 'https://aibizmod.com/services/hosting-infrastructure/security',
+		canonical: 'https://www.aibizmod.com/services/hosting-infrastructure/security',
 	},
 	openGraph: {
 		title: 'Cloud Security | Infrastructure Security | aibizmod',
