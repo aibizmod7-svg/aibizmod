@@ -12,6 +12,10 @@ import {
   Lock,
   Tags,
   Target,
+  FileText,
+  Table2,
+  FilePenLine,
+  ExternalLink,
 } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -19,7 +23,17 @@ import ShaderBackground from "@/components/ui/shader-background";
 import StickyFooterLayout from "@/components/layout/StickyFooterLayout";
 import AnimatedSection from "@/components/common/AnimatedSection";
 
-const tools = [
+const tools: {
+  title: string;
+  description: string;
+  icon: typeof Sparkles;
+  href?: string;
+  demo?: string;
+  features?: string[];
+  badge: string;
+  badgeColor: string;
+  available: boolean;
+}[] = [
   {
     title: "llms.txt Generator & Auditor",
     description:
@@ -58,6 +72,36 @@ const tools = [
     href: "/keywords",
     badge: "Free",
     badgeColor: "bg-emerald-500/10 text-emerald-700 border-emerald-200",
+    available: true,
+  },
+  {
+    title: "PDF Editor",
+    description:
+      "View, edit, and manage PDF documents in your browser with this free third-party open-source tool by Puter.",
+    icon: FileText,
+    demo: "https://pdf.puter.com/",
+    badge: "Third-Party",
+    badgeColor: "bg-violet-500/10 text-violet-700 border-violet-200",
+    available: true,
+  },
+  {
+    title: "Spreadsheet",
+    description:
+      "Organize business data, manage records, and work with Excel-compatible spreadsheets online with this free third-party tool by Puter.",
+    icon: Table2,
+    demo: "https://spreadsheet.puter.com/",
+    badge: "Third-Party",
+    badgeColor: "bg-violet-500/10 text-violet-700 border-violet-200",
+    available: true,
+  },
+  {
+    title: "Documents",
+    description:
+      "Create and manage professional documents, from business reports to proposals, with this third-party editor by Puter.",
+    icon: FilePenLine,
+    demo: "https://documents.puter.com/",
+    badge: "Third-Party",
+    badgeColor: "bg-violet-500/10 text-violet-700 border-violet-200",
     available: true,
   },
 ];
@@ -192,9 +236,31 @@ function ToolCard({
         {tool.description}
       </p>
 
+      {tool.features && (
+        <ul className="mt-4 space-y-2 text-sm text-slate-600">
+          {tool.features.map((feature) => (
+            <li key={feature} className="flex items-start gap-2">
+              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-500" aria-hidden="true" />
+              <span>{feature}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+
       {/* CTA */}
       <div className="mt-6">
-        {isAvailable ? (
+        {tool.demo ? (
+          <div className="flex flex-wrap gap-2">
+            <a
+              href={tool.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-lg bg-cyan-600 px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-cyan-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-600 focus-visible:ring-offset-2"
+            >
+              Try Free <ExternalLink size={14} aria-hidden="true" />
+            </a>
+          </div>
+        ) : isAvailable ? (
           <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-600 group-hover:gap-2.5 transition-all">
             Launch Tool
             <ArrowRight size={15} className="transition-transform group-hover:translate-x-0.5" />

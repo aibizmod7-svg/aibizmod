@@ -7,6 +7,7 @@ import IntegrationHero, {
 	CX_ROW1,
 	CX_ROW2,
 } from '@/components/ui/integration-hero';
+import CustomerFeedbackShowcase from '@/components/customer-experience/CustomerFeedbackShowcase';
 
 export const metadata: Metadata = {
 	title: 'Customer Experience Management Services | CRM & CX | aibizmod',
@@ -216,6 +217,7 @@ export default function CustomerExpManagementPage() {
 	return (
 		<ServicePageLayout
 			data={data}
+			highlightSection={<CustomerFeedbackShowcase />}
 			techStackFooter={
 				<IntegrationHero iconsRow1={CX_ROW1} iconsRow2={CX_ROW2} />
 			}

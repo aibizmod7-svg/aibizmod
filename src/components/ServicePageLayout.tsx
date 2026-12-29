@@ -243,10 +243,12 @@ export default function ServicePageLayout({
   data,
   techStackFooter,
   serviceCards,
+  highlightSection,
 }: {
   data: ServicePageData;
   techStackFooter?: ReactNode;
   serviceCards?: ServiceCard[];
+  highlightSection?: ReactNode;
 }) {
   const prefersReduced = useReducedMotion();
   const heroImage = serviceImages[data.slug] ?? serviceImages["web-development"];
@@ -422,6 +424,8 @@ export default function ServicePageLayout({
             </motion.div>
           </div>
         </section>
+
+        {highlightSection}
 
         {/* ── 2. Overview / What We Deliver ───────────────────────────────── */}
         <section className="relative overflow-hidden px-6 py-20 md:py-24 bg-slate-50/50 border-t border-slate-200/70">
