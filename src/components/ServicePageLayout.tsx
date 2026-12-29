@@ -251,10 +251,12 @@ export default function ServicePageLayout({
   data,
   techStackFooter,
   serviceCards,
+  highlightSection,
 }: {
   data: ServicePageData;
   techStackFooter?: ReactNode;
   serviceCards?: ServiceCard[];
+  highlightSection?: ReactNode;
 }) {
   const prefersReduced = useReducedMotion();
   const heroImage = serviceImages[data.slug] ?? serviceImages["web-development"];
@@ -431,6 +433,7 @@ export default function ServicePageLayout({
           </div>
         </section>
 
+        {highlightSection}
         {data.directAnswer && (
           <section className="border-b border-cyan-100 bg-white px-6 py-12 md:py-16">
             <div className="mx-auto max-w-4xl">
