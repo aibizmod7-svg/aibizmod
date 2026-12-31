@@ -11,13 +11,16 @@ import TechStackCarousel, {
 export const metadata: Metadata = {
 	title: 'Digital Marketing Services | SEO, GEO & Paid Ads | aibizmod',
 	description:
-		'SEO, GEO, paid advertising, social media, email marketing, and analytics services that generate measurable leads and grow your online presence worldwide.',
+		'Digital marketing services across SEO, GEO, paid, social, email and analytics, with AI search visibility audits and human-reviewed marketing strategy.',
 	keywords: [
 		'digital marketing services',
 		'seo services uk',
 		'geo optimization',
 		'generative engine optimization',
 		'ai seo services',
+		'ai marketing',
+		'ai digital marketing',
+		'ai marketing services',
 		'ai driven digital marketing',
 		'ai marketing tools',
 		'ai tools for marketing',
@@ -34,7 +37,7 @@ export const metadata: Metadata = {
 	openGraph: {
 		title: 'Digital Marketing Services | aibizmod',
 		description:
-			'SEO, GEO, paid advertising, social media, email marketing, and analytics services that generate measurable leads and grow your online presence worldwide.',
+			'Digital marketing services across SEO, GEO, paid, social, email and analytics, with AI search visibility audits and human-reviewed marketing strategy.',
 		url: '/services/digital-marketing',
 	},
 };
@@ -43,6 +46,9 @@ const data: ServicePageData = {
 	name: 'Digital Marketing',
 	tagline:
 		'For businesses in the UK, USA, and internationally that need accurate measurement before spending on campaigns, we set up tracking plans, perform technical search audits, build Looker Studio dashboards, and map keywords for paid and organic campaigns. You receive clear attribution data so every marketing decision is based on what is actually working.',
+	audienceType: 'Businesses and marketing teams seeking SEO, AI search visibility, paid campaigns, content, and performance measurement',
+	serviceCategory: 'Digital Marketing Services',
+	omitGenericOffer: true,
 	heroBullets: [
 		'Measure marketing spend by connecting campaign and GA4 conversion data with qualified-lead and sales outcomes, then compare cost and revenue at each funnel stage.',
 		'AIBizmod combines SEO services with GA4 and Google Tag Manager conversion tracking so businesses can review organic traffic, enquiries, and lead outcomes where CRM data is available.',
@@ -117,6 +123,7 @@ const data: ServicePageData = {
 		paragraphs: [
 			"A lot of marketing spend goes out before anyone has checked whether tracking works. Tags fire on the wrong pages, conversions get missed, and dashboards show vanity traffic instead of real leads.",
 			'We fix tracking foundations with GA4 and GTM audits, repair search indexing errors, build real-time Looker Studio dashboards, and optimize presence across traditional search and emerging AI answer engines.',
+			'AI marketing tools can help teams group keyword and audience signals into research themes, plan or review content against search intent, surface SEO patterns, summarise performance data, and compare campaign signals. People still validate data quality and audience fit, review content, and make decisions about strategy, targeting, and budget. AIBizmod’s AI marketing services focus on AI search visibility audits and AI SEO, AEO, and GEO; our wider SEO, content, paid campaign, and analytics work uses human review alongside Search Console, GA4, GTM, and platform data.',
 			'Measure the funnel from spend and visits to enquiries, qualified leads, customers, and revenue. Cost per lead is spend divided by leads; qualified lead rate is qualified leads divided by all leads; conversion rate compares completed actions with the relevant preceding funnel stage. Customer acquisition cost compares acquisition costs with new customers, while return on ad spend compares revenue attributed to paid ads with ad spend. Keep the time period, channels, and attribution rules consistent when comparing results.',
 			'Lead volume alone does not show lead quality. Where CRM lead stages and sales outcomes are available, use consistent qualification and customer statuses to distinguish raw enquiries from qualified opportunities and closed sales. GA4 and GTM conversion tracking can record campaign sources and key actions; when downstream outcomes are available to the reporting setup, campaign reports and Looker Studio dashboards can place them alongside spend. Treat attribution as an estimate: multiple touchpoints, consent choices, missing identifiers, and incomplete CRM updates can affect which channel receives credit.',
 		],
@@ -220,6 +227,10 @@ const data: ServicePageData = {
 		{
 			q: 'Can an agency improve SEO and track leads through GA4?',
 			a: 'Yes. AIBizmod provides SEO work alongside GA4 and Google Tag Manager audits, conversion tracking, and Looker Studio reporting. Review organic sessions and landing-page performance alongside configured enquiry events in GA4. GA4 events show tracked actions; where CRM qualification stages or sales outcomes are available, review them alongside analytics to assess lead quality and downstream results. Attribution can be incomplete, so use consistent event definitions and reporting periods.',
+		},
+		{
+			q: 'How can AI support digital marketing, and where does AIBizmod use it?',
+			a: 'AI tools can help organise keyword and audience research, review content themes, summarise performance signals, and compare campaign patterns. AIBizmod’s AI-focused marketing services cover AI search visibility audits and AI SEO, AEO, and GEO. Marketing specialists review the data and make decisions about content, targeting, and budgets.',
 		},
 	],
 };

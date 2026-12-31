@@ -4,38 +4,39 @@ import SubservicePageLayout, {
 } from '@/components/SubservicePageLayout';
 
 export const metadata: Metadata = {
-	title: 'AI Intelligence & Predictive Analytics Services | aibizmod',
+	title: 'AI Data Analytics Services | Predictive Models | aibizmod',
 	description:
-		'Extract meaningful insights from operational data using predictive models and recommendation systems. AI that surfaces patterns dashboards cannot show.',
+		'AI data analytics services for business data analysis, forecasting, anomaly detection, customer segmentation, and recommendations, based on available data and validated for the intended decision.',
 	keywords: [
-		'AI intelligence',
+		'AI for data analytics',
+		'data analysis AI',
+		'AI data analytics',
+		'AI business analytics',
+		'business data analysis',
 		'predictive analytics',
 		'machine learning',
-		'data analytics',
 		'AI recommendations',
 		'predictive models',
 		'business intelligence',
-		'data science',
-		'AI solutions',
 	],
 	alternates: {
 		canonical: 'https://www.aibizmod.com/services/ai-automation/ai-intelligence',
 	},
 	openGraph: {
-		title: 'AI Intelligence & Analytics | Predictive Models | aibizmod',
+		title: 'AI Data Analytics Services | Predictive Models | aibizmod',
 		description:
-			'AI intelligence and predictive analytics that extract meaningful insights from operational data.',
+			'AI data analysis and predictive analytics for defined business questions, with model outputs delivered through supported APIs, dashboards, or insight digests.',
 		url: '/services/ai-automation/ai-intelligence',
 	},
 };
 
 const data: SubservicePageData = {
-	name: 'AI Intelligence',
+	name: 'AI Data Analytics & Predictive Intelligence',
 	parentName: 'AI Automation',
 	parentSlug: 'ai-automation',
 	slug: 'ai-intelligence',
 	tagline:
-		'Extract meaningful insight from your operational data using predictive models and recommendation systems that surface patterns your dashboards cannot show.',
+		'AI data analytics applies statistical and machine-learning methods to business data to identify patterns, estimate likely outcomes, and rank recommendations. The service covers predictive models, anomaly detection, customer segmentation, demand forecasting, recommendation systems, and scheduled insight delivery. Results depend on the available data and must be evaluated for the decision they support.',
 	directAnswer: {
 		question: 'What should you look for in a predictive analytics or machine-learning provider?',
 		text: 'Look for a provider that assesses whether your historical data can answer a clearly defined business question, selects a suitable predictive or recommendation approach, and explains how it will validate results and communicate model limits. Confirm how outputs will integrate with your systems, how data access and security will be handled, and who owns, deploys, monitors, and maintains the model.',
@@ -47,17 +48,17 @@ const data: SubservicePageData = {
 		challenge:
 			"Most businesses have more historical data than they can interpret. Operations generate logs, transaction records, customer behaviour data, and support history, but the insights stay buried because the tools used to view them only show what already happened. Teams make decisions based on last month's numbers rather than what is likely to happen next.",
 		challengePoints: [
-			'Reactive decisions made after problems appear rather than before',
-			'Customer churn identified only after accounts have already left',
-			"Inventory orders based on last year's demand rather than predicted demand",
-			'No signal for which leads are most likely to convert',
+			'Difficulty identifying trends across historical business records',
+			'Customer or operational patterns that are hard to spot in routine reports',
+			'Forecasts needed for planning inventory, staffing, or capacity',
+			'A need to rank leads, recommendations, or exceptions using available signals',
 		],
 		solution:
-			'We identify the specific prediction or recommendation problem your business has, collect and clean the relevant data, then build and deploy a model that delivers actionable output, whether that is a forecast, a risk score, a customer cluster, or a ranked recommendation list.',
+			'We start with a defined business question and assess the relevant data for completeness, quality, permissions, and suitability. Where a model is appropriate, we can build and deploy a forecast, anomaly flag, customer segment, risk score, or ranked recommendation and explain its limitations. Outputs can be delivered through API endpoints or dashboard integrations, as described on this page.',
 		solutionPoints: [
 			'Custom predictive models trained on your historical data',
 			'Output delivered as API endpoints or dashboard integrations',
-			'Anomaly detection to flag unusual patterns before they become problems',
+			'Anomaly detection to flag unusual patterns for investigation',
 			'Recommendation engines that personalise actions per customer or user',
 		],
 	},
@@ -83,7 +84,7 @@ const data: SubservicePageData = {
 			icon: 'eye',
 			title: 'Anomaly Detection',
 			description:
-				'Flag unusual patterns in financial transactions, system performance, or operational data before they escalate into larger problems.',
+				'Flag unusual values or patterns in financial transactions, system performance, or operational data for investigation; a flag requires validation and does not establish a cause.',
 			image: '/services/ai-automation/ai-intelligence-anomaly-detection.webp',
 			imageAlt: 'AI Automation Anomaly Detection capability illustration.',
 		},
@@ -115,40 +116,34 @@ const data: SubservicePageData = {
 
 	useCases: [
 		{
-			industry: 'Retail',
-			title: 'Churn Prediction for Subscription Businesses',
+			industry: 'Operations',
+			title: 'Demand and Capacity Forecasting',
 			description:
-				'A model trained on engagement and payment behaviour identifies customers at risk of cancelling 30 days in advance, giving retention teams time to intervene.',
+				'Using suitable historical demand or workload records, a model can estimate future volume for planning. Teams should review missing periods, seasonal changes, and forecast uncertainty before adjusting stock, staffing, or capacity.',
 		},
 		{
-			industry: 'E-commerce',
-			title: 'Product Recommendation Engine',
+			industry: 'Customer Analytics',
+			title: 'Customer Segmentation and Recommendations',
 			description:
-				'A recommendation system uses purchase history and browsing patterns to surface relevant products in real time, increasing average order value per session.',
+				'Available purchase or engagement records can be analyzed to group customers or rank relevant next actions. A business team checks that the groups are meaningful, permitted for the intended use, and suitable before acting on them.',
 		},
 		{
-			industry: 'Finance',
-			title: 'Transaction Anomaly Detection',
+			industry: 'Finance and Operations',
+			title: 'Anomaly and Pattern Review',
 			description:
-				'A model trained on historical transaction patterns flags unusual activity outside the expected range, alerting finance teams before losses accumulate.',
+				'A model can flag records or operational measures that differ from an established baseline. A flagged item is a prompt for investigation, not proof of fraud, failure, or a specific cause.',
 		},
 		{
-			industry: 'Manufacturing',
-			title: 'Predictive Maintenance Scheduling',
+			industry: 'Illustrative Example (Synthetic Data)',
+			title: 'Trend Analysis with Synthetic Monthly Orders',
 			description:
-				'Equipment sensor data feeds a model that predicts component failure windows, allowing maintenance to be scheduled before costly unplanned downtime occurs.',
+				'Illustrative example using synthetic data: a table of monthly order counts by product and region can be checked for missing values and compared across periods. A forecast may help a planner review possible seasonal demand, but the planner verifies the source data and uncertainty before making a stock or staffing decision. This is not a client project or a reported result.',
 		},
 		{
-			industry: 'Logistics',
-			title: 'Delivery Time Forecasting',
+			industry: 'Business Reporting',
+			title: 'Scheduled Insight Delivery',
 			description:
-				'Historical dispatch and delivery data trains a model that predicts accurate delivery windows at order placement, improving customer experience.',
-		},
-		{
-			industry: 'SaaS',
-			title: 'Product Usage Health Scoring',
-			description:
-				'User activity signals are combined into a health score that identifies accounts at risk of downgrade or churn, prioritising customer success outreach.',
+				'Validated model outputs such as forecast values, ranked items, or anomaly flags can be delivered as an API response, dashboard integration, or scheduled digest for review by the responsible team.',
 		},
 	],
 
@@ -168,53 +163,57 @@ const data: SubservicePageData = {
 
 	benefits: [
 		{
-			title: 'Anticipate Problems Before They Occur',
+			title: 'Support Earlier Risk Review',
 			description:
-				'Predictive models shift decision-making from reactive to proactive, identifying issues in time to act rather than after the fact.',
+				'Forecasts or anomaly flags may help teams investigate a potential issue earlier, depending on data coverage and model performance.',
 		},
 		{
 			title: 'Reduce Guesswork in Planning',
 			description:
-				"Forecasting models replace intuition and last year's numbers with statistical predictions grounded in your actual historical patterns.",
+				'Forecasts provide one evidence source for planning and should be considered alongside operational context and human judgment.',
 		},
 		{
 			title: 'Personalisation at Scale',
 			description:
-				'Recommendation systems deliver relevant suggestions to individual customers without manual segmentation or editorial curation.',
+				'Recommendation systems can rank suggestions from available data; teams remain responsible for deciding whether and how to use them.',
 		},
 		{
-			title: 'Earlier Revenue Protection',
+			title: 'Review Potential Churn Risk',
 			description:
-				'Churn models identify at-risk customers weeks before they leave, giving retention teams a realistic window to act.',
+				'A churn model may surface accounts for further review when historical data contains useful signals; it cannot guarantee advance identification.',
 		},
 		{
 			title: 'Continuous Improvement',
 			description:
-				'Models are designed to be retrained as new data arrives, so predictive accuracy improves over time rather than degrading.',
+				'Monitoring can identify changes in data or model performance and inform whether retraining or other changes are appropriate.',
 		},
 		{
 			title: 'Actionable Outputs',
 			description:
-				'We deliver results as API endpoints, scored lists, or automated digests, so model output feeds directly into existing workflows.',
+				'Depending on scope, outputs may be delivered through API endpoints, scored lists, or automated digests for use in existing workflows.',
 		},
 	],
 
 	faqs: [
 		{
 			q: 'What data do you need to build a predictive model?',
-			a: 'The most useful input is structured historical data with clear labels or outcomes, such as customer transaction records with churn flags, or demand history with dates and quantities. You typically need at least 12 months of history and enough positive examples of the outcome you want to predict. We run a data assessment before starting to confirm whether the available data is sufficient.',
+			a: 'The data needed depends on the question. It may include relevant historical records, clearly defined outcomes, consistent dates or identifiers, and enough examples to test the intended pattern. There is no single minimum time period that suits every task. A data assessment should check coverage, missing values, access permissions, and whether the available records can support a useful evaluation.',
 		},
 		{
 			q: 'How accurate are the predictions typically?',
-			a: 'Accuracy depends heavily on data quality, the volume of historical data, and how stable the patterns are over time. For churn prediction with clean data, models typically achieve 75 to 90 percent accuracy. We provide confidence intervals and benchmarks during the scoping phase so you have realistic expectations before build begins.',
+			a: 'There is no general accuracy figure that applies to every business or model. Evaluation should use representative held-out data and measures that fit the decision, such as forecast error, precision and recall, or ranking quality. Results should include uncertainty, limitations, and comparison with a simple baseline before a model is used operationally.',
 		},
 		{
 			q: 'Do you deliver the model as code we can run ourselves, or as a hosted service?',
 			a: 'We can deliver either. If you have a data engineering team, we provide the trained model code, training scripts, and inference API. If you want a managed solution, we deploy the model to a cloud endpoint and handle retraining on a schedule.',
 		},
 		{
+			q: 'Can AI analytics make business decisions without a person?',
+			a: 'Model outputs can support analysis, but they should not be treated as a decision by themselves. A responsible team interprets the output, checks the underlying data and uncertainty, and decides whether an action is appropriate. Sensitive or high-impact decisions need suitable human review and access controls.',
+		},
+		{
 			q: 'How often do models need to be retrained?',
-			a: 'It depends on how quickly the underlying patterns change. Demand forecasting models in stable businesses may only need quarterly retraining. Churn models in rapidly evolving markets may need monthly updates. We build retraining pipelines so the process can run on a schedule with minimal manual intervention.',
+			a: 'The cadence depends on how quickly the data and business patterns change. Monitor input data and model performance, then decide whether retraining is warranted based on documented thresholds and review. A fixed monthly or quarterly schedule is not appropriate for every model.',
 		},
 		{
 			q: 'How should a provider choose between forecasting, anomaly detection, and recommendation models?',
@@ -225,7 +224,7 @@ const data: SubservicePageData = {
 			a: 'Ask how the provider will test predictions against known historical outcomes, choose measures relevant to the business decision, and report uncertainty and limitations. They should explain what signals influence an output and where human review is needed, rather than presenting a score as a guaranteed result.',
 		},
 		{
-			q: 'What should we agree about security, deployment, monitoring, and model ownership?',
+			q: 'How are data access, privacy, deployment, monitoring, and model ownership handled?',
 			a: 'Before implementation, agree what data the model needs, where it will be processed, who can access it, and how it will connect to your systems. Confirm where the model will run, how output quality and changing data patterns will be monitored, who handles updates or retraining, and whether you receive the model code, training scripts, and integration documentation. The page’s existing delivery options include model code with an inference API or deployment to a cloud endpoint.',
 		},
 	],
@@ -234,6 +233,16 @@ const data: SubservicePageData = {
 			title: 'AI & Machine Learning (AI/ML)',
 			description: 'Explore machine-learning services for pattern detection, forecasting, and routine decision support.',
 			href: '/services/ai-automation/ai-ml',
+		},
+		{
+			title: 'Marketing Performance Insights',
+			description: 'Review GA4 tracking, conversion measurement, funnel analysis, and Looker Studio marketing dashboards.',
+			href: '/services/digital-marketing/performance-insights',
+		},
+		{
+			title: 'Project Controls Power BI Reporting',
+			description: 'See the existing Power BI reporting template for defined schedule and cost data workflows.',
+			href: '/services/microsoft-stack/project-controls-power-bi',
 		},
 		{
 			title: 'Process Automation',

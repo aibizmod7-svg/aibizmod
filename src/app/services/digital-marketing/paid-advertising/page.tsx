@@ -4,10 +4,14 @@ import SubservicePageLayout, {
 } from '@/components/SubservicePageLayout';
 
 export const metadata: Metadata = {
-	title: 'Google Ads, Meta Ads & PPC Management | aibizmod',
+	title: 'AI Advertising & Paid Advertising Services | aibizmod',
 	description:
-		'Google Ads, Meta Ads, and LinkedIn Ads management focused on qualified lead generation and measurable return on ad spend — not impressions and clicks.',
+		'Paid advertising services for Google, Meta, and LinkedIn, with campaign planning, audience targeting, budget management, conversion tracking, and human-reviewed optimization.',
 	keywords: [
+		'AI advertising',
+		'paid advertising services',
+		'digital advertising services',
+		'AI-powered advertising',
 		'paid advertising',
 		'Google Ads',
 		'PPC advertising',
@@ -23,9 +27,9 @@ export const metadata: Metadata = {
 			'https://www.aibizmod.com/services/digital-marketing/paid-advertising',
 	},
 	openGraph: {
-		title: 'Paid Advertising | Google & Social Ads | aibizmod',
+		title: 'Paid Advertising Services | Google, Meta & LinkedIn | aibizmod',
 		description:
-			'Paid advertising campaign management for Google Ads and social media platforms that drive qualified conversions.',
+			'Campaign planning and management across Google, Meta, and LinkedIn, with conversion tracking and human-reviewed optimization.',
 		url: '/services/digital-marketing/paid-advertising',
 	},
 };
@@ -35,11 +39,13 @@ const data: SubservicePageData = {
 	parentName: 'Digital Marketing',
 	parentSlug: 'digital-marketing',
 	slug: 'paid-advertising',
+	audienceType: 'Businesses seeking paid search, social media, and LinkedIn advertising campaign management',
+	omitGenericOffer: true,
 	tagline:
-		'Google Ads, Meta Ads, and LinkedIn campaign management focused on qualified lead generation and measurable return on ad spend — structured for accountability, not just activity.',
+		'Digital advertising services for Google Ads, Meta Ads, and LinkedIn campaigns, with paid campaign planning, audience targeting, budget management, conversion measurement, and human-reviewed optimization. Platform AI and automation features can be used where they fit the campaign goals and available controls.',
 	directAnswer: {
-		question: 'Which provider can set up paid search campaigns with conversion tracking and reporting?',
-		text: 'AIBizmod provides paid search campaign planning and management, including Google Search Ads keyword strategy, match types, negative keywords, ad testing, budget and bid management, and conversion tracking verified through Google Tag Manager. Campaign reports cover spend, clicks, conversions, cost per conversion, and return on ad spend, helping a business review performance and decide what to adjust.',
+		question: 'What paid advertising services does AIBizmod provide, and how are campaigns measured?',
+		text: 'AIBizmod provides paid advertising campaign planning and management across Google Search, Meta, and LinkedIn, including keyword and audience planning, ad messaging, budget and bid management, and conversion tracking using Google Tag Manager and platform tools. Campaign reporting covers spend, clicks, conversions, and cost per conversion; where revenue tracking is available, it can also report return on ad spend. Platform automation may assist with eligible bidding, delivery, or creative tasks, while people review targeting, budgets, tracking, and campaign changes.',
 	},
 	heroImage:
 		'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1000&q=80&auto=format&fit=crop',
@@ -54,12 +60,12 @@ const data: SubservicePageData = {
 			'Budget scaled before the funnel is validated, amplifying a leaky system rather than a working one',
 		],
 		solution:
-			'We build and manage paid campaigns structured around your conversion goals, with tracking configured correctly before launch, audiences built from your customer data, and landing pages aligned to each ad set. Budgets are scaled only after the funnel is validated with a smaller test spend.',
+			'We plan and manage paid campaigns around agreed conversion goals, set up and test tracking before launch, and align audiences and landing pages with each campaign. A smaller initial test can provide information for a review; any budget change is decided from the available conversion and lead-quality data.',
 		solutionPoints: [
 			'Conversion tracking configuration verified in Google Tag Manager before any campaign goes live',
 			'Audience strategy built on customer data, intent signals, and competitor targeting',
 			'Landing page brief or implementation to ensure each ad set leads to a matched, conversion-optimised page',
-			'Test-and-scale approach: validate cost per acquisition at low budget before scaling',
+			'Test-and-review approach: check conversion tracking and lead quality before considering budget changes',
 		],
 	},
 
@@ -84,7 +90,7 @@ const data: SubservicePageData = {
 			icon: 'users',
 			title: 'LinkedIn Ads',
 			description:
-				'B2B campaign management using LinkedIn',
+				'B2B campaign planning and management in LinkedIn Campaign Manager, with agreed audience criteria, messaging, budget, and conversion measurement.',
 			image: '/services/digital-marketing/paid-advertising-linkedin-ads.webp',
 			imageAlt: 'Digital Marketing LinkedIn Ads capability illustration.',
 		},
@@ -168,22 +174,22 @@ const data: SubservicePageData = {
 		{
 			title: 'Spend Goes to Qualified Traffic',
 			description:
-				'Audience and keyword targeting focused on commercial intent reduces wasted impressions on users who are not in the market, improving conversion rates and reducing cost per acquisition.',
+				'Keyword and audience criteria are planned around the agreed campaign goal so the team can review which traffic is relevant and where budget is going.',
 		},
 		{
-			title: 'Accurate Attribution Before Scaling',
+			title: 'Verified Conversion Measurement',
 			description:
-				'Properly configured conversion tracking means budget decisions are based on real data rather than platform-reported numbers that may overstate return.',
+				'Conversion tracking is checked before campaign results are used in budget decisions. Platform reporting is reviewed alongside available analytics and sales records.',
 		},
 		{
 			title: 'Landing Pages That Match the Ad',
 			description:
-				'Campaigns built with matched landing pages convert at significantly higher rates than campaigns sending all traffic to a homepage or generic service page.',
+				'Each campaign can be paired with a relevant landing page so the offer, audience, and next action are clear from ad click through conversion.',
 		},
 		{
-			title: 'Budget Validated Before Scaling',
+			title: 'Campaign Spend Reviewed Before Changes',
 			description:
-				'A test-and-scale approach confirms the funnel works at low spend before committing larger budgets, avoiding the common mistake of scaling spend on a leaky system.',
+				'A test-and-review approach gives the team a chance to check tracking, conversion quality, and campaign delivery before deciding whether to change the budget.',
 		},
 		{
 			title: 'Transparent Performance Reporting',
@@ -193,37 +199,67 @@ const data: SubservicePageData = {
 		{
 			title: 'Retargeting Captures Missed Opportunities',
 			description:
-				'Most visitors do not convert on first visit. Retargeting campaigns re-engage warm audiences at a lower cost per conversion than prospecting campaigns targeting new users.',
+				'Where consent and platform rules allow, retargeting can reconnect with previous visitors using messages aligned to their stage in the buying process. Results depend on audience size, creative, tracking, and campaign settings.',
 		},
 	],
 
 	faqs: [
 		{
 			q: 'What is a realistic cost per lead from Google or Meta ads?',
-			a: 'This varies significantly by industry, competition, and conversion funnel quality. B2B professional services on LinkedIn might cost £80 to £200 per qualified lead. E-commerce acquisition on Meta might cost £10 to £40 per purchase. We give an estimated range during scoping based on benchmark data for your industry, then refine it based on actual campaign data from your first 30 days of spend.',
+			a: 'There is no dependable cost-per-lead figure that applies across industries or accounts. Costs depend on the audience, competition, offer, landing page, tracking, and what counts as a qualified lead. During planning, agree a target and measurement method; use verified campaign data and lead-quality feedback to assess performance without treating a benchmark as a guarantee.',
 		},
 		{
 			q: 'How do you handle landing pages if we do not have one for each campaign?',
-			a: 'We include a landing page assessment in every campaign setup. If your existing pages are not matched to the ad content or are not conversion-optimised, we either provide briefs for your development team to build from or implement dedicated pages as part of the engagement.',
+			a: 'We include a landing page assessment in campaign setup. If existing pages are not matched to the ad content or conversion goal, we can provide a brief for your development team or scope dedicated landing pages as part of the engagement.',
 		},
 		{
 			q: 'How much budget do you recommend starting with?',
-			a: 'For Google Search campaigns, a minimum of £1,500 to £2,000 per month is needed to generate sufficient data to optimise. Meta Ads can start effectively from £1,000 per month on a focused objective. LinkedIn requires higher budgets due to higher cost-per-click — typically £3,000 per month minimum for B2B lead generation. These are starting points for testing, not recommended scale budgets.',
+			a: 'The starting ad budget depends on the campaign goal, audience size, location, competition, expected conversion volume, and your ability to test and follow up on leads. We scope a test budget against those factors and keep platform spend separate from any campaign management fee. No starting budget guarantees sufficient results or a particular cost per lead.',
 		},
 		{
 			q: 'Do you charge a percentage of ad spend or a fixed management fee?',
-			a: 'We charge a fixed monthly management fee rather than a percentage of ad spend. This removes the incentive to increase your spend beyond what is justified by performance.',
+			a: 'We charge a fixed monthly management fee rather than a percentage of ad spend. Platform advertising spend is separate and is paid directly through your advertising account.',
 		},
 		{
-			q: 'What does paid search reporting include, and how can we use it?',
-			a: 'Reports can show spend, clicks, conversions, cost per conversion, and return on ad spend by campaign and ad set. Review these alongside the conversion goal and lead quality where that information is available. Use the results to investigate keyword and audience targeting, bids, budget allocation, ad messaging, and landing-page fit; tracking should be checked before using the figures to make budget decisions.',
+			q: 'What does paid campaign reporting include, and how can we use it?',
+			a: 'Reports can show spend, clicks, conversions, and cost per conversion by campaign. Where revenue tracking is available, reporting can include return on ad spend. Review results alongside the agreed conversion goal and lead quality where that information is available. Check tracking before using platform-reported figures to make budget decisions.',
+		},
+		{
+			q: 'How does AI support paid advertising, and who controls campaign decisions?',
+			a: 'AI-powered advertising features in Google Ads AI Max can support search-term matching and asset customization in Search campaigns; Meta Advantage+ can automate supported campaign decisions such as audience, placement, and budget. These platform features are considered only where they fit the campaign goal and settings. A person remains responsible for campaign objectives, budget limits, exclusions, conversion definitions, and review of search terms, audiences, ads, and reported outcomes. Automation does not guarantee lower costs or more conversions.',
+		},
+		{
+			q: 'How do you choose and review campaign audiences?',
+			a: 'For Search, planning can use query intent, keyword themes, match types, and negative keywords. For social and LinkedIn campaigns, audience criteria are agreed against the campaign goal and available first-party data. The team reviews platform delivery, exclusions, conversion tracking, consent requirements, and lead quality where CRM outcomes are available.',
+		},
+		{
+			q: 'How is campaign optimization handled?',
+			a: 'Review starts with verified conversion tracking and the agreed goal. The team can then assess spend, search terms or audience delivery, bids, creative, landing-page fit, and conversion or lead-quality data. Changes are made and measured over an agreed review period; performance is not guaranteed.',
+		},
+		{
+			q: 'What happens during paid campaign implementation?',
+			a: 'The work begins by confirming campaign goals, audiences, offers, budget, platform access, and the conversion action to measure. The team maps campaign structure and landing-page needs, configures ads and tracking in the agreed accounts, checks events before launch, then monitors delivery and reports against the agreed measures. Timing depends on account access, creative and landing-page readiness, tracking requirements, and campaign scope.',
 		},
 	],
 	relatedResources: [
 		{
+			title: 'Digital Marketing Services',
+			description: 'See how paid campaigns fit with search, content, social, email, and performance measurement.',
+			href: '/services/digital-marketing',
+		},
+		{
+			title: 'Search Marketing',
+			description: 'Compare paid search with SEO and AI search visibility work.',
+			href: '/services/digital-marketing/search-marketing',
+		},
+		{
+			title: 'AI Automation',
+			description: 'Explore business workflow automation and implementation services.',
+			href: '/services/ai-automation',
+		},
+		{
 			title: 'Performance Insights',
-			description:
-				'Explore GA4, conversion tracking, funnel analysis, and reporting services that help assess marketing performance.',
+			description: 'Explore GA4, conversion tracking, funnel analysis, and reporting services that help assess marketing performance.',
 			href: '/services/digital-marketing/performance-insights',
 		},
 	],

@@ -38,6 +38,8 @@ const data: SubservicePageData = {
 	parentName: 'Digital Marketing',
 	parentSlug: 'digital-marketing',
 	slug: 'search-marketing',
+	audienceType: 'Businesses and marketing teams seeking organic search, local SEO, and AI answer-engine visibility',
+	omitGenericOffer: true,
 	tagline:
 		'SEO services for businesses that need to be found in Google and understood by AI answer engines. We combine technical SEO, content strategy, local search, AI SEO, AEO, and GEO so your pages can rank, earn citations, and turn search demand into qualified leads.',
 	directAnswer: {

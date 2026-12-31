@@ -9,11 +9,14 @@ import TechStackCarousel, {
 } from '@/components/ui/tech-stack-carousel';
 
 export const metadata: Metadata = {
-	title:
-		'Business Process Automation Services | Workflow Automation | aibizmod',
+	title: 'AI Consulting & Automation Services | aibizmod',
 	description:
-		'Business process automation services that eliminate manual work. Custom automation pipelines for invoice routing, CRM sync, reporting, and approval workflows.',
+		'AI consulting services to assess business requirements, use cases, data readiness, and implementation options, then plan integrations, testing, and improvement.',
 	keywords: [
+		'ai consulting company',
+		'ai consulting services',
+		'ai services',
+		'ai implementation consulting',
 		'business process automation',
 		'workflow automation',
 		'automation services',
@@ -27,22 +30,25 @@ export const metadata: Metadata = {
 	],
 	alternates: { canonical: 'https://www.aibizmod.com/services/ai-automation' },
 	openGraph: {
-		title: 'Business Process Automation Services | aibizmod',
+		title: 'AI Consulting & Automation Services | aibizmod',
 		description:
-			'Custom automation pipelines for invoice routing, CRM sync, reporting, and approval workflows that eliminate manual work.',
+			'AI consulting to assess business requirements, use cases, and data readiness, then plan suitable AI solutions, integrations, testing, and improvement.',
 		url: '/services/ai-automation',
 	},
 };
 
 const data: ServicePageData = {
-	name: 'AI & Automation',
+	name: 'AI Consulting & Automation',
 	tagline:
-		'For operations teams and growing businesses in the UK, USA, and internationally that lose hours to manual data entry, we build custom automation pipelines — invoice routing, CRM synchronization, weekly reporting, and approval workflows. You receive documented runbooks, error-handling logic, and working integrations, so repetitive tasks run automatically and your team focuses on higher-value work.',
+		'AIBizmod is an AI consulting company that helps businesses assess where AI may fit, whether their data and systems are ready, and what kind of solution is appropriate. Our AI consulting services connect business requirements to practical AI services such as workflow automation, AI-powered applications, generative AI, and machine learning, with implementation planning shaped around the use case.',
+	audienceType: 'Businesses and teams evaluating AI use cases, data readiness, and implementation options',
+	serviceCategory: 'AI Consulting and AI Automation',
+	omitGenericOffer: true,
 	heroBullets: [
-		'AIBizmod provides AI automation consulting for growing businesses, from workflow discovery and planning to building agents, automations, and integrations.',
+		'AI implementation consulting begins with business requirements and the problem a team needs to solve',
+		'Assess candidate use cases, available data, current systems, and technical feasibility before selecting an approach',
 		'For operations teams that lose hours to manual data entry and repetitive processes',
-		'Custom automation pipelines — invoice routing, CRM sync, weekly reporting, and approval workflows',
-		'Documented runbooks and working integrations so repetitive tasks run automatically',
+		'Plan solution architecture, integrations, testing, deployment, and ongoing improvement for suitable use cases',
 		'Serving clients in the UK, USA, and internationally',
 	],
 	slug: 'ai-automation',
@@ -55,8 +61,10 @@ const data: ServicePageData = {
 		},
 		paragraphs: [
 			'Most businesses reach a point where someone is downloading a spreadsheet, copying it into another tool, and sending it somewhere else every day. That kind of manual work is slow, error-prone, and quietly expensive.',
-			'AI automation consulting starts by identifying those friction points and checking which are suitable for automation. Repeated, rules-based work with clear inputs and outputs—such as invoice routing, CRM lead assignment, approval steps, or weekly reporting—is a practical place to investigate. The aim is to understand the process and its exceptions before choosing what to automate.',
-			'We document the current steps and estimate potential hours saved, then plan the workflow and its integrations. Implementation can connect existing tools so data moves between them—for example, routing invoice emails, syncing CRM leads, and generating management reports—with error handling and a documented handover.',
+			'AI consulting means reviewing a business problem, its users and workflows, and the available data and systems before recommending an AI approach. Discovery covers the business requirements, candidate use cases, data availability and quality, access constraints, and technical feasibility so teams can decide whether AI is appropriate and what needs to be in place first.',
+			'Potential problems to assess include repetitive handoffs, difficulty finding or summarising business documents, and decisions that could benefit from patterns in historical data. Discovery helps determine whether a workflow, document, forecasting, or product use case is relevant before work is scoped.',
+			'The right option depends on the need. A suitable existing AI product may be enough when it fits the workflow and integration requirements. AI automation can connect repeatable tasks across current tools. Custom AI development is more relevant when a product or workflow needs purpose-built application logic, model integration, or machine-learning capabilities. AIBizmod’s AI services include process automation, agentic and conversational systems, generative AI, AI-powered applications, and machine learning.',
+			'For a viable use case, AI implementation consulting turns the requirements and feasibility findings into solution planning: architecture, data and system integrations, implementation scope, and a way to test expected outputs and failure cases. After deployment, monitoring and feedback can guide refinements; the exact work depends on the selected solution and engagement scope.',
 		],
 		benefits: [
 			'No More Manual Copy-Pasting',
@@ -311,6 +319,17 @@ const serviceCards: ServiceCard[] = [
 		description: 'Document intelligence, RAG, and domain-specific fine-tuning for production use.',
 		color: '#db2777',
 		iconKey: 'fileText',
+	},
+	{
+		title: 'Custom Software Development',
+		image:
+			'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80&auto=format&fit=crop',
+		bullets: ['Custom Business Systems', 'Internal Tools', 'SaaS Applications'],
+		href: '/services/software-development',
+		subtitle: 'Build software around your business workflows.',
+		description: 'Explore custom software development for business systems, internal tools, and SaaS applications that need tailored workflows or integrations.',
+		color: '#4f46e5',
+		iconKey: 'layers',
 	},
 ];
 
