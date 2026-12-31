@@ -4,9 +4,9 @@ import SubservicePageLayout, {
 } from "@/components/SubservicePageLayout";
 
 export const metadata: Metadata = {
-  title: "AI Visibility Audit, AI Ranking & GEO Roadmap | aibizmod",
+  title: "AI SEO & AI Visibility Audit | aibizmod",
   description:
-    "Benchmark your visibility across ChatGPT, Gemini, Claude, Perplexity, and Google AI Search. Find citation gaps, AI ranking issues, and competitor opportunities.",
+    "AI search optimization services to benchmark selected prompts, review citations and website readiness, and plan next steps across ChatGPT, Gemini, Perplexity, and Google AI experiences. Results vary; no ranking or citation is guaranteed.",
   keywords: [
     "AI visibility audit",
     "AI ranking",
@@ -29,16 +29,16 @@ export const metadata: Metadata = {
     canonical: "https://www.aibizmod.com/services/ai-automation/ai-visibility-audit",
   },
   openGraph: {
-    title: "AI Visibility Audit, AI Ranking & GEO Roadmap | aibizmod",
+    title: "AI SEO & AI Visibility Audit | aibizmod",
     description:
-      "Benchmark AI search visibility, citation gaps, and competitor opportunities across ChatGPT, Gemini, Claude, Perplexity, and Google AI Search.",
+      "Benchmark selected prompts, review citations and website readiness, and plan AI search visibility improvements. Results vary by platform, prompt, and time.",
     url: "/services/ai-automation/ai-visibility-audit",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Visibility Audit, AI Ranking & GEO Roadmap | aibizmod",
+    title: "AI SEO & AI Visibility Audit | aibizmod",
     description:
-      "Benchmark AI search visibility, citation gaps, and competitor opportunities across ChatGPT, Gemini, Claude, Perplexity, and Google AI Search.",
+      "Benchmark selected prompts, review citations and website readiness, and plan AI search visibility improvements. Results vary by platform, prompt, and time.",
   },
 };
 
@@ -60,20 +60,20 @@ const data: SubservicePageData = {
 
   solves: {
     challenge:
-      "Many businesses have strong websites but rarely appear in AI-generated answers because AI systems do not clearly recognize, trust, or extract their content. Competitors may have stronger authority signals, clearer service pages, better structured data, or more third-party citations, causing AI assistants to recommend them instead. Most teams still monitor only Google rankings and have no baseline for AI search visibility, AI ranking, citation share, or recommendation share.",
+      "A business may be absent from selected AI-generated answers even when it has a relevant website. The reason is not always visible from a result alone: page accessibility, content clarity, available sources, prompt wording, and platform behavior can all affect what appears. Traditional rank reports do not show whether a business was mentioned or cited in a chosen set of AI answers.",
     challengePoints: [
-      "Low AI Visibility - Strong websites can still be absent from AI-generated answers if their content is hard to extract or verify.",
-      "Competitors Get Recommended - Competitors with clearer content, stronger authority signals, and better citation footprints may appear where you do not.",
-      "No AI Search Baseline - Standard rank tracking does not show prompt visibility, citation share, recommendation rate, or AI answer sentiment.",
-      "No AI Monitoring Process - Teams do not know which prompts, platforms, and competitor mentions to review each month.",
+      "Unclear AI search presence - A website can be relevant yet absent from a particular answer; the reasons require investigation and are not always observable.",
+      "Limited comparison data - Without a consistent prompt set, it is difficult to compare observed brand mentions and citations with competitors over time.",
+      "No AI search baseline - Standard rank tracking does not record presence in a selected set of AI-generated answers.",
+      "No monitoring process - Teams may lack a repeatable way to review the same prompts, platforms, cited sources, and competitor mentions.",
     ],
     solution:
-      "We evaluate how visible your brand is across leading AI platforms and compare your performance against competitors to establish a clear baseline. By analyzing prompts, search intent, website content, structured data, authority signals, and external citations, we uncover why AI systems are or are not recommending your business. The final roadmap prioritises the fixes most likely to improve retrieval, citation, mention, and recommendation outcomes.",
+      "We check a defined set of prompts across selected AI answer experiences, record observed retrieval, citations, mentions, or recommendations, and compare results with selected competitors. We review relevant website pages, content structure, structured data, internal links, and external references, then prioritize practical actions. The audit describes observed results and potential improvements; it cannot determine every platform decision or guarantee future visibility.",
     solutionPoints: [
-      "Benchmark Your AI Presence - We evaluate brand visibility across leading AI platforms and compare results against competitors.",
-      "Map Prompt and Citation Gaps - We identify the prompts, topics, and sources where your brand is missing, misrepresented, or outranked.",
-      "Improve AI Search Readiness - We prioritise page structure, entity coverage, FAQ content, schema, internal links, and authority signals.",
-      "Deliver an Actionable Roadmap - You receive a 90-day plan with quick wins, content updates, monitoring cadence, and measurement checkpoints.",
+      "Benchmark selected prompts - Record whether the business appears, is cited, or is mentioned in the selected platform responses, with the prompt and date noted.",
+      "Review source and content gaps - Compare observed citations and answers with relevant website pages and available external references.",
+      "Assess website readiness - Review crawl access, page structure, direct answers, service information, structured data, and internal links.",
+      "Prioritise next steps - Provide a scoped action plan and a repeatable measurement approach; changes do not guarantee a particular answer or citation.",
     ],
   },
 
@@ -90,7 +90,7 @@ const data: SubservicePageData = {
 			icon: 'users',
 			title: 'Competitor Analysis',
 			description:
-				'Compare your AI presence with industry competitors and identify opportunities to outperform them.',
+					'Compare recorded responses, mentions, and citations for selected prompts with those of chosen competitors.',
 			image: '/services/ai-automation/ai-visibility-audit-competitor-analysis.webp',
 			imageAlt: 'AI & Automation Competitor Analysis capability illustration.',
 		},
@@ -98,7 +98,7 @@ const data: SubservicePageData = {
 			icon: 'search',
 			title: 'Citation Gap Analysis',
 			description:
-				'Discover where AI models obtain information and identify missing citations affecting your credibility.',
+					'Review sources cited in available responses and identify relevant information or citation gaps for follow-up.',
 			image: '/services/ai-automation/ai-visibility-audit-citation-gap-analysis.webp',
 			imageAlt: 'AI & Automation Citation Gap Analysis capability illustration.',
 		},
@@ -106,7 +106,7 @@ const data: SubservicePageData = {
 			icon: 'target',
 			title: 'Prompt Mapping',
 			description:
-				'Identify the exact prompts, follow-up questions, and search intents that should trigger your brand, then record where competitors appear instead.',
+					'Define representative prompts and search intents for repeatable checks, then record where the business and selected competitors appear.',
 			image: '/services/ai-automation/ai-visibility-audit-prompt-mapping.webp',
 			imageAlt: 'AI & Automation Prompt Mapping capability illustration.',
 		},
@@ -130,7 +130,7 @@ const data: SubservicePageData = {
 			icon: 'database',
 			title: 'Structured Data Assessment',
 			description:
-				'Review Schema.org implementation and entity markup to improve AI comprehension.',
+					'Review whether Schema.org markup is accurate, valid, and consistent with the visible business and service information.',
 			image: '/services/ai-automation/ai-visibility-audit-structured-data-assessment.webp',
 			imageAlt: 'AI & Automation Structured Data Assessment capability illustration.',
 		},
@@ -138,7 +138,7 @@ const data: SubservicePageData = {
 			icon: 'cpu',
 			title: 'Content Intelligence Review',
 			description:
-				'Analyze whether your content answers user intent in a way AI assistants can understand and recommend.',
+					'Review whether pages provide clear, useful answers to relevant customer questions and describe services consistently.',
 			image: '/services/ai-automation/ai-visibility-audit-content-intelligence-review.webp',
 			imageAlt: 'AI & Automation Content Intelligence Review capability illustration.',
 		},
@@ -146,7 +146,7 @@ const data: SubservicePageData = {
 			icon: 'shield',
 			title: 'Authority Signal Analysis',
 			description:
-				'Evaluate backlinks, brand mentions, trust indicators, and domain authority influencing AI recommendations.',
+					'Review relevant backlinks, brand mentions, and other external references as context for the audit; their effect on individual answers is not directly controllable.',
 			image: '/services/ai-automation/ai-visibility-audit-authority-signal-analysis.webp',
 			imageAlt: 'AI & Automation Authority Signal Analysis capability illustration.',
 		},
@@ -162,7 +162,7 @@ const data: SubservicePageData = {
 			icon: 'rocket',
 			title: '90-Day Implementation Roadmap',
 			description:
-				'Receive a step-by-step action plan with priorities, timelines, and measurable goals.',
+					'Receive a prioritized action plan with suggested timing and checkpoints for reviewing progress.',
 			image: '/services/ai-automation/ai-visibility-audit-90day-implementation-roadmap.webp',
 			imageAlt: 'AI & Automation 90-Day Implementation Roadmap capability illustration.',
 		}
@@ -172,7 +172,7 @@ const data: SubservicePageData = {
     {
       title: "Prompt Map",
       description:
-        "A visual database of the exact search queries and conversational prompts that your target audience uses to find services like yours.",
+        "A documented set of representative search queries and conversational prompts for repeatable checks of relevant services.",
       image:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&q=80&fit=crop",
       imageAlt:
@@ -181,7 +181,7 @@ const data: SubservicePageData = {
     {
       title: "Visibility Benchmark",
       description:
-        "A clear score of your current brand presence, citation share, mention quality, recommendation share, and competitor visibility across ChatGPT, Gemini, Claude, and Perplexity.",
+        "A dated snapshot of observed brand presence, citations, mentions, and selected competitor responses across the platforms included in the audit.",
       image:
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&q=80&fit=crop",
       imageAlt:
@@ -190,7 +190,7 @@ const data: SubservicePageData = {
     {
       title: "Citation Gap Analysis",
       description:
-        "An audit of where AI models pull their facts and recommendations from, identifying where your brand is missing.",
+        "A review of sources cited in available responses and how those sources relate to the information on your website.",
       image:
         "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&q=80&fit=crop",
       imageAlt:
@@ -199,7 +199,7 @@ const data: SubservicePageData = {
     {
       title: "Site Readiness Review",
       description:
-        "A technical audit of your website's crawlability, structured data, and layout optimization for AI web agents.",
+        "A review of website crawlability, page structure, and structured data for accuracy and accessibility.",
       image:
         "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80&fit=crop",
       imageAlt:
@@ -208,7 +208,7 @@ const data: SubservicePageData = {
     {
       title: "Competitor Comparison",
       description:
-        "Side-by-side analysis of how AI models rank and discuss your business relative to your top industry competitors.",
+        "A side-by-side record of how selected platforms mention or cite your business and chosen competitors for the same prompts.",
       image:
         "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&q=80&fit=crop",
       imageAlt:
@@ -217,7 +217,7 @@ const data: SubservicePageData = {
     {
       title: "Entity Recognition Audit",
       description:
-        "Evaluation of how clearly your brand, products, and key people are mapped as entities in knowledge graphs.",
+        "A review of whether your business, services, products, and people are described consistently across your website and selected sources.",
       image:
         "https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&q=80&fit=crop",
       imageAlt:
@@ -226,7 +226,7 @@ const data: SubservicePageData = {
     {
       title: "Content Quality Review",
       description:
-        "Diagnostic report on how effectively your content answers user intent and feeds conversational training models.",
+        "A review of how clearly and directly your content answers relevant customer questions and supports its factual claims.",
       image:
         "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=400&q=80&fit=crop",
       imageAlt:
@@ -235,7 +235,7 @@ const data: SubservicePageData = {
     {
       title: "Authority Assessment",
       description:
-        "A review of external trust signals, reviews, mentions, and links that establish your brand's authority for AI models.",
+        "A review of relevant external references, reviews, mentions, and links that provide context about your business.",
       image:
         "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=400&q=80&fit=crop",
       imageAlt:
@@ -244,7 +244,7 @@ const data: SubservicePageData = {
     {
       title: "Opportunity Report",
       description:
-        "A prioritized breakdown of quick wins and high-impact changes to improve AI discovery share, AI ranking signals, and answer-engine citation readiness.",
+        "A prioritized list of practical website and content actions based on the audit findings, without promising a specific visibility outcome.",
       image:
         "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&q=80&fit=crop",
       imageAlt:
@@ -253,7 +253,7 @@ const data: SubservicePageData = {
     {
       title: "90-Day Roadmap",
       description:
-        "A step-by-step action plan defining immediate fixes, content tweaks, and long-term optimization tasks for your team.",
+        "An action plan with suggested fixes, content work, and checkpoints for your team to review over time.",
       image:
         "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=400&q=80&fit=crop",
       imageAlt:
@@ -266,25 +266,25 @@ const data: SubservicePageData = {
       industry: "Local Businesses",
       title: "Appearing in Nearby Search",
       description:
-        "Enhance citations and local schema configurations so ChatGPT and Gemini confidently recommend your locations, offices, or nearby services to proximity searchers.",
+        "Review whether location details and structured data are consistent, and record how selected local-service prompts and responses describe the business.",
     },
     {
       industry: "SaaS",
       title: "Software Product Comparisons",
       description:
-        "Optimize your entity footprints across tech reviews, forums, and developer content to secure references when users ask AI to compare software specifications and tools.",
+        "Review product and service descriptions alongside available third-party sources for selected software comparison prompts, then note observed mentions and citations.",
     },
     {
       industry: "E commerce",
       title: "Conversational Shopping Discovery",
       description:
-        "Optimize schema.org product metadata, merchant feed signals, and merchant citations to show up prominently in visual and conversational shopping queries.",
+        "Review visible product information and relevant structured data for consistency, then record available citations or mentions for selected shopping prompts.",
     },
     {
       industry: "Professional Services",
       title: "Client Recommendation Authority",
       description:
-        "Build high-trust brand authority assets, executive biographies, and external citations that prompt conversational AI models to reference your advisory services.",
+        "Review service descriptions and available external references, then record whether selected advisory-service prompts mention or cite the business.",
     },
   ],
 
@@ -307,17 +307,17 @@ const data: SubservicePageData = {
     {
       title: "Increase AI Search Visibility",
       description:
-        "Make your brand easier for AI assistants like ChatGPT, Gemini, Claude, Perplexity, and Google AI Search to retrieve, cite, mention, and recommend.",
+        "Establish a dated baseline of observed mentions and citations across selected prompts and available AI answer experiences.",
     },
     {
-      title: "Generate More Qualified Leads",
+      title: "Identify Content and Source Gaps",
       description:
-        "Connect with high-intent users who receive direct recommendations from AI search, driving higher-converting traffic to your business.",
+        "Use prompt and citation observations to identify website information or external references that may need review.",
     },
     {
-      title: "Strengthen Brand Authority",
+      title: "Plan Practical Improvements",
       description:
-        "Establish your brand as the definitive industry authority, cementing your digital presence across both standard search and AI engines.",
+        "Prioritize crawlability, content clarity, service consistency, structured data, and relevant internal links based on the audit findings.",
     },
   ],
 
@@ -379,19 +379,19 @@ const data: SubservicePageData = {
   faqs: [
     {
       q: "What is an AI Visibility Audit?",
-      a: "An AI Visibility Audit evaluates how visible and recommended your brand, products, and services are across conversational AI platforms like ChatGPT, Gemini, Claude, and Perplexity. It identifies why your business may be omitted from AI-generated recommendations and provides steps to optimize your footprint.",
+      a: "An AI Visibility Audit records whether your business appears, is cited, or is mentioned in responses to a defined set of prompts on selected platforms. It reviews relevant website pages and available sources, then provides prioritized actions. Results vary by platform, prompt, and time; the audit cannot determine every platform decision or guarantee inclusion.",
     },
     {
       q: "How is this different from SEO?",
-      a: "While traditional SEO focuses on driving clicks from Google's standard search results page, AI Search Optimization (or GEO - Generative Engine Optimization) focuses on getting your brand cited, referenced, and recommended inside conversational answers. This requires a strategy centered on clear structured data, entity recognition, brand authority, and answering direct user intent.",
+      a: "Traditional SEO helps search engines discover, understand, and rank relevant pages. AI search optimization and GEO also consider how a business's information appears in generated answers, including mentions and citations where available. The work can include technical accessibility, clear and useful content, consistent service information, accurate structured data, and relevant external references. These practices do not guarantee a mention or citation.",
     },
     {
-      q: "How do you measure AI ranking?",
-      a: "We measure AI ranking as a visibility ladder rather than a single position: whether your brand is retrieved, cited, mentioned, recommended, or excluded for priority prompts. The audit records platform coverage, citation sources, competitor mentions, answer sentiment, and recommendation share across a fixed prompt set.",
+      q: "How do you measure AI visibility?",
+      a: "We record observable outcomes for a defined prompt set, such as whether the business appears, whether a page is cited, and which competitors or sources are mentioned. We note the platform and date so later checks can use the same prompts. This is a measurement framework for the audit, not a universal ranking system; responses can change and some platforms expose limited source information.",
     },
     {
       q: "Which AI platforms are included?",
-      a: "Our audit covers the most widely used conversational assistants and generative search engines, including OpenAI's ChatGPT, Google's Gemini, Anthropic's Claude, Perplexity AI, and Google AI Search or AI Overviews where available. We analyze both desktop and mobile search contexts to ensure a comprehensive overview.",
+      a: "The audit can include selected experiences such as ChatGPT, Gemini, Claude, Perplexity, and Google AI Overviews where available and within the agreed scope. The report identifies the platforms and prompts checked. Results are a snapshot and should not be treated as a comprehensive or universal view of every user's answers.",
     },
     {
       q: "What are AI monitoring tools used for?",
@@ -399,7 +399,7 @@ const data: SubservicePageData = {
     },
     {
       q: "What is the difference between AI optimization and GEO?",
-      a: "AI optimization is the broader work of making a business easier for AI systems to understand, retrieve, and recommend. GEO, or generative engine optimization, is the search-specific part of that work: improving crawlable content, entity clarity, structured data, citations, and answer-ready page sections.",
+      a: "AI optimization can refer broadly to making information usable by AI systems. GEO, or Generative Engine Optimization, refers to work intended to improve how website information can be discovered and used in generated search answers. It can overlap with SEO, and no checklist or markup guarantees that a platform will cite or recommend a business.",
     },
     {
       q: "Why is my business not showing up in ChatGPT answers?",
@@ -435,6 +435,18 @@ const data: SubservicePageData = {
       description:
         "What Google actually says about AI Overviews and AI Mode, what does not help, and what to measure.",
       href: "/blog/google-ai-search-optimization",
+    },
+    {
+      title: "Digital Marketing Services",
+      description:
+        "Explore AIBizmod's wider digital marketing services and how AI search visibility fits alongside SEO, paid campaigns, and measurement.",
+      href: "/services/digital-marketing",
+    },
+    {
+      title: "SEO Services & AI Search Optimization",
+      description:
+        "Review the SEO, GEO, and AI search optimization services that can address website and content findings from an AI visibility audit.",
+      href: "/services/digital-marketing/search-marketing",
     },
   ],
 };

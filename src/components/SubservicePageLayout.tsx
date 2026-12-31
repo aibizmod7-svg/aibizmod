@@ -295,12 +295,23 @@ export interface SubservicePricing {
   note?: string;
 }
 
+export interface MarketingAutomationUseCase {
+  title: string;
+  problem: string;
+  workflow: string;
+  aiSupport: string;
+  humanReview: string;
+  benefit: string;
+}
+
 export interface SubservicePageData {
   name: string;
   parentName: string;
   parentSlug: string;
   slug: string;
   tagline: string;
+  audienceType?: string;
+  omitGenericOffer?: boolean;
   directAnswer?: {
     question: string;
     text: string;
@@ -320,6 +331,9 @@ export interface SubservicePageData {
   capabilities: SubserviceCapability[];
   whatsIncluded?: SubserviceWhatsIncluded[];
   useCases: SubserviceUseCase[];
+  marketingAutomationSection?: {
+    useCases: MarketingAutomationUseCase[];
+  };
   technologies: string[];
   benefits: SubserviceBenefit[];
   pricing?: SubservicePricing;
@@ -354,15 +368,17 @@ function buildSchema(data: SubservicePageData) {
       ],
       audience: {
         "@type": "Audience",
-        audienceType: "Chief Technology Officers, Engineering Directors, Technical Product Leaders",
+        audienceType: data.audienceType ?? "Chief Technology Officers, Engineering Directors, Technical Product Leaders",
       },
       termsOfService: "https://www.aibizmod.com/terms",
-      offers: {
-        "@type": "Offer",
-        priceCurrency: "USD",
-        availability: "https://schema.org/InStock",
-        url: "https://www.aibizmod.com/contact",
-      },
+      ...(!data.omitGenericOffer && {
+        offers: {
+          "@type": "Offer",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: "https://www.aibizmod.com/contact",
+        },
+      }),
     },
     {
       "@type": "BreadcrumbList",
@@ -775,6 +791,42 @@ export default function SubservicePageLayout({ data }: { data: SubservicePageDat
               />
             </div>
           </section>
+
+          {data.marketingAutomationSection && (
+            <section className="bg-white px-6 py-20" aria-label="AI marketing automation use cases">
+              <div className="mx-auto max-w-7xl">
+                <AnimatedSection className="mx-auto mb-12 max-w-3xl text-center">
+                  <SectionHeading
+                    eyebrow="Marketing Automation"
+                    heading="How AI Can Support Marketing Automation"
+                    centered
+                  />
+                  <p className="mt-4 text-[15px] leading-relaxed text-slate-600">
+                    Marketing automation services can coordinate repeatable email and data workflows. Where suitable data and integrations are available, AI can assist with classification and analysis while people review customer-facing decisions.
+                  </p>
+                </AnimatedSection>
+
+                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                  {data.marketingAutomationSection.useCases.map((useCase) => (
+                    <article key={useCase.title} className="rounded-2xl border border-slate-200 bg-[#F8FEFF] p-6 shadow-sm">
+                      <h3 className="text-lg font-semibold text-slate-900">{useCase.title}</h3>
+                      <dl className="mt-5 space-y-4 text-sm leading-relaxed text-slate-600">
+                        <div><dt className="font-semibold text-slate-800">Business problem</dt><dd>{useCase.problem}</dd></div>
+                        <div><dt className="font-semibold text-slate-800">How the workflow operates</dt><dd>{useCase.workflow}</dd></div>
+                        <div><dt className="font-semibold text-slate-800">Where AI may help</dt><dd>{useCase.aiSupport}</dd></div>
+                        <div><dt className="font-semibold text-slate-800">Human review</dt><dd>{useCase.humanReview}</dd></div>
+                        <div><dt className="font-semibold text-slate-800">Operational benefit</dt><dd>{useCase.benefit}</dd></div>
+                      </dl>
+                    </article>
+                  ))}
+                </div>
+
+                <p className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-slate-600">
+                  For broader business process automation, see our <Link className="font-medium text-cyan-700 underline underline-offset-4" href="/services/ai-automation">AI automation services</Link>. Explore the wider <Link className="font-medium text-cyan-700 underline underline-offset-4" href="/services/digital-marketing">digital marketing services</Link> to see how this work fits with your marketing strategy.
+                </p>
+              </div>
+            </section>
+          )}
 
           {/* ── 5. Benefits ─────────────────────────────────────────────────── */}
           <section

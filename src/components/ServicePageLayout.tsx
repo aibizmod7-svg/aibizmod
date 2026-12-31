@@ -82,6 +82,9 @@ export interface ServicePageData {
   name: string;
   tagline: string;
   heroBullets: string[];
+  audienceType?: string;
+  serviceCategory?: string;
+  omitGenericOffer?: boolean;
   slug: string;
   iconColor: string; // kept for backwards compat; layout uses text-royal throughout
   directAnswer?: { question: string; text: string };
@@ -99,7 +102,7 @@ export interface ServicePageData {
   features: FeatureCard[];   // exactly 6
   process: ProcessStep[];    // exactly 4
   techStack?: string[];
-  faqs: FAQ[];               // 4–5
+  faqs: FAQ[];               // 4–6
 }
 
 export type { ServiceCard };
@@ -114,7 +117,7 @@ function buildServiceSchema(data: ServicePageData) {
       '@id': `${pageUrl}/#service`,
       name: data.name,
       serviceType: data.name,
-      category: 'Enterprise Software & AI Automation',
+      category: data.serviceCategory ?? 'Enterprise Software & AI Automation',
       description: data.tagline,
       url: pageUrl,
       provider: {
@@ -131,15 +134,17 @@ function buildServiceSchema(data: ServicePageData) {
       ],
       audience: {
         '@type': 'Audience',
-        audienceType: 'Chief Technology Officers, Engineering Directors, Technical Product Leaders',
+        audienceType: data.audienceType ?? 'Chief Technology Officers, Engineering Directors, Technical Product Leaders',
       },
       termsOfService: 'https://www.aibizmod.com/terms',
-      offers: {
-        '@type': 'Offer',
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-        url: 'https://www.aibizmod.com/contact',
-      },
+      ...(!data.omitGenericOffer && {
+        offers: {
+          '@type': 'Offer',
+          priceCurrency: 'USD',
+          availability: 'https://schema.org/InStock',
+          url: 'https://www.aibizmod.com/contact',
+        },
+      }),
     },
     {
       '@type': 'BreadcrumbList',

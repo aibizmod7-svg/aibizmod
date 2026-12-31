@@ -45,6 +45,7 @@ const company = [
 	{ label: 'Technology', href: '/technology' },
 	{ label: 'Clients', href: '/clients' },
 	{ label: 'Blog', href: '/blog' },
+	{ label: 'Videos', href: '/videos' },
 	{ label: 'Topics', href: '/topics' },
 	{ label: 'Tools', href: '/tools' },
 	{ label: 'Careers', href: '/careers' },

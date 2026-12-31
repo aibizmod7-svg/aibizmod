@@ -149,6 +149,50 @@ const data: SubservicePageData = {
 		},
 	],
 
+	marketingAutomationSection: {
+		useCases: [
+			{
+				title: 'Lead Follow-Up and Routing',
+				problem:
+					'Enquiries can be missed or followed up inconsistently when teams rely on manual handoffs.',
+				workflow:
+					'An enquiry enters a connected form or CRM, is assigned using agreed rules, and can trigger an appropriate email nurture flow.',
+				aiSupport:
+					'When supported by the connected systems, AI may classify or summarize free-text enquiry details to help organize follow-up.',
+				humanReview:
+					'Team members review uncertain classifications, priority leads, and the message before any customer-facing send.',
+				benefit:
+					'A clearer handoff and more consistent follow-up, with fewer steps managed manually.',
+			},
+			{
+				title: 'Lifecycle Segmentation',
+				problem:
+					'Broadcast campaigns can overlook differences in customer stage, purchase history, or engagement.',
+				workflow:
+					'Available lifecycle, purchase, and engagement fields define audience segments and trigger relevant email flows.',
+				aiSupport:
+					'Where data and tools allow, AI may help surface audience patterns for marketers to assess.',
+				humanReview:
+					'Marketers validate segment criteria, exclusions, consent, and campaign content before activation.',
+				benefit:
+					'More intentional targeting and less manual audience list preparation.',
+			},
+			{
+				title: 'Campaign Reporting and Review',
+				problem:
+					'Campaign and customer data across connected email, CRM, or commerce tools can take time to consolidate.',
+				workflow:
+					'Reports bring together available delivery, engagement, and conversion measures for a scheduled review.',
+				aiSupport:
+					'If the reporting setup supports it, AI may summarize patterns in the available campaign data.',
+				humanReview:
+					'The marketing team checks metric definitions and attribution, then decides whether to adjust audiences or content.',
+				benefit:
+					'Less manual consolidation and a more organized basis for campaign decisions.',
+			},
+		],
+	},
+
 	technologies: [
 		'Klaviyo',
 		'Mailchimp',
@@ -210,6 +254,18 @@ const data: SubservicePageData = {
 		{
 			q: 'How do you measure the success of lifecycle automations?',
 			a: 'We track open rate, click rate, and conversion rate per automation step, plus the primary business metric each automation is designed to move — trial-to-paid conversion for an onboarding sequence, repeat purchase rate for a retention flow, recovery rate for a win-back campaign. We include these in monthly reports alongside recommendations for improving underperforming steps.',
+		},
+		{
+			q: 'What is AI marketing automation, and when can it help?',
+			a: 'Marketing automation uses customer or lifecycle events to trigger planned communications and data updates. AI can assist with tasks such as classifying free-text enquiries, suggesting audience patterns, drafting message content, or summarising campaign data when the required integration and data are available. Marketers should review audience rules and customer-facing messages before activation.',
+		},
+		{
+			q: 'Can marketing automation connect with our CRM and e-commerce platform?',
+			a: 'Yes, where the platforms and account access support it. AIBizmod’s email platform setup work includes CRM and e-commerce integration, with platforms in the current service scope including HubSpot, Klaviyo, Mailchimp, ActiveCampaign, Shopify, and WooCommerce. The fields, triggers, and sync direction are confirmed during planning.',
+		},
+		{
+			q: 'What should stay under human review in an AI-assisted marketing workflow?',
+			a: 'People should approve campaign copy and audience criteria before a send, check uncertain classifications or summaries, and verify consent and suppression rules. AI outputs may be incomplete or unsuitable for a particular customer, so workflows need a review path and a way to handle exceptions.',
 		},
 	],
 };

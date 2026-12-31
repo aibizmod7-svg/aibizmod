@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud migration and managed infrastructure planning</title>
+  <desc id="desc">A workload assessment flows through AWS, Azure, and Google Cloud evaluation into managed operations, security, and recovery planning.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#e8f7fb"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#164e63" flood-opacity=".13"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" rx="34" fill="url(#background)"/>
+  <circle cx="1090" cy="72" r="180" fill="#bae6fd" opacity=".4"/>
+  <circle cx="80" cy="630" r="220" fill="#a5f3fc" opacity=".3"/>
+  <path d="M310 327h75M815 327h75M600 422v75" fill="none" stroke="#83b4c4" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 12"/>
+  <path d="M372 315l16 12-16 12M877 315l16 12-16 12M588 482l12 16 12-16" fill="none" stroke="#2789a7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#shadow)">
+    <rect x="65" y="240" width="245" height="175" rx="24" fill="#fff" stroke="#d7e6ed" stroke-width="2"/>
+    <rect x="385" y="205" width="430" height="217" rx="26" fill="url(#cloud)"/>
+    <rect x="890" y="240" width="245" height="175" rx="24" fill="#fff" stroke="#d7e6ed" stroke-width="2"/>
+    <rect x="410" y="500" width="380" height="112" rx="22" fill="#fff" stroke="#d7e6ed" stroke-width="2"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <circle cx="110" cy="286" r="22" fill="#e8f3fc"/>
+    <path d="M100 285h20M110 275v20M102 277l16 16M118 277l-16 16" stroke="#0078d4" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="145" y="294" fill="#0f172a" font-size="21" font-weight="700">Workload</text>
+    <text x="93" y="342" fill="#526475" font-size="16">Apps · data · dependencies</text>
+    <text x="93" y="370" fill="#526475" font-size="16">Security · cost · recovery</text>
+    <text x="93" y="398" fill="#526475" font-size="16">Owners · requirements</text>
+
+    <path d="M574 265c0-15 12-27 27-27 11 0 20 6 24 15 15-2 28 9 28 23 0 13-10 23-23 23h-55c-13 0-23-10-23-23 0-9 7-17 17-20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    <text x="600" y="338" fill="#fff" text-anchor="middle" font-size="25" font-weight="700">AWS · Azure · Google Cloud</text>
+    <text x="600" y="373" fill="#e1f4ff" text-anchor="middle" font-size="17">Compare against workload needs</text>
+    <text x="600" y="401" fill="#e1f4ff" text-anchor="middle" font-size="15">Services · regions · skills · operating cost</text>
+
+    <circle cx="935" cy="286" r="22" fill="#e9f7ef"/>
+    <path d="M935 272l13 5v10c0 9-6 15-13 18-7-3-13-9-13-18v-10z" fill="none" stroke="#138a50" stroke-width="2.7" stroke-linejoin="round"/>
+    <path d="M929 287l4 4 8-9" fill="none" stroke="#138a50" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="970" y="294" fill="#0f172a" font-size="20" font-weight="700">Managed ops</text>
+    <text x="918" y="342" fill="#526475" font-size="16">Monitoring · change control</text>
+    <text x="918" y="370" fill="#526475" font-size="16">Backups · restore tests</text>
+    <text x="918" y="398" fill="#526475" font-size="16">Access · support · cost review</text>
+
+    <circle cx="454" cy="555" r="23" fill="#fff4e5"/>
+    <path d="M454 541v14l10 6M454 535a20 20 0 1 0 14 6" fill="none" stroke="#c87500" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="495" y="550" fill="#0f172a" font-size="21" font-weight="700">Safe cutover and recovery</text>
+    <text x="495" y="579" fill="#526475" font-size="16">Test acceptance, rollback, RPO, and RTO</text>
+  </g>
+  <text x="600" y="650" fill="#637d8a" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">Clear scope · customer ownership · documented runbooks</text>
+</svg>

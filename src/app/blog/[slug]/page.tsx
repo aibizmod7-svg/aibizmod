@@ -31,12 +31,13 @@ export function generateMetadata({ params }: BlogDetailPageProps): Metadata {
   }
 
   return {
-    title: `${post.title} | aibizmod`,
-    description: post.excerpt,
+    title: post.seoTitle ?? `${post.title} | aibizmod`,
+    description: post.metaDescription ?? post.excerpt,
+    keywords: post.keywords,
     alternates: { canonical: `https://www.aibizmod.com/blog/${post.slug}` },
     openGraph: {
-      title: `${post.title} | aibizmod`,
-      description: post.excerpt,
+      title: post.seoTitle ?? `${post.title} | aibizmod`,
+      description: post.metaDescription ?? post.excerpt,
       url: `/blog/${post.slug}`,
       type: "article",
       images: [
@@ -56,12 +57,12 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
 
   const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
+    "@type": "Article",
     headline: post.title,
-    description: post.excerpt,
+    description: post.metaDescription ?? post.excerpt,
     image: `https://www.aibizmod.com${post.image}`,
     datePublished: new Date(post.date).toISOString(),
-    dateModified: new Date(post.date).toISOString(),
+    dateModified: new Date(post.lastReviewed ?? post.date).toISOString(),
     author: {
       "@type": "Organization",
       name: blogAuthor.name,
@@ -77,6 +78,16 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
       "@type": "WebPage",
       "@id": `https://www.aibizmod.com/blog/${post.slug}`,
     },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.aibizmod.com/" },
+      { "@type": "ListItem", position: 2, name: "Blog", item: "https://www.aibizmod.com/blog" },
+      { "@type": "ListItem", position: 3, name: post.title, item: `https://www.aibizmod.com/blog/${post.slug}` },
+    ],
   };
 
   const faqSchema =
@@ -103,6 +114,10 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+          />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
           />
           {faqSchema && (
             <script
@@ -150,7 +165,7 @@ export default function BlogDetailPage({ params }: BlogDetailPageProps) {
                   {post.author.name}
                 </span>
                 <span aria-hidden="true">·</span>
-                <span>Last updated: {post.date}</span>
+                <span>{post.lastReviewed ? `Last reviewed: ${post.lastReviewed}` : `Last updated: ${post.date}`}</span>
                 <span aria-hidden="true">·</span>
                 <span className="inline-flex items-center gap-1">
                   <Clock size={14} aria-hidden="true" />

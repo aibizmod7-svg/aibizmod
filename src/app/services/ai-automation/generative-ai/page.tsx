@@ -4,38 +4,38 @@ import SubservicePageLayout, {
 } from '@/components/SubservicePageLayout';
 
 export const metadata: Metadata = {
-	title: 'Generative AI Solutions & Integration Services | aibizmod',
+	title: 'Generative AI Solutions for Business | aibizmod',
 	description:
-		'Generative AI integration and custom solutions. LLM APIs, prompt engineering, and AI-powered systems built into your products.',
+		'Evaluate Generative AI for business: document processing, knowledge assistance, content and workflow support, with integration, privacy, review, and cost considerations.',
 	keywords: [
-		'generative AI',
+		'Generative AI',
+		'Generative AI solutions',
+		'Generative AI for business',
+		'Generative AI platforms',
+		'Generative AI implementation',
 		'LLM integration',
-		'OpenAI API',
-		'ChatGPT integration',
-		'prompt engineering',
 		'AI content generation',
 		'large language models',
 		'AI systems',
-		'generative models',
 	],
 	alternates: {
 		canonical: 'https://www.aibizmod.com/services/ai-automation/generative-ai',
 	},
 	openGraph: {
-		title: 'Generative AI Solutions | LLM Integration | aibizmod',
+		title: 'Generative AI Solutions for Business | aibizmod',
 		description:
-			'Generative AI integration and custom solutions powered by large language models and prompt engineering.',
+			'Generative AI for business, including language model integration, document and knowledge workflows, and implementation planning.',
 		url: '/services/ai-automation/generative-ai',
 	},
 };
 
 const data: SubservicePageData = {
-	name: 'Generative AI',
+	name: 'Generative AI Solutions for Business',
 	parentName: 'AI Automation',
 	parentSlug: 'ai-automation',
 	slug: 'generative-ai',
 	tagline:
-		'Integrate large language models into your product or internal operations to handle content generation, document processing, and decision support at the scale your team cannot match manually.',
+		'Generative AI uses models to create or transform text and other content from instructions and supplied context. Businesses may apply it to document processing, knowledge assistance, content drafts, customer support assistance, or selected workflow steps. The right solution depends on output quality, data, privacy, integration, cost, review, and maintenance requirements.',
 	directAnswer: {
 		question: 'How should you compare providers for connecting generative AI to existing business systems?',
 		text: 'Start by documenting the business workflow, systems, data, and people involved, then compare providers on compatibility, API and webhook needs, data privacy and access controls, output testing, human review, implementation and ongoing costs, monitoring, maintenance, ownership, and support. Ask each provider to explain its approach against the same workflow and acceptance criteria.',
@@ -45,18 +45,18 @@ const data: SubservicePageData = {
 
 	solves: {
 		challenge:
-			'Businesses produce large volumes of documents, queries, and communications that require language understanding but do not need human creativity. Support tickets need summarising, reports need drafting, product descriptions need generating from data sheets, and customer emails need appropriate replies. Doing this at scale requires either significant headcount or a different approach.',
+			'Businesses handle documents, questions, and communications that can be time-consuming to search, summarize, classify, or draft. Generative AI may assist with these language tasks, but its outputs can be incomplete or incorrect and may need verification before they are used.',
 		challengePoints: [
-			'Manual content production that takes hours per piece across multiple staff members',
-			'Inconsistent output quality when different team members handle similar tasks',
+			'Repeated drafting, summarizing, or classification work that takes staff time',
+			'Different output formats or levels of detail across similar tasks',
 			'Documents that need reading, extracting, and classifying before the real work can begin',
-			'No way to make internal knowledge searchable or accessible to teams at query time',
+			'Difficulty finding relevant information across internal documents and knowledge sources',
 		],
 		solution:
-			'We identify which language tasks in your business are repetitive and rule-bound, then build generative AI pipelines that handle them reliably, with appropriate guardrails, source attribution, and human review checkpoints where the stakes require it.',
+			'We assess whether generative AI fits the task, then design an appropriate model or retrieval workflow, integrations, output checks, and human review. Retrieval and guardrails can support more grounded responses, but they cannot guarantee that every output is correct.',
 		solutionPoints: [
-			'RAG systems that answer questions from your actual internal documents',
-			'LLM pipelines for document classification, summarisation, and extraction',
+			'Retrieval workflows that provide relevant internal documents as context for answers',
+			'Language model workflows for document classification, summarization, and extraction with validation',
 			'Custom GPT assistants configured for your specific use case',
 			'API integration into your existing applications and workflows',
 		],
@@ -67,7 +67,7 @@ const data: SubservicePageData = {
 			icon: 'bot',
 			title: 'Custom GPT Development',
 			description:
-				'Design and build custom GPT assistants or Claude-based agents configured specifically for your use case, with system prompts, context, and behavioural guardrails.',
+				'Design assistants around a defined use case with instructions, supplied context, and behavior controls; assess the chosen platform and its current terms during discovery.',
 			image: '/services/ai-automation/generative-ai-custom-gpt-development.webp',
 			imageAlt: 'AI Automation Custom GPT Development capability illustration.',
 		},
@@ -75,7 +75,7 @@ const data: SubservicePageData = {
 			icon: 'database',
 			title: 'RAG System Development',
 			description:
-				'Build Retrieval-Augmented Generation systems that search your indexed documents and return answers grounded in your actual content rather than general training data.',
+				'Build retrieval-augmented systems that find relevant indexed documents and pass them to a language model as context. Source references can help users verify answers, but retrieval does not guarantee correctness.',
 			image: '/services/ai-automation/generative-ai-rag-system-development.webp',
 			imageAlt: 'AI Automation RAG System Development capability illustration.',
 		},
@@ -91,7 +91,7 @@ const data: SubservicePageData = {
 			icon: 'pencil',
 			title: 'Prompt Engineering',
 			description:
-				'Design robust, reliable prompt systems that produce consistent outputs across different input variations, reducing hallucination and improving answer quality.',
+				'Design and test instructions against representative inputs, then use output checks and review steps to identify inconsistent or unsupported responses.',
 			image: '/services/ai-automation/generative-ai-prompt-engineering.webp',
 			imageAlt: 'AI Automation Prompt Engineering capability illustration.',
 		},
@@ -99,7 +99,7 @@ const data: SubservicePageData = {
 			icon: 'shield',
 			title: 'Enterprise AI Deployment',
 			description:
-				'Deploy AI solutions within your existing cloud infrastructure with access controls, audit logging, and data handling that meets your compliance requirements.',
+				'Plan deployment and access controls around the business infrastructure, data handling requirements, and applicable review needs.',
 			image: '/services/ai-automation/generative-ai-enterprise-ai-deployment.webp',
 			imageAlt: 'AI Automation Enterprise AI Deployment capability illustration.',
 		},
@@ -153,7 +153,7 @@ const data: SubservicePageData = {
 	],
 
 	technologies: [
-		'OpenAI GPT-4o',
+		'OpenAI API',
 		'Anthropic Claude API',
 		'LangChain',
 		'LlamaIndex',
@@ -170,27 +170,27 @@ const data: SubservicePageData = {
 		{
 			title: 'Content at Volume',
 			description:
-				'Language tasks that previously required hours of staff time run as automated pipelines, producing consistent output at any scale without additional headcount.',
+				'Suitable language tasks may be assisted by repeatable pipelines; output quality, workload, review needs, and operating costs should be measured for the actual use case.',
 		},
 		{
 			title: 'Knowledge Made Searchable',
 			description:
-				'RAG systems turn static document archives into queryable knowledge bases, so staff get precise answers in seconds rather than searching manually.',
+				'Retrieval systems can help staff find relevant material in document collections, while answers and citations should be checked against the source.',
 		},
 		{
 			title: 'Consistent Quality Standards',
 			description:
-				'Prompted LLMs apply the same logic and output format every time, reducing the quality variation that comes from different staff handling similar tasks.',
+				'Defined instructions and output checks can make formats more consistent, although model responses may still vary and need review.',
 		},
 		{
 			title: 'Source-Grounded Answers',
 			description:
-				'RAG architecture grounds responses in your actual documents rather than general training data, reducing hallucinations and supporting answer citations.',
+				'Retrieval can provide source material and references for review. It can reduce unsupported responses in some workflows, but does not eliminate model errors.',
 		},
 		{
 			title: 'Faster Document Throughput',
 			description:
-				'Document processing pipelines handle intake, classification, extraction, and routing without manual handling, clearing backlogs and reducing turnaround time.',
+				'Document workflows can assist with intake, classification, extraction, and routing, with exceptions and sensitive outputs sent for human review.',
 		},
 		{
 			title: 'Embedded in Existing Tools',
@@ -226,6 +226,16 @@ const data: SubservicePageData = {
 		},
 	],
 	relatedResources: [
+		{
+			title: 'AI Automation Services',
+			description: 'Review AI consulting and workflow automation services for connecting suitable AI work with existing business processes.',
+			href: '/services/ai-automation',
+		},
+		{
+			title: 'Custom Software Development',
+			description: 'Explore custom applications and business systems when a Generative AI use case needs purpose-built software.',
+			href: '/services/software-development',
+		},
 		{
 			title: 'Process Automation',
 			description: 'Review API and webhook integrations that connect automated workflows with existing tools and data.',
